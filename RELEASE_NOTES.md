@@ -1,4 +1,4 @@
-# Version 2.1.0 (in preparation)
+# Version 2.1.0
 
 - Add three [verification programs](zeno/README.md) for bilocal activity,
   the homogeneous conserved response and joint source-response sampling.
@@ -7,8 +7,11 @@
 - Expand the verification inventory and manuscript map from 20 to 23 programs.
   Keep all earlier programs, BBN inputs and the runner unchanged.
 
-The three additions passed individually. The [verification record](VERIFICATION_REPORT.md)
-distinguishes these checks from the historical 2.0.0 run.
+**23/23 programs passed** with `python -B run_all.py --jobs 1` on
+Python 3.12.16. See the [verification record](VERIFICATION_REPORT.md)
+and [tested dependencies](requirements-tested.txt). The
+[source manifest](source_manifest.json) identifies the WESH v2.1 manuscript
+by filename and SHA-256.
 
 # Version 2.0.0
 

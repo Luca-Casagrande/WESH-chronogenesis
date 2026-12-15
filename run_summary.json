@@ -1,140 +1,158 @@
 {
-  "package_version": "2.0.0",
-  "started_utc": "2026-11-18T00:38:07.828642+00:00",
-  "completed_utc": "2026-11-18T00:38:46.581971+00:00",
-  "duration_seconds": 38.75,
+  "package_version": "2.1.0",
+  "started_utc": "2026-12-15T23:06:12.746201+00:00",
+  "completed_utc": "2026-12-15T23:06:37.861883+00:00",
+  "duration_seconds": 25.116,
   "environment": {
-    "python": "3.12.10",
-    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
     "packages": {
-      "numpy": "2.4.6",
-      "scipy": "1.18.0",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
       "sympy": "1.14.0",
       "mpmath": "1.3.0"
     }
   },
-  "script_count": 20,
-  "passed_count": 20,
+  "script_count": 23,
+  "passed_count": 23,
   "all_passed": true,
   "scripts": [
     {
       "script": "appendixE/verify_wesh_appendixE.py",
       "returncode": 0,
-      "seconds": 5.782,
+      "seconds": 2.296,
       "passed": true
     },
     {
       "script": "appendixEG/verify_review_refinements.py",
       "returncode": 0,
-      "seconds": 0.86,
+      "seconds": 0.661,
       "passed": true
     },
     {
       "script": "appendixG/verify_wesh_appendixG.py",
       "returncode": 0,
-      "seconds": 4.968,
+      "seconds": 1.287,
       "passed": true
     },
     {
       "script": "extensions/verify_current_results.py",
       "returncode": 0,
-      "seconds": 1.969,
+      "seconds": 1.075,
       "passed": true
     },
     {
       "script": "section02/verify_lifts_and_primitives.py",
       "returncode": 0,
-      "seconds": 0.844,
+      "seconds": 0.421,
       "passed": true
     },
     {
       "script": "section02/verify_section2.py",
       "returncode": 0,
-      "seconds": 0.25,
+      "seconds": 0.094,
       "passed": true
     },
     {
       "script": "section03/verify_event_record.py",
       "returncode": 0,
-      "seconds": 1.093,
+      "seconds": 0.669,
       "passed": true
     },
     {
       "script": "section03/verify_section3.py",
       "returncode": 0,
-      "seconds": 1.75,
+      "seconds": 0.837,
       "passed": true
     },
     {
       "script": "section04/verify_matching.py",
       "returncode": 0,
-      "seconds": 0.25,
+      "seconds": 0.092,
       "passed": true
     },
     {
       "script": "section04/verify_time_change.py",
       "returncode": 0,
-      "seconds": 0.25,
+      "seconds": 0.075,
       "passed": true
     },
     {
       "script": "section05/verify_additions.py",
       "returncode": 0,
-      "seconds": 2.469,
+      "seconds": 1.525,
       "passed": true
     },
     {
       "script": "section05/verify_section5.py",
       "returncode": 0,
-      "seconds": 1.125,
+      "seconds": 0.79,
       "passed": true
     },
     {
       "script": "section06/verify_section6_refinements.py",
       "returncode": 0,
-      "seconds": 0.719,
+      "seconds": 0.434,
       "passed": true
     },
     {
       "script": "section06/verify_wesh_section6.py",
       "returncode": 0,
-      "seconds": 4.875,
+      "seconds": 3.792,
       "passed": true
     },
     {
       "script": "section07/verify_section7_refinements.py",
       "returncode": 0,
-      "seconds": 0.734,
+      "seconds": 0.478,
       "passed": true
     },
     {
       "script": "section07/verify_wesh_section7.py",
       "returncode": 0,
-      "seconds": 1.812,
+      "seconds": 1.227,
       "passed": true
     },
     {
       "script": "section08/verify_section8_refinements.py",
       "returncode": 0,
-      "seconds": 2.969,
+      "seconds": 1.443,
       "passed": true
     },
     {
       "script": "section08/verify_wesh_section8.py",
       "returncode": 0,
-      "seconds": 1.875,
+      "seconds": 1.03,
       "passed": true
     },
     {
       "script": "section09/verify_wesh_section9.py",
       "returncode": 0,
-      "seconds": 1.828,
+      "seconds": 0.977,
       "passed": true
     },
     {
       "script": "section09/verify_wesh_section9_refinement.py",
       "returncode": 0,
-      "seconds": 1.5,
+      "seconds": 0.671,
+      "passed": true
+    },
+    {
+      "script": "zeno/micro21.py",
+      "returncode": 0,
+      "seconds": 3.406,
+      "passed": true
+    },
+    {
+      "script": "zeno/sample_history.py",
+      "returncode": 0,
+      "seconds": 0.565,
+      "passed": true
+    },
+    {
+      "script": "zeno/transfer.py",
+      "returncode": 0,
+      "seconds": 1.252,
       "passed": true
     }
   ],
