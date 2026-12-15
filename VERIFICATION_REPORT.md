@@ -1,5 +1,22 @@
 # Verification record
 
+## Version 2.1.0 integration
+
+The inventory contains **23 distinct programs**. The three additions ran
+separately with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0.
+
+| Program | Result | Recorded check |
+|---|---|---|
+| [`micro21.py`](zeno/micro21.py) | PASS | Normalized peak 0.12766077 at q = 0.49699150 for ε = 0.1 |
+| [`transfer.py`](zeno/transfer.py) | PASS | Radial covariance ratio 0.66523276 for linear activity |
+| [`sample_history.py`](zeno/sample_history.py) | PASS | Maximum relative covariance error below 5 × 10⁻¹³ on both grids |
+
+See [the reproduction commands and outputs](zeno/README.md).
+The full 23-program run is pending. The checked-in `run_summary.json`,
+`tested_environment.json` and earlier program logs refer to the run below.
+
+## Version 2.0.0 archive
+
 Package: **WESH chronogenesis 2.0.0**
 
 Completed (UTC): `2026-11-18T00:38:46.581971+00:00`
