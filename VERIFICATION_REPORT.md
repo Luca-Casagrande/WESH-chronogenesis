@@ -1,9 +1,23 @@
-# Verification record
+# WESH chronogenesis 2.1.0 verification record
 
-## Version 2.1.0 integration
+**23/23 programs passed** in 25.116 seconds.
+The run completed at `2026-12-15T23:06:37.861883+00:00` (UTC).
 
-The inventory contains **23 distinct programs**. The three additions ran
-separately with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0.
+```sh
+python -B run_all.py --jobs 1
+```
+
+The [run summary](run_summary.json) records the exit status and elapsed time
+of each program. The [environment](tested_environment.json) was
+`Linux-6.18.64-x86_64-with-glibc2.41` with Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0,
+SymPy 1.14.0 and mpmath 1.3.0. The installed library versions
+are listed in [requirements-tested.txt](requirements-tested.txt).
+
+The [source manifest](source_manifest.json) identifies the manuscript and
+the distributed scripts. The [2.0.0 verification record](https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/v2.0.0/VERIFICATION_REPORT.md)
+is preserved with the earlier release.
+
+## Bilocal activity and response
 
 | Program | Result | Recorded check |
 |---|---|---|
@@ -11,65 +25,38 @@ separately with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0.
 | [`transfer.py`](zeno/transfer.py) | PASS | Radial covariance ratio 0.66523276 for linear activity |
 | [`sample_history.py`](zeno/sample_history.py) | PASS | Maximum relative covariance error below 5 × 10⁻¹³ on both grids |
 
-See [the reproduction commands and outputs](zeno/README.md).
-The full 23-program run is pending. The checked-in `run_summary.json`,
-`tested_environment.json` and earlier program logs refer to the run below.
+See [the Zeno output guide](zeno/README.md) for parameters, data sources and
+the distinction between the two normalizations.
 
-## Version 2.0.0 archive
+## Program logs
 
-Package: **WESH chronogenesis 2.0.0**
-
-Completed (UTC): `2026-11-18T00:38:46.581971+00:00`
-
-Result: **20 of 20 verification programs completed successfully.**
-
-Command:
-
-```sh
-python run_all.py --jobs 1
-```
-
-The run used a new Python 3.12.10 virtual environment installed from
-`requirements-tested.txt`: NumPy 2.4.6, SciPy 1.18.0,
-SymPy 1.14.0 and mpmath 1.3.0.
-Platform: `Windows-11-10.0.26200-SP0`. All twenty programs exited with status zero.
-
-The six revised programs are aligned with `main_40_armonizzato.tex`, identified
-by SHA-256 in `source_manifest.json`. Their code is the supplied update, with
-the repository's LF line-ending convention. The other fourteen verification
-programs and `inputs/BBN_inputs.json` are byte-for-byte unchanged from v1.0.1.
-The program-level logs and generated JSON/CSV files were regenerated.
-`run_summary.json` records this execution; `tested_environment.json` records
-the environment, whose versions match the previous supplied run.
-
-Section 5 reports **109 exact symbolic checks** in the base program and
-**48 additional checks** in the additions program (which also imports the
-base program). The extensions program reports **241 checks**; Section 9
-retains **68 checks**. These counts describe different kinds of checks and
-are not independent tests of general theorems.
+Each program name links to the log from this run.
 
 | Program | Result | Seconds |
 |---|---|---:|
-| `appendixE/verify_wesh_appendixE.py` | PASS | 5.782 |
-| `appendixEG/verify_review_refinements.py` | PASS | 0.860 |
-| `appendixG/verify_wesh_appendixG.py` | PASS | 4.968 |
-| `extensions/verify_current_results.py` | PASS | 1.969 |
-| `section02/verify_lifts_and_primitives.py` | PASS | 0.844 |
-| `section02/verify_section2.py` | PASS | 0.250 |
-| `section03/verify_event_record.py` | PASS | 1.093 |
-| `section03/verify_section3.py` | PASS | 1.750 |
-| `section04/verify_matching.py` | PASS | 0.250 |
-| `section04/verify_time_change.py` | PASS | 0.250 |
-| `section05/verify_additions.py` | PASS | 2.469 |
-| `section05/verify_section5.py` | PASS | 1.125 |
-| `section06/verify_section6_refinements.py` | PASS | 0.719 |
-| `section06/verify_wesh_section6.py` | PASS | 4.875 |
-| `section07/verify_section7_refinements.py` | PASS | 0.734 |
-| `section07/verify_wesh_section7.py` | PASS | 1.812 |
-| `section08/verify_section8_refinements.py` | PASS | 2.969 |
-| `section08/verify_wesh_section8.py` | PASS | 1.875 |
-| `section09/verify_wesh_section9.py` | PASS | 1.828 |
-| `section09/verify_wesh_section9_refinement.py` | PASS | 1.500 |
+| [`appendixE/verify_wesh_appendixE.py`](appendixE/verify_wesh_appendixE.log) | PASS | 2.296 |
+| [`appendixEG/verify_review_refinements.py`](appendixEG/verify_review_refinements.log) | PASS | 0.661 |
+| [`appendixG/verify_wesh_appendixG.py`](appendixG/verify_wesh_appendixG.log) | PASS | 1.287 |
+| [`extensions/verify_current_results.py`](extensions/verify_current_results.log) | PASS | 1.075 |
+| [`section02/verify_lifts_and_primitives.py`](section02/verify_lifts_and_primitives.log) | PASS | 0.421 |
+| [`section02/verify_section2.py`](section02/verify_section2.log) | PASS | 0.094 |
+| [`section03/verify_event_record.py`](section03/verify_event_record.log) | PASS | 0.669 |
+| [`section03/verify_section3.py`](section03/verify_section3.log) | PASS | 0.837 |
+| [`section04/verify_matching.py`](section04/verify_matching.log) | PASS | 0.092 |
+| [`section04/verify_time_change.py`](section04/verify_time_change.log) | PASS | 0.075 |
+| [`section05/verify_additions.py`](section05/verify_additions.log) | PASS | 1.525 |
+| [`section05/verify_section5.py`](section05/verify_section5.log) | PASS | 0.790 |
+| [`section06/verify_section6_refinements.py`](section06/verify_section6_refinements.log) | PASS | 0.434 |
+| [`section06/verify_wesh_section6.py`](section06/verify_wesh_section6.log) | PASS | 3.792 |
+| [`section07/verify_section7_refinements.py`](section07/verify_section7_refinements.log) | PASS | 0.478 |
+| [`section07/verify_wesh_section7.py`](section07/verify_wesh_section7.log) | PASS | 1.227 |
+| [`section08/verify_section8_refinements.py`](section08/verify_section8_refinements.log) | PASS | 1.443 |
+| [`section08/verify_wesh_section8.py`](section08/verify_wesh_section8.log) | PASS | 1.030 |
+| [`section09/verify_wesh_section9.py`](section09/verify_wesh_section9.log) | PASS | 0.977 |
+| [`section09/verify_wesh_section9_refinement.py`](section09/verify_wesh_section9_refinement.log) | PASS | 0.671 |
+| [`zeno/micro21.py`](zeno/micro21.log) | PASS | 3.406 |
+| [`zeno/sample_history.py`](zeno/sample_history.log) | PASS | 0.565 |
+| [`zeno/transfer.py`](zeno/transfer.log) | PASS | 1.252 |
 
 ## Reproduced BBN benchmark
 
@@ -81,8 +68,7 @@ are not independent tests of general theorems.
 | Inherited radiation-fraction rms at endpoint | 0.152433699412 |
 | Linear speed-up rms at endpoint | 0.0762168497059 |
 
-The Section 9 result file, including its benchmark and sampling diagnostics,
-is unchanged from v1.0.1. The six-script update uses this endpoint in
+For constant activity the Section 5 checks apply this endpoint to
 `sigma_eff^2 = (r_bi*w_bi^2/2)*q*(1-q)`:
 
 | Amplitude-bound consequence | Reproduced value | Manuscript rounding |
@@ -102,7 +88,7 @@ and the finite identities for Propositions 4.5 and 5.3. Appendix C exercises
 the updated finite constants and `W_1` flow estimates; the coupling exposure
 `0.1` is intentional. `MANUSCRIPT_MAP.md` lists the corresponding stable labels.
 
-The result refers to the input values and assumptions in `inputs/BBN_inputs.json`.
+The BBN benchmark uses the inputs and assumptions in `inputs/BBN_inputs.json`.
 The optional publisher-PDF provenance check was not run in this execution.
 The programs check consistency of the declared finite models and selected
 numerical examples. The general analytic proofs remain in the manuscript.

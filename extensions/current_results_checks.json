@@ -36,7 +36,7 @@
     {
       "name": "A: complete algebra multiplication",
       "passed": true,
-      "residual": 0.0,
+      "residual": 8.95090418262362e-16,
       "tolerance": 2e-10
     },
     {
@@ -72,43 +72,43 @@
     {
       "name": "A: mixed-state correlation isometry 0",
       "passed": true,
-      "residual": 1.7763568394002505e-15,
+      "residual": 1.5543122344752192e-15,
       "tolerance": 2e-09
     },
     {
       "name": "A: negativity under embedding 0",
       "passed": true,
-      "residual": 2.6645352591003757e-15,
+      "residual": 2.886579864025407e-15,
       "tolerance": 2e-09
     },
     {
       "name": "A: mixed-state correlation isometry 1",
       "passed": true,
-      "residual": 1.1102230246251565e-15,
+      "residual": 9.43689570931383e-16,
       "tolerance": 2e-09
     },
     {
       "name": "A: negativity under embedding 1",
       "passed": true,
-      "residual": 2.6645352591003757e-15,
+      "residual": 3.3306690738754696e-15,
       "tolerance": 2e-09
     },
     {
       "name": "A: mixed-state correlation isometry 2",
       "passed": true,
-      "residual": 2.1094237467877974e-15,
+      "residual": 1.9984014443252818e-15,
       "tolerance": 2e-09
     },
     {
       "name": "A: negativity under embedding 2",
       "passed": true,
-      "residual": 3.774758283725532e-15,
+      "residual": 2.886579864025407e-15,
       "tolerance": 2e-09
     },
     {
       "name": "A: gate of a law equals gate of its embedded image",
       "passed": true,
-      "residual": 3.191891195797325e-16,
+      "residual": 3.400058012914542e-16,
       "tolerance": 2e-09
     },
     {
@@ -120,7 +120,7 @@
     {
       "name": "B: quadratic-variation density 0",
       "passed": true,
-      "residual": 1.8041124150158794e-16,
+      "residual": 2.8449465006019636e-16,
       "tolerance": 2e-10
     },
     {
@@ -132,19 +132,19 @@
     {
       "name": "B: compensated sector drift 1",
       "passed": true,
-      "residual": 0.0,
+      "residual": 1.5265566588595902e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: quadratic-variation density 1",
       "passed": true,
-      "residual": 2.992397996059992e-17,
+      "residual": 1.8041124150158794e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: uncertainty budget generator 1",
       "passed": true,
-      "residual": 8.239936510889834e-18,
+      "residual": 5.551115123125783e-17,
       "tolerance": 2e-10
     },
     {
@@ -192,7 +192,7 @@
     {
       "name": "B: quadratic-variation density 4",
       "passed": true,
-      "residual": 5.551115123125783e-17,
+      "residual": 0.0,
       "tolerance": 2e-10
     },
     {
@@ -204,13 +204,13 @@
     {
       "name": "B: compensated sector drift 5",
       "passed": true,
-      "residual": 2.0816681711721685e-16,
+      "residual": 1.942890293094024e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: quadratic-variation density 5",
       "passed": true,
-      "residual": 1.960237527853792e-16,
+      "residual": 1.8908485888147197e-16,
       "tolerance": 2e-10
     },
     {
@@ -222,55 +222,55 @@
     {
       "name": "B: compensated sector drift 6",
       "passed": true,
-      "residual": 2.498001805406602e-16,
+      "residual": 2.7755575615628914e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: quadratic-variation density 6",
       "passed": true,
-      "residual": 4.3021142204224816e-16,
+      "residual": 4.683753385137379e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: uncertainty budget generator 6",
       "passed": true,
-      "residual": 1.6653345369377348e-16,
+      "residual": 1.6306400674181987e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: compensated sector drift 7",
       "passed": true,
-      "residual": 2.7755575615628914e-17,
+      "residual": 1.3877787807814457e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: quadratic-variation density 7",
       "passed": true,
-      "residual": 4.5102810375396984e-17,
+      "residual": 1.6306400674181987e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: uncertainty budget generator 7",
       "passed": true,
-      "residual": 6.938893903907228e-18,
+      "residual": 1.3877787807814457e-17,
       "tolerance": 2e-10
     },
     {
       "name": "B: compensated sector drift 8",
       "passed": true,
-      "residual": 1.3183898417423734e-16,
+      "residual": 2.42861286636753e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: quadratic-variation density 8",
       "passed": true,
-      "residual": 1.7520707107365752e-16,
+      "residual": 3.0704605524789486e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: uncertainty budget generator 8",
       "passed": true,
-      "residual": 5.377642775528102e-17,
+      "residual": 7.45931094670027e-17,
       "tolerance": 2e-10
     },
     {
@@ -318,13 +318,13 @@
     {
       "name": "B: quadratic-variation density 11",
       "passed": true,
-      "residual": 2.7755575615628914e-17,
+      "residual": 5.551115123125783e-17,
       "tolerance": 2e-10
     },
     {
       "name": "B: uncertainty budget generator 11",
       "passed": true,
-      "residual": 2.7755575615628914e-17,
+      "residual": 0.0,
       "tolerance": 2e-10
     },
     {
@@ -366,19 +366,19 @@
     {
       "name": "B: compensated sector drift 14",
       "passed": true,
-      "residual": 1.3877787807814457e-16,
+      "residual": 1.1102230246251565e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: quadratic-variation density 14",
       "passed": true,
-      "residual": 1.491862189340054e-16,
+      "residual": 1.0408340855860843e-16,
       "tolerance": 2e-10
     },
     {
       "name": "B: uncertainty budget generator 14",
       "passed": true,
-      "residual": 2.0816681711721685e-17,
+      "residual": 1.734723475976807e-17,
       "tolerance": 2e-10
     },
     {
@@ -420,7 +420,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 1.942890293094024e-16,
+      "residual": 2.7755575615628914e-17,
       "tolerance": 2e-10
     },
     {
@@ -468,7 +468,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 1.1102230246251564e-16,
+      "residual": 5.5511151231257815e-17,
       "tolerance": 2e-10
     },
     {
@@ -480,7 +480,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 5.551115123125783e-17,
+      "residual": 8.326672684688674e-17,
       "tolerance": 2e-10
     },
     {
@@ -492,55 +492,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 1.1102230246251565e-16,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Nonnegative purity contribution",
-      "passed": true,
-      "residual": 0.0,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Activity-purity identity",
-      "passed": true,
-      "residual": 1.1102230246251565e-16,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Nonnegative purity contribution",
-      "passed": true,
-      "residual": 0.0,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Activity-purity identity",
-      "passed": true,
-      "residual": 1.3877787807814457e-16,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Nonnegative purity contribution",
-      "passed": true,
-      "residual": 0.0,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Activity-purity identity",
-      "passed": true,
-      "residual": 5.551115123125783e-17,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Nonnegative purity contribution",
-      "passed": true,
-      "residual": 0.0,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Activity-purity identity",
-      "passed": true,
-      "residual": 0.0,
+      "residual": 8.326672684688674e-17,
       "tolerance": 2e-10
     },
     {
@@ -553,18 +505,6 @@
       "name": "Activity-purity identity",
       "passed": true,
       "residual": 1.1102230246251565e-16,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Nonnegative purity contribution",
-      "passed": true,
-      "residual": 0.0,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Activity-purity identity",
-      "passed": true,
-      "residual": 5.551115123125783e-17,
       "tolerance": 2e-10
     },
     {
@@ -600,7 +540,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 4.85722573273506e-17,
+      "residual": 2.7755575615628914e-17,
       "tolerance": 2e-10
     },
     {
@@ -612,7 +552,31 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 4.163336342344337e-17,
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Nonnegative purity contribution",
+      "passed": true,
+      "residual": 0.0,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Activity-purity identity",
+      "passed": true,
+      "residual": 6.938893903907228e-17,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Nonnegative purity contribution",
+      "passed": true,
+      "residual": 0.0,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Activity-purity identity",
+      "passed": true,
+      "residual": 8.326672684688674e-17,
       "tolerance": 2e-10
     },
     {
@@ -636,7 +600,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 5.551115123125783e-17,
+      "residual": 2.7755575615628914e-17,
       "tolerance": 2e-10
     },
     {
@@ -648,19 +612,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 0.0,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Nonnegative purity contribution",
-      "passed": true,
-      "residual": 0.0,
-      "tolerance": 2e-10
-    },
-    {
-      "name": "Activity-purity identity",
-      "passed": true,
-      "residual": 0.0,
+      "residual": 1.249000902703301e-16,
       "tolerance": 2e-10
     },
     {
@@ -685,6 +637,42 @@
       "name": "Activity-purity identity",
       "passed": true,
       "residual": 5.551115123125783e-17,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Nonnegative purity contribution",
+      "passed": true,
+      "residual": 0.0,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Activity-purity identity",
+      "passed": true,
+      "residual": 0.0,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Nonnegative purity contribution",
+      "passed": true,
+      "residual": 0.0,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Activity-purity identity",
+      "passed": true,
+      "residual": 5.551115123125783e-17,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Nonnegative purity contribution",
+      "passed": true,
+      "residual": 0.0,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Activity-purity identity",
+      "passed": true,
+      "residual": 2.7755575615628914e-17,
       "tolerance": 2e-10
     },
     {
@@ -720,6 +708,18 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
+      "residual": 8.326672684688674e-17,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Nonnegative purity contribution",
+      "passed": true,
+      "residual": 0.0,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "Activity-purity identity",
+      "passed": true,
       "residual": 5.551115123125783e-17,
       "tolerance": 2e-10
     },
@@ -732,7 +732,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 0.0,
+      "residual": 2.7755575615628914e-17,
       "tolerance": 2e-10
     },
     {
@@ -744,7 +744,7 @@
     {
       "name": "Activity-purity identity",
       "passed": true,
-      "residual": 2.7755575615628914e-17,
+      "residual": 0.0,
       "tolerance": 2e-10
     },
     {
@@ -822,7 +822,7 @@
     {
       "name": "C: frozen law normalization n=4",
       "passed": true,
-      "residual": 0.0,
+      "residual": 2.220446049250313e-16,
       "tolerance": 2e-10
     },
     {
@@ -894,7 +894,7 @@
     {
       "name": "C: frozen law normalization n=32",
       "passed": true,
-      "residual": 1.1102230246251565e-16,
+      "residual": 0.0,
       "tolerance": 2e-10
     },
     {
@@ -1152,7 +1152,7 @@
     {
       "name": "C: barycenter distance bounded by W_1",
       "passed": true,
-      "residual": 1.1102230246251565e-16,
+      "residual": 0.0,
       "tolerance": 2e-10
     },
     {
@@ -1296,7 +1296,7 @@
     {
       "name": "F: normalization q=0.0",
       "passed": true,
-      "residual": 4.440892098500626e-16,
+      "residual": 2.220446049250313e-16,
       "tolerance": 2e-10
     },
     {
@@ -1308,25 +1308,25 @@
     {
       "name": "F: even imbalance q=0.0",
       "passed": true,
-      "residual": 5.170752714889204e-12,
+      "residual": 5.17078047046482e-12,
       "tolerance": 2e-09
     },
     {
       "name": "F: odd imbalance q=0.0",
       "passed": true,
-      "residual": 4.069695969111109e-12,
+      "residual": 4.069612702384262e-12,
       "tolerance": 2e-09
     },
     {
       "name": "F: parity-weight conservation q=0.3",
       "passed": true,
-      "residual": 1.1102230246251565e-16,
+      "residual": 2.220446049250313e-16,
       "tolerance": 2e-10
     },
     {
       "name": "F: normalization q=0.3",
       "passed": true,
-      "residual": 1.1102230246251565e-16,
+      "residual": 2.220446049250313e-16,
       "tolerance": 2e-10
     },
     {
@@ -1338,25 +1338,25 @@
     {
       "name": "F: even imbalance q=0.3",
       "passed": true,
-      "residual": 4.837943847618709e-12,
+      "residual": 5.145577757284525e-12,
       "tolerance": 2e-09
     },
     {
       "name": "F: odd imbalance q=0.3",
       "passed": true,
-      "residual": 1.0928424831746497e-11,
+      "residual": 7.556344439052509e-12,
       "tolerance": 2e-09
     },
     {
       "name": "F: parity-weight conservation q=0.8",
       "passed": true,
-      "residual": 1.1102230246251565e-16,
+      "residual": 3.3306690738754696e-16,
       "tolerance": 2e-10
     },
     {
       "name": "F: normalization q=0.8",
       "passed": true,
-      "residual": 2.220446049250313e-16,
+      "residual": 3.3306690738754696e-16,
       "tolerance": 2e-10
     },
     {
@@ -1368,37 +1368,37 @@
     {
       "name": "F: even imbalance q=0.8",
       "passed": true,
-      "residual": 7.922036290852752e-12,
+      "residual": 9.272174607971584e-12,
       "tolerance": 2e-09
     },
     {
       "name": "F: odd imbalance q=0.8",
       "passed": true,
-      "residual": 2.9370137710218146e-12,
+      "residual": 2.800276969601944e-12,
       "tolerance": 2e-09
     },
     {
       "name": "F: parity-weight conservation q=1.0",
       "passed": true,
-      "residual": 4.440892098500626e-16,
+      "residual": 2.220446049250313e-16,
       "tolerance": 2e-10
     },
     {
       "name": "F: normalization q=1.0",
       "passed": true,
-      "residual": 4.440892098500626e-16,
+      "residual": 2.220446049250313e-16,
       "tolerance": 2e-10
     },
     {
       "name": "F: total-variation relaxation q=1.0",
       "passed": true,
-      "residual": 7.298557591628452e-12,
+      "residual": 7.299168214291996e-12,
       "tolerance": 2e-09
     },
     {
       "name": "F: even imbalance q=1.0",
       "passed": true,
-      "residual": 2.3061386134060058e-11,
+      "residual": 2.3061164089455133e-11,
       "tolerance": 2e-09
     },
     {
@@ -1442,7 +1442,7 @@
     }
   ],
   "diagnostics": {
-    "activity_purity_max_residual": 1.942890293094024e-16,
+    "activity_purity_max_residual": 1.3877787807814457e-16,
     "flow": {
       "M_star": 7.3500000000000005,
       "L_star": 30.450000000000003,
@@ -1451,22 +1451,22 @@
       "frozen": [
         {
           "steps": 4,
-          "W1_error": 1.951814647359329e-05,
+          "W1_error": 1.9518146473496145e-05,
           "upper_bound": 1.1620656659539201
         },
         {
           "steps": 8,
-          "W1_error": 9.74459769319258e-06,
+          "W1_error": 9.744597693289725e-06,
           "upper_bound": 0.5810328329769601
         },
         {
           "steps": 16,
-          "W1_error": 4.868686807185663e-06,
+          "W1_error": 4.868686807144029e-06,
           "upper_bound": 0.29051641648848003
         },
         {
           "steps": 32,
-          "W1_error": 2.433441248200774e-06,
+          "W1_error": 2.4334412481036294e-06,
           "upper_bound": 0.14525820824424002
         }
       ],
@@ -1474,22 +1474,22 @@
       "averaged_products": [
         {
           "steps": 4,
-          "spectator_test_error": 6.023065995987052e-05,
+          "spectator_test_error": 6.023065995990035e-05,
           "epsilon": 0.029133000000000006
         },
         {
           "steps": 8,
-          "spectator_test_error": 8.74962217572189e-06,
+          "spectator_test_error": 8.74962217570937e-06,
           "epsilon": 0.008465999999999987
         },
         {
           "steps": 16,
-          "spectator_test_error": 3.477571334063612e-06,
+          "spectator_test_error": 3.4775713340435565e-06,
           "epsilon": 0.00673200000000001
         },
         {
           "steps": 32,
-          "spectator_test_error": 8.429423589648098e-07,
+          "spectator_test_error": 8.429423589817896e-07,
           "epsilon": 0.0032640000000000342
         }
       ]
@@ -1498,33 +1498,33 @@
       {
         "q": 0.0,
         "initial_gate": 0.325,
-        "final_gate": 0.0008757971182642849,
+        "final_gate": 0.0008757971182643265,
         "stationary_gate": 0.0,
-        "final_TV": 0.0008757971182642849,
+        "final_TV": 0.0008757971182643265,
         "upper_TV": 0.001201805707856953
       },
       {
         "q": 0.3,
         "initial_gate": 0.3175,
-        "final_gate": 0.15000000000000002,
+        "final_gate": 0.14999999999999986,
         "stationary_gate": 0.15,
-        "final_TV": 0.0007664896057859721,
+        "final_TV": 0.0007664896058690446,
         "upper_TV": 0.001174071729983331
       },
       {
         "q": 0.8,
         "initial_gate": 0.47000000000000003,
-        "final_gate": 0.4,
+        "final_gate": 0.3999999999999999,
         "stationary_gate": 0.4,
-        "final_TV": 0.000998820704896198,
+        "final_TV": 0.0009988207048962396,
         "upper_TV": 0.0011278484335272944
       },
       {
         "q": 1.0,
         "initial_gate": 0.55,
-        "final_gate": 0.5000000000000001,
+        "final_gate": 0.5,
         "stationary_gate": 0.5,
-        "final_TV": 0.0011093591153487903,
+        "final_TV": 0.0011093591153487348,
         "upper_TV": 0.0011093591149448799
       }
     ],

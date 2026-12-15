@@ -29,11 +29,12 @@ The worked example uses `sigma_Z = 0.002`. The reference table in
 `zeno/epochs.csv` uses `sigma_Z = 0.020`. See the [output guide](zeno/README.md)
 for the corresponding JSON fields and the six DESI DR2 radial inputs.
 
-The three new programs passed individually. The supplied `run_summary.json`
-and `tested_environment.json` record the 2.0.0 run. The combined run and
-final manuscript hash are pending. See the [verification record](VERIFICATION_REPORT.md).
+**23/23 programs passed** in the [recorded run](run_summary.json) with Python 3.12.16.
+See the [verification report](VERIFICATION_REPORT.md) for per-program logs
+and the [source manifest](source_manifest.json) for the SHA-256 digest of the
+WESH v2.1 manuscript.
 
-## Version 2.0.0
+## Version 2.0.0 archive
 
 This version aligns six programs with `main_40_armonizzato.tex`; the other
 fourteen programs and the BBN inputs are unchanged. The manuscript source is
@@ -55,7 +56,7 @@ identified by SHA-256 in `source_manifest.json` and is not redistributed.
 The BBN endpoint is unchanged. Its amplitude-bound consequences are approximately
 `r_bi*w_bi^2 <= 1.0e-7` at `q=1/2`, `q*(1-q) <= 2.5e-8` at unit coupling,
 and `(1-q)/2 <= 1.25e-8` near alignment at unit coupling.
-See `RELEASE_NOTES.md` and `VERIFICATION_REPORT.md` for the supplied execution.
+See the [archived verification record](https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/v2.0.0/VERIFICATION_REPORT.md) for that execution.
 
 ## Run the checks
 
@@ -65,10 +66,11 @@ and then run all 23 programs, use
 ```sh
 python -B verify_integrity.py
 python -m pip install -r requirements.txt
-python -B run_all.py
+python -B run_all.py --jobs 1
 ```
 
-The 2.0.0 run used `requirements-tested.txt` with Python 3.12.10.
+To reproduce the recorded environment, use Python 3.12.16 and install
+`requirements-tested.txt` in place of `requirements.txt`.
 All scientific checks run locally without network access or GPU/QPU
 hardware. `run_all.py` works from any working directory. It verifies the explicit
 script inventory, writes a log beside each program, regenerates the numerical
@@ -98,7 +100,7 @@ python section09/verify_wesh_section9.py
 | [`zeno/`](zeno/README.md) | Bilocal activity, response covariance, radial DESI DR2 inputs and outputs |
 | `inputs/BBN_inputs.json` | Observational values and benchmark assumptions |
 | `MANUSCRIPT_MAP.md` | Program-to-equation correspondence and exact coverage |
-| `run_summary.json`, `tested_environment.json` | Recorded execution and environment for 2.0.0 |
+| `run_summary.json`, `tested_environment.json` | Recorded execution and environment for 2.1.0 |
 | `SHA256SUMS.txt`, `source_manifest.json` | File integrity and input-source provenance |
 
 ## Primordial-abundance benchmark
