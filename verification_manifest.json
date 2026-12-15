@@ -1,5 +1,5 @@
 {
-  "package_version": "2.0.0",
+  "package_version": "2.1.0",
   "scripts": [
     "appendixE/verify_wesh_appendixE.py",
     "appendixEG/verify_review_refinements.py",
@@ -20,6 +20,9 @@
     "section08/verify_section8_refinements.py",
     "section08/verify_wesh_section8.py",
     "section09/verify_wesh_section9.py",
-    "section09/verify_wesh_section9_refinement.py"
+    "section09/verify_wesh_section9_refinement.py",
+    "zeno/micro21.py",
+    "zeno/transfer.py",
+    "zeno/sample_history.py"
   ]
 }

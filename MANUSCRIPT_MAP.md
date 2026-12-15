@@ -1,9 +1,8 @@
 # Manuscript-to-code map
 
-The table identifies the calculations exercised by each program. Equation and
-proposition labels refer to the aligned manuscript source; the labels remain
-stable under renumbering. The input source hash is recorded in
-`source_manifest.json`. The manuscript itself is not duplicated in this bundle.
+Each program is listed with the manuscript labels for the calculations it
+checks. The labels remain stable under renumbering. See `source_manifest.json`
+for archive provenance and manuscript alignment status.
 
 | Program | Location | Checks | Manuscript labels |
 |---|---|---|---|
@@ -27,6 +26,9 @@ stable under renumbering. The input source hash is recorded in
 | [`appendixG/verify_wesh_appendixG.py`](appendixG/verify_wesh_appendixG.py) | G | Residual equation, truncated cone, thermal transport, confidence and likelihood-ratio diagnostics | `eq:app-general-mixed-equation-residual`, `eq:app-truncated-radiation-cone`, `eq:app-bbn-likelihood-ratio-coverage` |
 | [`appendixEG/verify_review_refinements.py`](appendixEG/verify_review_refinements.py) | E–G | Ambient embedding, Gauss sign, window remainder and likelihood monotonicity | `prop:app-conformal-kernel`, `eq:app-window-forcing-covariance`, `eq:app-bbn-likelihood-ratio-coverage` |
 | [`extensions/verify_current_results.py`](extensions/verify_current_results.py) | 2.5, 3.5, 8.5; A–C, F | Physical algebra and negativity-preserving embeddings, sector weights, finite generator/coupling constants, W_1 flow examples, activity/purity, Bell relaxation and inherited amplitude | `eq:dirac-reduced-map`, `eq:app-isometric-gate`, `eq:app-sector-weight-dynamics`, `eq:app-sector-quadratic-budget`, `eq:app-generator-flow-bounds`, `eq:app-finite-flow-constants`, `eq:app-frozen-flow-error`, `eq:app-prescribed-product-error`, `eq:app-gate-controlled-stability`, `eq:activity-purity-decomposition`, `prop:app-bell-relaxation`, `eq:inherited-epoch-memory` |
+| [`zeno/micro21.py`](zeno/micro21.py) | 5.5, F.1 | Even mixer, reduced dynamics, matrix comparison, rate envelope and peak tests | `eq:zeno-mixer`, `prop:zeno-rate`, `eq:zeno-rate`, `eq:zeno-slope`, `eq:zeno-envelope`, `eq:zeno-linear-law`, `eq:zeno-ode` |
+| [`zeno/transfer.py`](zeno/transfer.py) | 10.2, G.5 | Inherited BBN dispersion, conserved response, radial covariance ratio and DESI DR2 illustration | `eq:zeno-kernel`, `eq:zeno-bao`, `eq:zeno-ratio`, `eq:zeno-memory`, `eq:zeno-bbn`, `eq:zeno-transport`, `eq:zeno-dust` |
+| [`zeno/sample_history.py`](zeno/sample_history.py) | 10.2, G.5 | Joint sampling of source and response, covariance check | `eq:zeno-kernel`, `eq:zeno-transport` |
 
 ## Coverage of the appendices
 
@@ -41,6 +43,8 @@ zero and upper bound `r_bi*w_bi^2/8`; it does not assert a positive local floor.
 D checks explicit time-change examples and covariance bookkeeping; its general
 optional-sampling and stochastic-Fubini proofs remain in the manuscript.
 E and G combine symbolic calculations with numerical diagnostics.
+The [Zeno checks](zeno/README.md) cover the numerical peak bounds in F.1
+and the conserved-response covariance on a prescribed geometry in G.5.
 
 The additional `extensions` program checks formulas already in the manuscript.
 It introduces no new physical assumptions or observations. Passed numerical

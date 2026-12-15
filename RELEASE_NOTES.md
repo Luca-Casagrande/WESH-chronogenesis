@@ -1,3 +1,15 @@
+# Version 2.1.0 (in preparation)
+
+- Add three [verification programs](zeno/README.md) for bilocal activity,
+  the homogeneous conserved response and joint source-response sampling.
+- Record six radial DESI DR2 measurements and their provenance. The radial
+  comparison fixes the background geometry and the sound horizon.
+- Expand the verification inventory and manuscript map from 20 to 23 programs.
+  Keep all earlier programs, BBN inputs and the runner unchanged.
+
+The three additions passed individually. The [verification record](VERIFICATION_REPORT.md)
+distinguishes these checks from the historical 2.0.0 run.
+
 # Version 2.0.0
 
 Align the reproducibility supplement with `main_40_armonizzato.tex`.

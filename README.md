@@ -7,12 +7,31 @@ ORCID: [0009-0007-6645-2316](https://orcid.org/0009-0007-6645-2316)
 Computational companion to **A dissipative time-field completion of
 Wheeler–DeWitt dynamics: chronogenesis and a conserved cosmological response**.
 
-This package reproduces the finite event construction, geometric response,
-causal-volume statistics and compressed primordial-abundance benchmark used in
-the manuscript. It contains **20 executable verification programs**, documented
-inputs and the outputs of a complete run. The checks include symbolic identities,
-finite matrices, ODE integrations and seeded sampling of the declared statistical
-reference models.
+The **23 verification programs** cover the finite event model, the conserved
+cosmological response, causal-volume statistics and the compressed
+primordial-abundance benchmark.
+
+## Version 2.1.0
+
+Three programs in [zeno/](zeno/README.md) connect the bilocal event rate
+to the time dependence of the source and its radial BAO covariance.
+The original twenty programs and BBN inputs are unchanged.
+
+- `micro21.py` checks the projected mixer, the reduced dynamics and the height
+  and position of the activity peak (Sec. 5.5 and Appendix F.1).
+- `transfer.py` compares the inherited BBN dispersion at a matched late
+  response. The predicted radial covariance ratio is **0.66523** for linear
+  activity and **1** for constant activity on the specified reference geometry.
+- `sample_history.py` checks the covariance of the jointly sampled source
+  and response (Sec. 10.2 and Appendix G.5).
+
+The worked example uses `sigma_Z = 0.002`. The reference table in
+`zeno/epochs.csv` uses `sigma_Z = 0.020`. See the [output guide](zeno/README.md)
+for the corresponding JSON fields and the six DESI DR2 radial inputs.
+
+The three new programs passed individually. The supplied `run_summary.json`
+and `tested_environment.json` record the 2.0.0 run. The combined run and
+final manuscript hash are pending. See the [verification record](VERIFICATION_REPORT.md).
 
 ## Version 2.0.0
 
@@ -40,16 +59,17 @@ See `RELEASE_NOTES.md` and `VERIFICATION_REPORT.md` for the supplied execution.
 
 ## Run the checks
 
-Python 3.10 or newer is required; the supplied run uses Python 3.12.10. Create a
-virtual environment, install the dependencies, then run the suite:
+Use Python 3.10 or newer in a virtual environment. To check a fresh copy
+and then run all 23 programs, use
 
 ```sh
+python -B verify_integrity.py
 python -m pip install -r requirements.txt
-python run_all.py
+python -B run_all.py
 ```
 
-For the exact tested dependency versions, use `requirements-tested.txt` with
-Python 3.12.10. All scientific checks run locally without network access or GPU/QPU
+The 2.0.0 run used `requirements-tested.txt` with Python 3.12.10.
+All scientific checks run locally without network access or GPU/QPU
 hardware. `run_all.py` works from any working directory. It verifies the explicit
 script inventory, writes a log beside each program, regenerates the numerical
 outputs and records execution status in `run_summary.json`. It exits nonzero on
@@ -75,9 +95,10 @@ python section09/verify_wesh_section9.py
 | `section06`–`section09` | Conserved response, cosmology, inherited radiation and BBN calculations |
 | `appendixE`, `appendixG`, `appendixEG` | Geometric modes, cosmological integrals and statistical checks |
 | `extensions` | Current-manuscript algebra, flow bounds, activity/purity and relaxation checks |
+| [`zeno/`](zeno/README.md) | Bilocal activity, response covariance, radial DESI DR2 inputs and outputs |
 | `inputs/BBN_inputs.json` | Observational values and benchmark assumptions |
 | `MANUSCRIPT_MAP.md` | Program-to-equation correspondence and exact coverage |
-| `run_summary.json`, `tested_environment.json` | Execution record and tested environment |
+| `run_summary.json`, `tested_environment.json` | Recorded execution and environment for 2.0.0 |
 | `SHA256SUMS.txt`, `source_manifest.json` | File integrity and input-source provenance |
 
 ## Primordial-abundance benchmark
@@ -120,5 +141,4 @@ experiments or nuclear-network/CMB likelihood calculation.
 
 Please cite the manuscript and the exact archived release used for reproduction.
 `CITATION.cff` supplies authorship and package metadata.
-The package version is `2.0.0`; its
-creation does not imply publication or acceptance of the manuscript.
+The package version is `2.1.0`. It carries no implication of manuscript acceptance.

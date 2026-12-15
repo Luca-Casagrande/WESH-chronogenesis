@@ -1,13 +1,14 @@
 {
-  "package_version": "2.0.0",
+  "package_version": "2.1.0",
   "input_archive": {
     "name": "WESH_Online_Resource_1.zip",
     "sha256": "fc166cd3824317523b313473f86a86edda66c047c5e9ee26d6edc9001c26c071"
   },
   "manuscript_alignment": {
-    "source_name": "main_40_armonizzato.tex",
-    "sha256": "4cd89f32b086881d9011942c5ab05cb02df1841e2fb425ff17745b06aebf0c64",
-    "method": "Stable equation/proposition labels; no manuscript source redistributed."
+    "status": "pending",
+    "source_name": null,
+    "sha256": null,
+    "method": "Stable equation and proposition labels checked for the three new programs. The final v2.1 manuscript hash is pending the two release-link updates."
   },
   "scripts": [
     {
@@ -135,11 +136,54 @@
       "source_sha256": "92c579715e8ec10845105475508329a03e28cc2e3835c93fd7ba3e98c97fe837",
       "distributed_sha256": "92c579715e8ec10845105475508329a03e28cc2e3835c93fd7ba3e98c97fe837",
       "change": "Source unchanged."
+    },
+    {
+      "path": "zeno/micro21.py",
+      "source_sha256": "3da523766f71e5a9b0d9f7d0cce2494dac60903f86cb843951e75544477160ce",
+      "distributed_sha256": "3da523766f71e5a9b0d9f7d0cce2494dac60903f86cb843951e75544477160ce",
+      "change": "Added in 2.1.0 from zeno_archive without changes."
+    },
+    {
+      "path": "zeno/transfer.py",
+      "source_sha256": "25d728b697c924f27d7cc04c412f77d97767de08d4ba58f74a515ed41c4d3864",
+      "distributed_sha256": "25d728b697c924f27d7cc04c412f77d97767de08d4ba58f74a515ed41c4d3864",
+      "change": "Added in 2.1.0 from zeno_archive without changes."
+    },
+    {
+      "path": "zeno/sample_history.py",
+      "source_sha256": "eeb72064eabd7d19ae56f3a3e0f603d80d0423df72fd25cbd20985885ea26c10",
+      "distributed_sha256": "eeb72064eabd7d19ae56f3a3e0f603d80d0423df72fd25cbd20985885ea26c10",
+      "change": "Added in 2.1.0 from zeno_archive without changes."
     }
   ],
   "update_archive": {
     "name": "WESH_repo_script_aggiornati.zip",
     "sha256": "372a629a2e6b3e616341d3b4922dd4d98607a5449389cd4a951c89bc639259a5",
     "method": "Six replacement scripts. Original input_archive and source_sha256 fields retain the earlier provenance; update_source_sha256 identifies each supplied replacement. Distributed text uses LF line endings."
+  },
+  "manuscript_alignment_history": {
+    "2.0.0": {
+      "source_name": "main_40_armonizzato.tex",
+      "sha256": "4cd89f32b086881d9011942c5ab05cb02df1841e2fb425ff17745b06aebf0c64",
+      "method": "Stable equation/proposition labels; no manuscript source redistributed."
+    }
+  },
+  "zeno_archive": {
+    "name": "WESH_2.1_zeno.zip",
+    "sha256": "a84298367686a981db402c210e054d07f8c6c248fe064ff1e65d09b3dd73f140",
+    "method": "Eight files copied without changes. The three program hashes refer to this archive."
+  },
+  "zeno_input": {
+    "path": "zeno/desi_dr2_radial.csv",
+    "sha256": "a37910d7804866ead2220cfec1f00d1cf5d30612fce9dbad8906f020f8abb974",
+    "source": "DESI DR2 Results II, Table IV",
+    "doi": "10.1103/tr6y-kpc6",
+    "columns": [
+      "tracer",
+      "z",
+      "DH_over_rd",
+      "sd"
+    ],
+    "description": "Six radial D_H/r_d measurements and their quoted standard deviations in chronological order."
   }
 }
