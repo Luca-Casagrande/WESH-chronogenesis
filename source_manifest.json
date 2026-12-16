@@ -5,8 +5,8 @@
     "sha256": "fc166cd3824317523b313473f86a86edda66c047c5e9ee26d6edc9001c26c071"
   },
   "manuscript_alignment": {
-    "source_name": "Casagrande_WESH_v2.1_final.tex",
-    "sha256": "db2e69831ecc54b173b4bbbc58565b3c3bedf942647a5086e6192a89fd1ab6c6",
+    "source_name": "Casagrande_WESH_v2.1_Zenodo.tex",
+    "sha256": "315c14abcbf7aaf1712162e731bd5f2a78f1b56de9d51a44ed4e07b7599e0e57",
     "method": "All 79 distinct manuscript labels in MANUSCRIPT_MAP.md occur exactly once in the v2.1 source. Both repository references point to v2.1.0. The source is not redistributed."
   },
   "scripts": [
