@@ -1,67 +1,56 @@
 # WESH chronogenesis
-## Reproducibility supplement · Online Resource 1
 
-**Luca Casagrande** · Independent researcher, Portogruaro, Italy  
-ORCID: [0009-0007-6645-2316](https://orcid.org/0009-0007-6645-2316)
+**Luca Casagrande** · Independent researcher, Portogruaro, Italy · [ORCID 0009-0007-6645-2316](https://orcid.org/0009-0007-6645-2316)
 
-Computational companion to **A dissipative time-field completion of
-Wheeler–DeWitt dynamics: chronogenesis and a conserved cosmological response**.
+The Weak Entanglement Symmetry Hypothesis (WESH) relates the emergence of
+physical time to discrete quantum events. This repository follows the
+bilocal event rate from the two-site dynamics to its cosmological tests.
 
-The **23 verification programs** cover the finite event model, the conserved
-cosmological response, causal-volume statistics and the compressed
-primordial-abundance benchmark.
+| Work | Read | Reproduce |
+|---|---|---|
+| **WESH v2.1** · Chronogenesis and the conserved cosmological response | [Paper on Zenodo](https://doi.org/10.5281/zenodo.25281822) · [Equations and code](MANUSCRIPT_MAP.md) | [Software v2.1.0][v21] · [23 verification programs](VERIFICATION_REPORT.md) |
+| **Paper II** · Cosmological tests | [Analysis guide][guide] · [Results by sprint](#paper-ii) | [Numerical snapshot][snapshot] · [Working branch][branch] |
 
-## Version 2.1.0
+## Paper II
 
-Three programs in [zeno/](zeno/README.md) connect the bilocal event rate
-to the time dependence of the source and its radial BAO covariance.
-The original twenty programs and BBN inputs are unchanged.
+The numerical results are available while the manuscript is in preparation.
+Sprint 1 uses simulated observations. Sprints 2 and 3 use DESI DR2 baryon acoustic
+oscillations, Pantheon+ supernovae, compressed CMB acoustic constraints and
+primordial abundances.
 
-- `micro21.py` checks the projected mixer, the reduced dynamics and the height
-  and position of the activity peak (Sec. 5.5 and Appendix F.1).
-- `transfer.py` compares the inherited BBN dispersion at a matched late
-  response. The predicted radial covariance ratio is **0.66523** for linear
-  activity and **1** for constant activity on the specified reference geometry.
-- `sample_history.py` checks the covariance of the jointly sampled source
-  and response (Sec. 10.2 and Appendix G.5).
+| Sprint | Analysis · technical notes in Italian | Results |
+|:---:|---|---|
+| 0 | [Light-cone volumes, causal covariance and transfer][s0] | [13 mathematical checks][log0] |
+| 1 | [DESI DR2 forecasts, geometry and acoustic response][s1] | [BAO forecasts][bao] · [Acoustic response][acoustic] |
+| 2 | [Joint inference with a positive mean cosmological term][s2] | [Five-model comparison][fit] · [Prior sensitivity][prior] · [Wiener reconstruction][path] |
+| 3 | [Coupled evolution with a zero mean cosmological term][s3] | [Survival and acceleration][survival] · [Marginal likelihood by rate][rate] · [Numerical checks][checks] |
 
-The worked example uses `sigma_Z = 0.002`. The reference table in
-`zeno/epochs.csv` uses `sigma_Z = 0.020`. See the [output guide](zeno/README.md)
-for the corresponding JSON fields and the six DESI DR2 radial inputs.
+The table points to [commit `76eee12`][snapshot]. The [reproduction guide][guide]
+covers offline data preparation, the [integrated Sprint 1 forecast][forecast] and the
+stored results for Sprints 2 and 3.
 
-**23/23 programs passed** in the [recorded run](run_summary.json) with Python 3.12.16.
-See the [verification report](VERIFICATION_REPORT.md) for per-program logs
-and the [source manifest](source_manifest.json) for the SHA-256 digest of the
-WESH v2.1 manuscript.
+## WESH v2.1
 
-## Version 2.0.0 archive
+[*A dissipative time-field completion of Wheeler–DeWitt dynamics: chronogenesis and a conserved cosmological response*](https://doi.org/10.5281/zenodo.25281822)
 
-This version aligns six programs with `main_40_armonizzato.tex`; the other
-fourteen programs and the BBN inputs are unchanged. The manuscript source is
-identified by SHA-256 in `source_manifest.json` and is not redistributed.
+The [manuscript map](MANUSCRIPT_MAP.md) links each verification program to
+its equations and propositions. The [recorded run](run_summary.json) passed
+**23 of 23 checks** with [Python 3.12.16](tested_environment.json).
 
-- The entanglement gate averages conditional pair correlations, weighted by
-  capped negativity, over the law and then takes one half the trace norm.
-  It depends on the law, not just its barycenter.
-- Vertex response weights are zero: vertex events calibrate time while edge
-  innovations supply the curvature response (Proposition 4.5).
-- The Bell realization has
-  `sigma_eff^2 = (r_bi * w_bi^2 / 2) * q * (1-q)`, with no local floor.
-  The aligned active stationary sector is checked through the finite identities
-  of Proposition 5.3; its unique barycenter does not imply a unique phase law.
-- The Appendix C examples use the updated finite constants and `W_1` estimates
-  for frozen-flow approximation and initial-law stability. The short coupling
-  exposure is intentionally `0.1`.
+| Subject | Code and data |
+|---|---|
+| Quantum events and local time | [Physical lifts](section02/) · [Entanglement gate](section03/) · [Time change and matching](section04/) · [Bell realization](section05/) |
+| Gravitational response | [Conservation and geometry](section06/) · [FRW dynamics](section07/) · [Causal volumes and radiation](section08/) |
+| Big Bang nucleosynthesis (BBN) | [Abundance calculations](section09/) · [Inputs](inputs/BBN_inputs.json) · [Duration sensitivity](section09/duration_sensitivity.csv) |
+| Quantum Zeno regime | [Activity](zeno/micro21.py) · [Cosmological transfer](zeno/transfer.py) · [Joint sampling](zeno/sample_history.py) · [Output guide](zeno/README.md) |
+| Additional checks | [Appendix E](appendixE/) · [Appendix G](appendixG/) · [E and G refinements](appendixEG/) · [Algebra and flow bounds](extensions/) |
 
-The BBN endpoint is unchanged. Its amplitude-bound consequences are approximately
-`r_bi*w_bi^2 <= 1.0e-7` at `q=1/2`, `q*(1-q) <= 2.5e-8` at unit coupling,
-and `(1-q)/2 <= 1.25e-8` near alignment at unit coupling.
-See the [archived verification record](https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/v2.0.0/VERIFICATION_REPORT.md) for that execution.
+<details>
+<summary>Run the 23 programs in the v2.1.0 supplement</summary>
 
-## Run the checks
-
-Use Python 3.10 or newer in a virtual environment. To check a fresh copy
-and then run all 23 programs, use
+Use a fresh copy of the [v2.1.0 release][v21] and a Python 3.10+ virtual
+environment. Verify the files first. The runner replaces the supplied
+logs, numerical outputs and execution records.
 
 ```sh
 python -B verify_integrity.py
@@ -69,78 +58,67 @@ python -m pip install -r requirements.txt
 python -B run_all.py --jobs 1
 ```
 
-To reproduce the recorded environment, use Python 3.12.16 and install
-`requirements-tested.txt` in place of `requirements.txt`.
-All scientific checks run locally without network access or GPU/QPU
-hardware. `run_all.py` works from any working directory. It verifies the explicit
-script inventory, writes a log beside each program, regenerates the numerical
-outputs and records execution status in `run_summary.json`. It exits nonzero on
-missing, failed or timed-out checks. `tested_environment.json` records the actual
-versions and platform. Re-running overwrites the supplied generated outputs.
+For the recorded environment, use Python 3.12.16 and
+[requirements-tested.txt](requirements-tested.txt). The programs run
+locally on a CPU. See the [verification report](VERIFICATION_REPORT.md)
+for individual logs and the [source manifest](source_manifest.json)
+for the manuscript digest.
 
-On a freshly extracted copy, `python verify_integrity.py` checks the delivered
-snapshot against `SHA256SUMS.txt`. Regenerating outputs changes execution times
-and may change last-place floating-point digits, so verify integrity before
-re-running the suite. See `VERIFICATION_REPORT.md` for the supplied run.
+</details>
 
-For example, to reproduce the BBN calculations alone:
+<details>
+<summary>Radial BAO and primordial-abundance benchmarks</summary>
+
+On the reference geometry, the predicted radial covariance ratio is
+**0.66523** for linear activity and **1** for constant activity.
+The [radial example](zeno/transfer.py) uses [six DESI redshifts](zeno/desi_dr2_radial.csv) and `sigma_Z = 0.002`.
+The [epoch table](zeno/epochs.csv) uses `sigma_Z = 0.020`.
+The [output guide](zeno/README.md) identifies the corresponding fields.
+
+The BBN benchmark uses the BBN+Yp+D row of Table 2 and the central abundance
+scalings in Eqs. (8)–(9) of [Yeh et al. (2026)](https://doi.org/10.3847/1538-4357/ae879c).
+For fifty e-folds of ideal radiation, zero initial response and unit thermal
+transfer, the one-history Gaussian compression gives the nominal 95%
+endpoint `sigma_95 = 1.1169466252e-4` with `B(50) = 8383.37677099`.
+The separate typical-history tolerance is approximately `1.82351e-5`.
 
 ```sh
-python section09/verify_wesh_section9.py
+python -B section09/verify_wesh_section9.py
 ```
 
-## What the package contains
-
-| Path | Content |
-|---|---|
-| `section02`–`section05` | Physical lifts, event law, time changes, matching and Bell realization |
-| `section06`–`section09` | Conserved response, cosmology, inherited radiation and BBN calculations |
-| `appendixE`, `appendixG`, `appendixEG` | Geometric modes, cosmological integrals and statistical checks |
-| `extensions` | Current-manuscript algebra, flow bounds, activity/purity and relaxation checks |
-| [`zeno/`](zeno/README.md) | Bilocal activity, response covariance, radial DESI DR2 inputs and outputs |
-| `inputs/BBN_inputs.json` | Observational values and benchmark assumptions |
-| `MANUSCRIPT_MAP.md` | Program-to-equation correspondence and exact coverage |
-| `run_summary.json`, `tested_environment.json` | Recorded execution and environment for 2.1.0 |
-| `SHA256SUMS.txt`, `source_manifest.json` | File integrity and input-source provenance |
-
-## Primordial-abundance benchmark
-
-The documented source is T.-H. Yeh et al., *The LBT Yp Project. V. Cosmological
-Implications of a New Determination of Primordial 4He*, **Astrophysical Journal
-1008, 241 (2026)**, DOI [10.3847/1538-4357/ae879c](https://doi.org/10.3847/1538-4357/ae879c).
-The adopted input is Table 2, **BBN+Yp+D**, together with the central abundance
-scalings in Eqs. (8)–(9). The BBN+CMB row is not used.
-
-For fifty e-folds of ideal radiation, zero initial response and thermal transfer
-factor one, the one-history Gaussian-compression test gives
-
-```text
-sigma_95 = 1.1169466252e-4
-B(50)    = 8383.37677099
-```
-
-This is a nominal 95% confidence endpoint in the stated sampling model. The
-separate typical-history tolerance is approximately `1.82351e-5`; the suite
-reports both quantities and the associated coverage and template diagnostics.
-
-The source PDF is not redistributed. Numerical inputs are explicitly recorded
-in this package. An optional source-text check can be run on a separately
-obtained publisher PDF:
+An optional source-text check uses a local copy of the publisher PDF.
 
 ```sh
 python -m pip install -r requirements-optional.txt
-python section09/verify_wesh_section9_refinement.py --published-pdf PATH_TO_PDF
+python -B section09/verify_wesh_section9_refinement.py --published-pdf PATH_TO_PDF
 ```
 
-The default suite does not re-fetch or re-verify the publisher PDF.
+</details>
 
-## Scope and citation
+## Versions and citation
 
-These are computational checks of the specified models and calculations. The
-analytic proofs are in the manuscript. Synthetic samples are labelled in the
-programs; the package contains no new observational measurements, hardware
-experiments or nuclear-network/CMB likelihood calculation.
+For WESH v2.1, cite the [Zenodo paper](https://doi.org/10.5281/zenodo.25281822)
+and the [software release][v21]. For the Paper II calculations, include the
+[exact commit][snapshot] used for reproduction.
 
-Please cite the manuscript and the exact archived release used for reproduction.
-`CITATION.cff` supplies authorship and package metadata.
-The package version is `2.1.0`. It carries no implication of manuscript acceptance.
+[Citation metadata](CITATION.cff) · [Release history](RELEASE_NOTES.md) · [Version 2.0.0 archive][v20] · [File checksums](SHA256SUMS.txt)
+
+[v21]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/v2.1.0
+[v20]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/v2.0.0
+[branch]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/paper-ii/cosmology
+[snapshot]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/76eee124c8321d54c016d0148a288bcbc6be57a6
+[guide]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/README.md
+[forecast]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/sprint1.py
+[s0]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/SPRINT0.txt
+[s1]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/SPRINT1.txt
+[s2]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/SPRINT2.txt
+[s3]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/SPRINT3.txt
+[log0]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint0_math.log
+[bao]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint1_desi.log
+[acoustic]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint1_extensions.log
+[fit]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint2_fit.log
+[prior]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint2_sensitivity.log
+[path]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/results/sprint2/WESH-Z_path.csv
+[survival]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/results/sprint3/prior.csv
+[rate]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/results/sprint3/rate.csv
+[checks]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/zero_summary.log
