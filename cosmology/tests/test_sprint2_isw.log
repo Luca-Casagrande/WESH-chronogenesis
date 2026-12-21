@@ -1,0 +1,21 @@
+input amplitude 0.0
+closure Lambda
+H0 67.5
+w_range [-1.0, -1.0]
+max_rel_H_error 9.044476279029823e-11
+max_rel_H_between 0.0
+ISW_max_rel_coarse_change 0.0027128006342354016
+ISW_max_abs_change_in_fractional_contrast 0.0
+TT_unlensed_Dl_uK2 ell=2 reference suppressed 1023.2528330175084 1023.2528330175084 max relative change 0.0
+ISW_auto_Dl_uK2 ell=2 reference suppressed 334.868697145593 334.868697145593 max relative change 0.0
+input amplitude 0.006
+closure ppf
+H0 68.1634066050106
+w_range [-1.0125564580379536, -0.987443504370439]
+max_rel_H_error 9.035971970661194e-11
+max_rel_H_between 0.0
+ISW_max_rel_coarse_change 0.0026211939233624637
+ISW_max_abs_change_in_fractional_contrast 4.6748227449100455e-06
+TT_unlensed_Dl_uK2 ell=2 reference suppressed 1030.212194769976 1040.3967493868872 max relative change 0.00988588047065897
+ISW_auto_Dl_uK2 ell=2 reference suppressed 342.3859421472834 342.1480419992731 max relative change 0.0018815964613219105
+PASS Lambda and analytic crossing controls

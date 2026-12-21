@@ -1,0 +1,250 @@
+WESH | Paper II | Sprint 2
+Inferenza congiunta con densità media positiva
+Luca Casagrande
+
+Riferimento    https://doi.org/10.5281/zenodo.25281822
+Repository     https://github.com/Luca-Casagrande/WESH-chronogenesis
+
+RISULTATO
+
+Quanto pesano le abbondanze primordiali nella scelta fra la legge
+proporzionale all'età e l'attività costante? Con la stessa prior sulla
+risposta tardiva dei due modelli conservati, le evidenze sono quasi uguali
+per DESI DR2, Pantheon+ e CMB acustica. Aggiungendo elio e deuterio il
+rapporto delle evidenze passa da 1,05 a 2,45 a favore di WESH-Z.
+Il contributo predittivo delle abbondanze, condizionato alle altre sonde,
+è quindi un fattore 2,34. La penalizzazione interessa soprattutto WESH-C.
+
+                                    ln B rispetto a LCDM
+Prior comune sulla risposta       WESH-Z      WESH-C      EPL-M1     B(Z/C)
+Senza abbondanze                   +0,173      +0,125      +0,581      1,05
+Con abbondanze                     +0,180      -0,717      +0,487      2,45
+Con abbondanze, tetto dimezzato     +0,049      -0,252      +0,187      1,35
+Con abbondanze, uniforme in var.   +0,260      -1,227      +0,640      4,43
+
+Si confrontano le dispersioni teoriche di H²/H_ref² a z=0,934 sul fondo
+comune h*=0,676, omega_cb=0,1415. La prior è uniforme tra zero e
+0,00876263 in rms, il massimo comune agli intervalli sotto indicati.
+Corrisponde a sigma_Z <= 0,00045083, sigma_C <= 0,00012 e sigma_EPL
+<= 0,00022603. Le ampiezze coincidono come dispersioni al pivot sul fondo
+di riferimento. A geometria variabile coincidono solo approssimativamente.
+Questo test isola la forma nel dominio di sovrapposizione. Il benchmark
+WESH v2.1, sigma_Z=0,002, cade al di fuori di tale dominio. Abbiamo
+rifatto le integrazioni su supporto comune con e senza le due abbondanze.
+Nel secondo caso rimane il vincolo fisico N_nu>0 su tutta la distribuzione.
+
+Il vantaggio di Z su C è sensibile alla prior. Il confronto con l'ablazione
+istantanea cambia persino ordine fra le due scelte di supporto. I dati non
+identificano ancora la legge di Zenone in modo univoco.
+
+CINQUE MODELLI | INTERVALLI PROPRI DI CIASCUN MODELLO
+
+Modello   k   log Lmax   delta chi²eff   delta AIC     ln Z     ln B/LCDM  Rhat max
+LCDM      3   866,7164       0,000        0,000      856,1232     0,000     1,00051
+w0waCDM   5   870,5739      -7,715       -3,715      855,2709    -0,852     1,00080
+EPL-M1    4   866,7164       0,000       +2,000      856,0396    -0,084     1,00111
+WESH-C    4   866,7164       0,000       +2,000      855,4118    -0,711     1,00182
+WESH-Z    4   866,7164       0,000       +2,000      857,4493    +1,326     1,00089
+
+Le differenze sono riferite a LCDM. k conta le coordinate effettivamente
+variate nel fit compresso. I tre parametri primordiali comuni assenti da
+questa likelihood non incidono sulle differenze. M_B è integrata sempre
+con la stessa prior gaussiana normalizzata. L'AIC è riportato a scopo
+descrittivo, specialmente per le ampiezze sul bordo. Le evidenze integrano
+anche la geometria. Le unità degli osservabili fissano lo zero di ln Z.
+
+Il miglior massimo di likelihood è di w0waCDM. Per i tre modelli stocastici
+il massimo è compatibile numericamente con sigma=0. L'integrale di WESH-Z
+premia un intervallo più ampio di geometrie compatibili con le osservazioni.
+Il rapporto con LCDM è 3,77 con il supporto esteso e 1,20 su quello comune.
+Nel primo caso la mediana di sigma_Z è 0,002068, con quantili 16 e 84
+pari a 0,001113 e 0,003167. La probabilità posteriore sopra 0,002 è 52,5%.
+Il 95° percentile è 0,003699, vicino al tetto adottato di 0,004.
+Il benchmark di v2.1 è compatibile con le osservazioni. La sua vicinanza
+alla mediana dipende dall'intervallo. La mediana di kappa_Z=sigma_Z²/tau_0
+vale 9,81e-24 s^-1 sotto questa stessa prior.
+
+CONTROLLO SPECIFICO DELLA FORMA
+
+Il test separato di calibrazione usa 16.384 simulazioni per ipotesi nulla
+e per scelta della geometria. Conserva le 1.606 coordinate gaussiane e
+proietta le direzioni tangenti della media dopo sbiancamento. M_B è già
+integrata. Il test esclude le due abbondanze per conservare la risposta
+nucleare non lineare nel solo fit completo. Trasferimenti fissi al fondo
+comune, integrazione sulle ampiezze e code superiori a una coda.
+
+Direzioni eliminate       p(Z/LCDM)       p(Z/C)
+h*, omega_b, omega_cb     0,0178(10)      0,2950(36)
+anche w0 e wa             0,2146(32)      0,2779(35)
+
+Prima colonna di probabilità con prior estesa di Z e null LCDM. Seconda
+colonna a risposta comune con null C mediato sulla prior uniforme. Le
+parentesi danno l'errore Monte Carlo sulle ultime cifre. Il primo contrasto
+è sensibile alla libertà nella storia media dell'espansione. Il secondo
+mostra quanto rimanga difficile distinguere le due forme dai soli dati
+geometrici. Queste code locali non calibrano il fattore di Bayes del fit
+congiunto. Nessuna conversione di ln B in sigma.
+
+RICOSTRUZIONE E BASSI MULTIPOLI
+
+Con Y=U/(3 H_ref²), X=zeta/(3 H_ref²) e f_L=Lambda_bar/(3 H_ref²),
+la conservazione dà w_DE=-1+(4/3)(Y-X)/(f_L+Y). In WESH-Z la curva
+valutata su X,Y e geometria medi passa per -1 fra z=0,60 e 0,65.
+
+z         media di Y   sd di Y     w alla media     w mediano     intervallo 16%-84%
+0          0,01037     0,03624       -0,9724         -0,9770       -1,0092   -0,9333
+0,5        0,02865     0,02803       -0,9575         -0,9650       -1,0204   -0,8912
+1          0,00606     0,01835       -1,1317         -1,1147       -1,2814   -0,9974
+2         -0,01284     0,01493       -1,2285         -1,2081       -1,7294   -0,8522
+
+Le medie e varianze di Wiener comprendono la distribuzione dei parametri
+e l'aggiornamento della variabile BBN. Per i quantili puntuali di w sono
+stati usati 16.384 campioni congiunti locali di X e Y. La curva alla
+media non è la media del rapporto. Le bande puntuali non danno una
+probabilità di attraversamento. A z=4 la densità oscura è positiva solo
+nel 59,8% dei campioni. In prossimità dello zero il rapporto è instabile.
+
+CAMB 2.0.5 sulla curva media Z fra z=0 e 4. A parità di H(z), confronto
+tra fluido con c_s²=1 e prosecuzione PPF per il crossing, e controllo
+che annulla le sorgenti perturbative dirette del settore oscuro in gauge
+sincrona. In DarkEnergyPPF.f90 righe 87 e 114 e DarkEnergyFluid.f90 riga
+105 il flag no_perturbations azzera i contributi diretti di densità e
+momento, con il relativo termine PPF. La sorgente ottica delle altre
+specie rimane attiva. Si tratta di una realizzazione fenomenologica
+più restrittiva del solo annullamento ottico diretto. Il teorema su
+de Sitter di WESH v2.1 non è stato esteso a FRW generale.
+
+Massima variazione relativa fra ell=2 e 30 sulla storia media scelta
+4,52% nel TT scalare senza lensing, 13,46% nel solo auto-spettro ISW
+tardivo. Lo scarto del contrasto ISW su griglie annidate è 0,000164.
+La continuazione oltre z=4 e il denominatore piccolo al bordo limitano
+l'interpretazione. Questi spettri esplorativi restano esclusi dal fit.
+
+DATI E IPOTESI
+
+DESI DR2. Tredici distanze BAO, ordine e covarianze originali. Nel bin
+Ly-alpha la distanza radiale precede quella trasversa. Le righe vengono
+lette tramite etichetta. Vedi datasets.py per commit e impronte.
+https://arxiv.org/abs/2503.14738
+
+Pantheon+. Tutte le 1.590 curve con zHD>0,01 e covarianza STAT+SYS.
+Si mantiene ogni osservazione ripetuta. D_L=(1+zHEL)D_M(zHD).
+Prior M_B gaussiana di media -19,3 e deviazione 0,50 mag integrata
+come aggiornamento di rango uno. Nessun vincolo locale SH0ES.
+https://arxiv.org/abs/2202.04077
+https://github.com/PantheonPlusSH0ES/DataRelease/tree/82af1443540fa9e046c317545c9b93cbbad573f8
+
+CMB. Compressione CamSpec dell'Appendice A, eq. 35 e 36 di DESI DR2,
+con la covarianza di (100 theta_*, omega_b, omega_cb). Espansione
+termica standard, un neutrino di massa 0,06 eV. Ciascun fondo aggiorna
+r_s, r_d e le epoche corrispondenti. La perturbazione lineare dei due
+orizzonti conserva le rispettive epoche di emissione del fondo. La
+risposta include -delta ln r_d nelle BAO e delta ln r_s - delta ln D_M
+nell'angolo acustico. L'uso della compressione con WESH resta
+un'approssimazione di fondo. Non si aggiunge una seconda misura CMB e
+non si identifica il modo radiativo con una specie in free streaming.
+https://arxiv.org/html/2503.14738v3#A1
+https://arxiv.org/abs/1703.06265
+https://arxiv.org/abs/0808.3125
+https://arxiv.org/abs/2307.13743
+
+BBN. Y_p=0,2458 +/- 0,0013 e 10^5 D/H=2,513 +/- 0,028. Leggi di potenza
+di Yeh et al., eq. 5, 8 e 9. Gli errori teorici residui sono approssimati
+con due varianze indipendenti a omega_b fissato, sottraendo in quadratura
+la dispersione barionica dalle larghezze pubblicate. Nessun secondo prior
+barionico. Quadratura a 64 nodi in log N_nu sul ramo positivo, normalizzata
+con la massa fisica del prior. È un'integrazione delle curve pubblicate
+con accuratezza numerica controllata. Non è una nuova rete nucleare.
+https://arxiv.org/abs/2601.22239
+
+WESH-C e WESH-Z usano la stessa chiusura conservata. Delta N_perp =
+(43/7)[Y_B-Cov(Y_B,X_B) X_B/Var(X_B)] all'epoca di un secondo.
+Costante con inizio della risposta 50 e-fold prima, Zenone con coda
+radiativa analitica. EPL-M1 è l'ablazione lineare istantanea a media
+positiva, con X al posto di Y e (43/7)X_B come proxy a un secondo.
+Questo confronto controlla la scelta della risposta e non valuta la
+versione originale di Model 1 con geometria interamente accoppiata.
+
+Prior uniformi e normalizzate. h*=H_*/100 in [0,56, 0,80] indica il
+fondo prescritto. H_0 realizzato può essere diverso. omega_b in
+[0,020, 0,0245], omega_cb in [0,126, 0,158], w0 in [-1,6, -0,3],
+wa in [-2,5, 1,3], w0+wa < -0,5 con area rinormalizzata per contenere
+l'energia oscura primordiale. Le ampiezze partono da zero, con tetti
+0,004 per Z, 0,00012 per C e 0,002 per l'istantaneo. Sono scelte di
+analisi per esplorare il regime lineare, non limiti ricavati dai dati.
+Il confronto a risposta comune riduce la dipendenza da tetti diversi.
+
+CONTROLLI NUMERICI
+
+Una matrice densa combina 1.590 SN, 13 BAO e 3 coordinate acustiche.
+La 1.607a riga è il modo latente BBN. Le due abbondanze entrano dopo
+il condizionamento. L'algoritmo conserva i termini incrociati e il
+logaritmo del determinante. A ogni nodo la fattorizzazione di Cholesky
+del blocco SN e il complemento di Schur sono algebricamente equivalenti
+alla fattorizzazione congiunta. Nessun taglio di autovettori.
+
+Le catene interpolano su 8 x 4 x 23 x 3 nodi in h*, omega_cb, asinh
+dell'ampiezza e omega_b. Il fondo a sigma=0 viene ricalcolato. Le
+valutazioni dirette senza interpolazione restano disponibili. In 48
+punti posteriori per legge, il massimo scarto assoluto in log L è
+0,000596 per Z, 0,000090 per C e 0,000805 per EPL-M1. Il confronto
+fra due fattorizzazioni dirette sui tre benchmark con 1.607 righe dà
+uno scarto massimo di 3,7e-8. Il limite sigma=0 riproduce LCDM entro
+6e-12 in log L. Questi controlli misurano errori numerici locali.
+
+Quattro catene Metropolis indipendenti per modello, 1.024 iterazioni
+iniziali scartate, 4.096 conservate ciascuna. Rhat split normalizzato
+per ranghi e ripiegato, inclusa log L. ESS bulk minimo 2.655. Le medie
+delle catene e del campionamento pesato concordano entro 0,024 deviazioni
+standard. Per ln Z si usano otto repliche Sobol rimescolate da 8.192
+proposte ciascuna con proposta fissata dopo il pilot. Errore di integrazione
+stimato su ln Z fra 0,00014 e 0,00221. Le repliche non quantificano
+l'incertezza fisica sulle prior o sulle approssimazioni. Una quadratura
+indipendente a sigma fissata conferma la dipendenza dalla geometria.
+
+Controlli sui confronti standard di DESI, tabella con delta chi²_MAP
+DESI + CMB compressa      -8,077 contro -8,0 pubblicato
+DESI + Pantheon+          -4,877 contro -4,9 pubblicato
+Pantheon+ da solo         Omega_m al massimo 0,3316, curvatura 0,0182
+                          contro 0,334 +/- 0,018 pubblicato
+
+I due confronti sono numericamente vicini. Le prior differiscono e nel
+controllo DESI + Pantheon+ omega_b raggiunge il tetto per entrambi i
+modelli. Il confronto pubblicato con CMB completa e lensing riguarda
+un altro insieme di dati. I massimi sono diagnostici. Tutti i rapporti
+di evidenza sono calcolati per integrazione.
+
+RIPRODUZIONE
+
+Linux, Python 3.12.16. Eseguire dalla radice del repository.
+La verifica iniziale ripristina la matrice originale di Pantheon+.
+Il comando replay controlla gli hash, ricalcola le diagnostiche delle
+catene e riapre le tre matrici. La griglia temporanea si rigenera localmente.
+
+python -B -m cosmology.verify_snapshot
+python -m pip install -r cosmology/requirements-sprint2.txt
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B -m cosmology.tests.replay_sprint2
+
+Per rifare l'analisi senza sovrascrivere i risultati consegnati
+
+python -B -m cosmology.pantheon
+python -B -m cosmology.cmb_prior
+python -B -m cosmology.sampling
+python -B -m cosmology.sprint2_grid work/grid
+python -B -m cosmology.mcmc_fit work/grid work/fit
+python -B -m cosmology.tests.test_sprint2_lik work/grid work/fit
+python -B -m cosmology.sensitivity work/grid work/fit
+python -B -m cosmology.calibration
+python -B -m cosmology.cmb_exploratory
+python -B -m cosmology.reconstruction work/grid work/fit
+
+I file in cosmology/results/sprint2/ contengono le coordinate, le log
+likelihood e i pesi delle proposte ammesse, le catene e i loro valori
+di log likelihood. Nei JSON sono indicati ordine, quantili, prior e
+diagnostiche. In *_covariance.npz il vettore upper è il triangolo superiore
+compresa la diagonale in ordine numpy.triu_indices(1607). L'ordine è SN,
+BAO, 100 theta_*, omega_b, omega_cb, Delta N. I residui hanno 1.606
+componenti. Il parametro p contiene h*, omega_b, omega_cb, sigma.
+Gli hash certificano i byte distribuiti. Differenze fra librerie BLAS
+o fra sistemi possono cambiare gli ultimi decimali di una riesecuzione.

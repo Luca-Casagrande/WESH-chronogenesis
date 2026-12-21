@@ -1,4 +1,15 @@
 # WESH chronogenesis
+
+## Paper II · Cosmological tests
+
+The [cosmology package](cosmology/README.md) contains the calculations,
+observational inputs, numerical results and verification logs for Sprints 0–3.
+From the repository root, run `python -B -m cosmology.verify_snapshot` to
+verify the files and restore the Pantheon+ covariance offline.
+
+The original [v2.1.0 supplement](https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/v2.1.0)
+remains available at its release tag. The sections below describe that supplement.
+
 ## Reproducibility supplement · Online Resource 1
 
 **Luca Casagrande** · Independent researcher, Portogruaro, Italy  

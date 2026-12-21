@@ -1,0 +1,8 @@
+Local tangent, Gaussian probes only. Conditional null draws 16384
+matched sigma caps Z,C 0.00045082796384378424 0.00012
+projected mean directions 3 retained 1603
+logB(Z vs LCDM), upper tail under LCDM, MC se [1.2741243318799005, 0.01782117790662191, 0.0010336024164839578]
+logB(Z vs C), upper tail under matched mixture C, MC se [0.0655611659212596, 0.29496490692706745, 0.003562710816546821]
+projected mean directions 5 retained 1601
+logB(Z vs LCDM), upper tail under LCDM, MC se [-0.025778568066388008, 0.21458651205370766, 0.0032073061592199827]
+logB(Z vs C), upper tail under matched mixture C, MC se [0.629053369066876, 0.27793713762587735, 0.0034998612308062447]

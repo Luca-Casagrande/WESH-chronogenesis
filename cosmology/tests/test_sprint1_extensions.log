@@ -1,0 +1,104 @@
+WESH Paper II, Sprint 1 | geometry and acoustic response
+Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0
+ML/REML derivative ratio at variance 0 24.868702791807646
+logdet increments at benchmark, ML REML ratio 5.887294212705612 1.082675512901453 5.437727317696789
+Fixed amplitude, simple tests. F1, F2 powers (5%, one-sided 3 sigma)
+  known geometry [0.80826861 0.6408158 ] [0.1993734  0.03069258]
+  Gaussian anchor rho=-0.8 [0.55282773 0.29163482] [0.18565241 0.02722952]
+  Gaussian anchor rho=0 [0.57060815 0.30640578] [0.18470836 0.02646281]
+  MC F1 size, power [0.05027008 0.00131989 0.57066345 0.30657959]
+  MC F2 size, power [0.04968262 0.00125885 0.18502808 0.02662659]
+  Gaussian anchor rho=0.8 [0.69216426 0.46814531] [0.18596479 0.02628201]
+  after projection F1 F2 [0.19622988 0.03381766] [0.08001152 0.0040985 ]
+Local fits. Independent n per mock population 262144
+Both amplitude ratios in [0,8], 121 log-spaced positive nodes plus zero.
+F2 calibration under matched C or a finite null envelope (0,0.5,1,2).
+ML linear zero fraction under F1 null 0.9980964660644531
+ML linear F1 cuts [0.         0.38121962] tie weights [0.04818819 1.        ]
+  holdout size [0.04976036 0.00117493] power [0.08407212 0.0321846 ] conditional SE [0.00054198 0.00034471]
+ML linear F2 matched cuts [0.         1.03936964] tie weights [0.03095993 1.        ]
+  holdout size [0.05016143 0.00139618] power [0.064529   0.00333786] conditional SE [0.00047987 0.00011265]
+ML linear F2 envelope cuts [0.46520192 1.65224289] tie weights [1. 1.]
+  holdout size [0.00768661 0.00016785] power [0.01524353 0.00040054] conditional SE [2.39296992e-04 3.90811859e-05]
+  mesh max |delta score| C,Z 0.0031318637831834195 0.004450233394056369
+REML linear zero fraction under F1 null 0.6651840209960938
+REML linear F1 cuts [1.77127178 7.55943211] tie weights [1. 1.]
+  holdout size [0.04966354 0.00120926] power [0.1917305  0.02960205] conditional SE [0.00076887 0.00033103]
+REML linear F2 matched cuts [0.26072191 1.11170815] tie weights [1. 1.]
+  holdout size [0.0497818  0.00128174] power [0.0677948  0.00164795] conditional SE [4.91002825e-04 7.92216363e-05]
+REML linear F2 envelope cuts [0.37028717 1.24643994] tie weights [1. 1.]
+  holdout size [0.02835464 0.0008049 ] power [0.03929138 0.00109482] conditional SE [3.79467454e-04 6.45896839e-05]
+  mesh max |delta score| C,Z 0.0027394954071304767 0.0028596169867896037
+anchor centred zero fraction under F1 null 0.8289108276367188
+anchor centred F1 cuts [0.43759927 4.07929622] tie weights [1. 1.]
+  holdout size [0.04987335 0.001297  ] power [0.67235947 0.4016571 ] conditional SE [0.00091671 0.00095749]
+anchor centred F2 matched cuts [1.03007657 2.23631901] tie weights [1. 1.]
+  holdout size [0.04956055 0.00136566] power [0.17418671 0.01337814] conditional SE [0.00074076 0.00022439]
+  mesh max |delta score| C,Z 0.00465504505017833 0.0050501156042201956
+anchor repeated zero fraction under F1 null 0.6573219299316406
+anchor repeated F1 cuts [1.83102185 7.51722245] tie weights [1. 1.]
+  holdout size [0.04989243 0.00140762] power [0.56892776 0.30748367] conditional SE [0.00096724 0.00090127]
+anchor repeated F2 matched cuts [1.05953858 2.29092842] tie weights [1. 1.]
+  holdout size [0.05000305 0.00137711] power [0.15849304 0.01120377] conditional SE [0.00071329 0.00020557]
+anchor repeated F2 envelope cuts [1.48289441 2.7218979 ] tie weights [1. 1.]
+  holdout size [0.01794052 0.00021362] power [0.07910156 0.00234604] conditional SE [5.27142993e-04 9.44903813e-05]
+  mesh max |delta score| C,Z 0.005105254262915082 0.004845480525279555
+Full matter dependence, q integrated at fixed t=q*sigma, Om grid step .005.
+Reference profile uses the original .01 grid and the original streams.
+Per population 32768
+PASS direct prior integration in q
+null (0.3, 1.0, 0.0) zero fractions profile and integrated 0.998046875 0.665435791015625
+null (0.26, 0.97, 0.0) zero fractions profile and integrated 0.99761962890625 0.66033935546875
+null (0.34, 1.03, 0.0) zero fractions profile and integrated 0.9981689453125 0.664794921875
+original F1 cuts [0.         0.69416725] tie weights [0.04773325 1.        ]
+  holdout size [0.04909911 0.00088501] power [0.08266442 0.02749634] conditional SE [0.00152124 0.00090335]
+integrated F1 cuts [1.81847709 7.66468819] tie weights [1. 1.]
+  holdout size [0.04660034 0.00100708] power [0.18823242 0.02615356] conditional SE [0.00215942 0.00088163]
+integrated .01 vs .005 |delta score| median p95 max [9.00329633e-08 4.76698142e-04 2.18503097e-03]
+PASS geometry, ML, REML, integrated scale and anchor checks
+Fixed endpoints and baryon loading Epochs(z_star=1090.0, z_drag=1060.0, omega_b=0.0224, omega_gamma=2.47e-05)
+Y = delta(H^2)/H_ref^2. First-order geometry only.
+BAO means retain r_d=147 Mpc. Fractional response normalized by each integral.
+sigma_C rounded, matched 0.0005345 0.0005345287798048395 sigma_Z 0.002
+geometric rs*,rd,DM* (Mpc) [  144.8730945    147.5485494  13939.35528071]
+z rms_C rms_Z ratio_matched ratio_rounded
+0.93400000 0.038645542342 0.038645542342 1 0.9999461585
+1090.00000000 0.21556914884 0.00044215198757 487.5453575 487.5191073
+3343.48160535 0.41941889043 0.00019590920883 2140.883999 2140.768731
+3400.00000000 0.4227774285 0.00019343510537 2185.629272 2185.511594
+10000.00000000 0.61769786741 8.0826797866e-05 7642.240986 7641.829516
+The third row is exact equality on REFERENCE. 3400 is a comparison point.
+CONSTANT scaled errors L64 vs L128, direct Y128 and Y256 vs L128 4.624347994492118e-10 4.063119278498444e-06 1.0182111011250318e-06
+CONSTANT rms ln rs,rd,DM*,theta* and Delta N_perp [0.21078855 0.20884124 0.01491199 0.20729102 4.48115312]
+  corr(rs,DM*) corr(rs,rd) 0.2679713257170727 0.9999973153474457
+  corr(BAO,theta*) with moving ruler in DESI order [-0.99810397 -0.99816632 -0.99809998 -0.9982516  -0.99807691 -0.99834598
+ -0.9980366  -0.99849159 -0.99797319 -0.99854732 -0.99795127 -0.99785518
+ -0.99878881]
+  relative projected covariance change, moving vs fixed 3.3367335856198855e-11
+  rms ln(rs/rd), reduction vs rms ln rd 0.0020070823878723257 104.05215331583331
+  z, rms Y, Gaussian Pr(1+Y<=0), log10 Pr, fraction of rs kernel at z'>=z
+  1090.0 0.21556914884395822 1.7514887631841362e-06 -5.756592644588239 0.999999999999996
+  3400.0 0.42277742849731775 0.009007473758096967 -2.0453969944543844 0.431178128977986
+  10000.0 0.6176978674072585 0.052732836248748145 -1.2779188694033246 0.16847926988771242
+  STRESS: local Gaussian expansion fails the three-width check.
+ZENO scaled errors L64 vs L128, direct Y128 and Y256 vs L128 4.22734095986916e-13 3.9403488282716724e-08 2.485354160202134e-09
+ZENO rms ln rs,rd,DM*,theta* and Delta N_perp [8.91680746e-05 9.06839331e-05 8.09003447e-03 8.09044018e-03
+ 1.09810033e-09]
+  corr(rs,DM*) corr(rs,rd) 0.0009608817401087323 0.9995861237979163
+  corr(BAO,theta*) with moving ruler in DESI order [-0.70120147 -0.73440224 -0.81998742 -0.78196069 -0.86019612 -0.82524773
+ -0.88178962 -0.87675302 -0.88074499 -0.89250366 -0.87186236 -0.79453222
+ -0.94231133]
+  relative projected covariance change, moving vs fixed 1.1824316354757675e-13
+  rms ln(rs/rd), reduction vs rms ln rd 2.998520535396497e-06 30.242892116564246
+  z, rms Y, Gaussian Pr(1+Y<=0), log10 Pr, fraction of rs kernel at z'>=z
+  1090.0 0.0004421519875689382 0.0 -1110740.5321462385 0.999999999999996
+  3400.0 0.0001934351053729756 0.0 -5803420.434749876 0.431178128977986
+  10000.0 8.082679786648835e-05 0.0 -33238669.18644974 0.16847926988771242
+  Three-width check passed at sampled epochs.
+  F1 fixed geometry simple powers, fixed and moving ruler [0.80826861 0.6408158 ] [0.80827173 0.64082104]
+  Z all BAO R^2 for stochastic angle 0.88083131300757 residual rms ln theta* 0.0027928861242087675
+  Z contrasts BAO R^2 for stochastic angle 0.09014811609648016 residual rms ln theta* 0.0077171599280698305
+  MC residual variance / analytic 0.9973329299941806
+  MC residual variance / analytic 0.995497372782948
+PASS acoustic quadrature, shared covariance and ruler identities
+PASS Sprint 1 extensions | forecasts only

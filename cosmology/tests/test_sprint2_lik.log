@@ -1,0 +1,47 @@
+WESH-Z transfer relative error vs Sprint 0 2.0141645073849406e-15
+WESH-C transfer relative error vs Sprint 0 6.2493067883747016e-15
+BBN sd, prior sd, log difference 0.005 0.01 -8.881784197001252e-15
+BBN sd, prior sd, log difference 0.19 0.4 -1.1546319456101628e-14
+BBN sd, prior sd, log difference 1.0 1.4 1.1546319456101628e-14
+BBN sd, prior sd, log difference 2.4 4.0 -8.881784197001252e-16
+zero WESH-Z difference from LCDM 5.002220859751105e-12
+zero WESH-C difference from LCDM 5.002220859751105e-12
+zero EPL-M1 difference from LCDM 5.002220859751105e-12
+DC LCDM logL, peak, delta chi2 20.246589678453546 [0.68351923 0.02241073 0.13976631] -0.0
+DC w0waCDM logL, peak, delta chi2 24.285213061761837 [ 0.63697514  0.02224801  0.14179812 -0.44329093 -1.65105321] -8.077246766616582
+DESI Table comparison DC -8.0
+DS LCDM logL, peak, delta chi2 840.8330787348419 [0.7048658  0.0245     0.15039002] -0.0
+DS w0waCDM logL, peak, delta chi2 843.2716855327038 [ 0.6875378   0.0245      0.14359203 -0.88994718 -0.22036703] -4.877213595723788
+DESI Table comparison DS -4.9
+SN only flat offset Om optimum and curvature sd 0.3315748927691291 0.018193924210074326
+full matrix logL 865.0144257695842 difference vs direct Schur -3.058175934711471e-11
+WESH-Z benchmark full matrix SPD 1607 BAO-SN cross Frobenius 1.5439951127401195 BBN sd 1.0975016288129325e-09
+full matrix logL 859.3196544736973 difference vs direct Schur -1.2369241630949546e-08
+WESH-C benchmark full matrix SPD 1607 BAO-SN cross Frobenius 0.011826503670522221 BBN sd 0.5030022622924748
+full matrix logL 862.6091866035318 difference vs direct Schur 3.671391368698096e-08
+EPL-M1 benchmark full matrix SPD 1607 BAO-SN cross Frobenius 0.6672897925573704 BBN sd 0.420749538210375
+LCDM
+max Rhat 1.000509 min ESS 11695.7 max standardized difference of MH vs IS means 0.004960089
+peak dense minus interpolated logL 4.32009983e-12
+w0waCDM
+max Rhat 1.000795 min ESS 7692.196 max standardized difference of MH vs IS means 0.01601154
+peak dense minus interpolated logL 7.04858394e-12
+EPL-M1
+max Rhat 1.001111 min ESS 3213.935 max standardized difference of MH vs IS means 0.01738595
+peak dense minus interpolated logL -2.28055796e-10
+posterior mean point dense logL 864.481257877 minus Schur 2.35975222e-08 cross deletion effect -0.44756252
+48 points direct minus interpolated logL max 0.00080463819 median abs 0.0003686738 log mean exp -0.00039378398
+max abs path error mean 1.1845678e-06 sd 8.9304762e-08
+WESH-C
+max Rhat 1.001818 min ESS 3269.258 max standardized difference of MH vs IS means 0.0235496
+peak dense minus interpolated logL 5.57065505e-12
+posterior mean point dense logL 863.7335493 minus Schur -4.4940407e-09 cross deletion effect -0.0027119401
+48 points direct minus interpolated logL max 8.9686159e-05 median abs 1.0151446e-05 log mean exp -1.1184305e-05
+max abs path error mean 1.751688e-07 sd 1.4768254e-08
+WESH-Z
+max Rhat 1.000885 min ESS 2655.141 max standardized difference of MH vs IS means 0.007296462
+peak dense minus interpolated logL -6.28233465e-10
+posterior mean point dense logL 864.95125963 minus Schur 4.75210982e-11 cross deletion effect -0.53656364
+48 points direct minus interpolated logL max 0.00059593464 median abs 0.0003703624 log mean exp -0.00027669584
+max abs path error mean 3.8342333e-06 sd 9.602584e-07
+PASS Sprint 2 numerical checks
