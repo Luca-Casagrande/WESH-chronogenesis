@@ -41,6 +41,7 @@ def main():
         print(f"Restored  {COV.name}  ({len(raw)} bytes)")
     for sprint in range(4):
         verify(tests / f"sprint{sprint}.sha256")
+    verify(tests / "paper2.sha256")
 
 
 if __name__ == "__main__":

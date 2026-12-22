@@ -1,0 +1,12 @@
+Fixed geometry, sigma_Z = 0.002, matched late rms, size = 0.05
+Steps per log a, noise covariance multiplier, F2, F3, Q
+16 1.0 0.199373401 0.065249808 0.053801118
+16 0.0 0.833377519 0.325763173 0.156633853
+32 1.0 0.199373401 0.065249808 0.053801118
+32 0.0 0.833377515 0.325763173 0.156633853
+node, kappa, best sampled logL, q0 0.600_11 5.999999999999999e-22 875.4662990799112 -0.3005614563612404
+node, kappa, best sampled logL, q0 1.300_11 1.2999999999999999e-21 875.5769054083357 0.11589649715141523
+Reference logL_hist, jackknife SE, LCDM maximum 853.4193125129254 0.0067932644118710705 866.7164024688764
+Estimated Markov upper bound at reference node 1.6793731554187268e-06
+Reference age (s), E_* (meV), median hbar omega_0/E_* 4.35e+17 4.298100084210933 0.0031586586329215393
+PASS power convergence, history bound and scale conversion

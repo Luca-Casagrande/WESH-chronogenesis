@@ -7,7 +7,7 @@ observables on the past light cone. Sprint 1 uses simulated observations.
 Sprints 2 and 3 use the measured BAO distances, supernova light curves,
 compressed acoustic CMB information and primordial abundances.
 
-| Sprint | Calculation and technical notes (Italian) | Stored outputs |
+| Sprint | Calculation and technical notes (English) | Stored outputs |
 |:---:|---|---|
 | 0 | [Causal volumes, stochastic transfer and 13 mathematical checks](SPRINT0.txt) | [Convergence log](tests/test_sprint0_math.log) |
 | 1 | [DESI DR2 forecasts, geometry and acoustic response](SPRINT1.txt) | [BAO](tests/test_sprint1_desi.log) · [Geometry and acoustic response](tests/test_sprint1_extensions.log) |
@@ -18,7 +18,7 @@ compressed acoustic CMB information and primordial abundances.
 
 Run from the repository root with Python 3.12. The command uses only the
 standard library. It checks the distributed files, restores the Pantheon+
-covariance from XZ if absent, and verifies all four sprint manifests.
+covariance from XZ if absent, and verifies the four sprint manifests and the Paper II diagnostics.
 An existing matrix is checked in place. A mismatch stops the verification.
 
 ~~~sh
@@ -49,6 +49,43 @@ It includes the Monte Carlo calibration. The two replay commands check stored
 results. Sprint 3 also repeats one likelihood node. For full regeneration,
 the Sprint 2 and Sprint 3 notes give commands that write to a separate
 directory under `work/`. Keep the distributed outputs intact for comparison.
+
+## Paper II diagnostics
+
+| Section | Calculation | Output |
+|---|---|---|
+| 4.2, 6.2, 7.2 | [Noise-free power, history bound and mixing scale](limits.py) | [Limits](tests/limits.log) |
+| 5.3 | [Sensitivity to omitting each probe](probe_omission.py) | [Geometry integrals](tests/probe_omission.log) |
+| 5.4 | [Direct integration over five amplitude priors](prior_quadrature.py) | [Convergence](tests/prior_quadrature.log) |
+| 5.5 | [Joint stress signs and increments of U](joint_crossing.py) | [Posterior probabilities](tests/joint_crossing.log) |
+
+Run these commands after snapshot verification and installation of the Sprint 2 dependencies.
+The first command rebuilds only the WESH-Z transfer grid in a separate directory.
+The posterior calculation uses the archived parameter weights and reconstructs the
+cross-epoch covariance directly from the transfer equations.
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B -m cosmology.sprint2_grid work/grid WESH-Z
+python -B -m cosmology.limits
+python -B -m cosmology.probe_omission work/grid
+python -B -m cosmology.prior_quadrature work/grid
+python -B -m cosmology.joint_crossing
+~~~
+
+The omission tests compare the same retained observations at fixed amplitude
+and at zero, with the original geometry prior. Removing the angle alone
+retains the marginal Planck density block. These changes do not add.
+The sign and increment events refer to distinct pairs of contrasts of the
+same history. Their odds ratios compare posterior and prior within WESH-Z.
+
+[Figure source](make_figures.py) reads the archived forecasts and reconstruction.
+To regenerate the four vector PDFs and 400 dpi PNGs, install Matplotlib 3.10.8
+in the same environment and run the following command.
+
+~~~sh
+python -B -m cosmology.make_figures --out work/figures
+~~~
 
 ## Reading the results
 

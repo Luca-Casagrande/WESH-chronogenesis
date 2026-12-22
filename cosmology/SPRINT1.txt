@@ -1,259 +1,267 @@
 WESH | Paper II | Sprint 1
-DESI DR2, geometria e risposta acustica
+DESI DR2, geometry and acoustic response
 Luca Casagrande
 
-RISULTATO
+RESULTS
 
-Con sigma_Z = 0.002 e geometria nota, il test sulle 13 osservabili ha una
-potenza dell'80.83% contro il fondo privo di fluttuazioni. Scende al 19.94%
-contro l'attività costante a pari risposta tardiva. Con scala e materia
-libere, i cataloghi simulati distinguono debolmente le due leggi.
+At sigma_Z = 0.002 and known geometry, the test on 13 observables has
+80.83% power against a background without fluctuations. Power falls to
+19.94% against constant activity at matched late response. With the scale
+and matter density free, the simulated catalogues discriminate only weakly
+between the two laws.
 
-Il rapporto delle covarianze del segnale vale 0.665232763389 per Zenone e
-1 per l'attività costante. Dai sei punti radiali si ricavano tre intervalli.
-Questo passaggio elimina il 96.78% della distanza di Bhattacharyya D_B.
-Il solo test del momento che verifica il rapporto unitario sfiora il 5.38%
-di potenza a fronte di un 5% di falsi positivi. Il rapporto caratterizza
-la teoria. Stimarlo da questa singola serie di distanze è poco informativo.
+The signal covariance ratio is 0.665232763389 for the Zeno law and
+1 for constant activity. Forming three intervals from the six radial
+points discards 96.78% of the Bhattacharyya distance D_B.
+The moment test of a unit ratio alone reaches just 5.38% power at a
+5% false-positive rate. The ratio characterizes the theory. A single
+series of distances provides little information for estimating it.
 
-Il calcolo usa redshift e covarianza degli errori DESI. I valori centrali
-osservati entrano soltanto nel confronto fra normalizzazioni. Le percentuali
-sono frequenze previste se la legge di Zenone è vera alla data ampiezza.
-La preferenza dei dati osservati per una delle leggi resta da misurare.
+The calculation uses DESI redshifts and the measurement error covariance.
+Observed central values enter only the comparison of normalizations.
+The percentages are predicted frequencies under the Zeno law at the
+specified amplitude. The preference of the observed data for either law
+remains to be measured at this stage.
 
-IPOTESI SEMPLICI A GEOMETRIA FISSATA
+SIMPLE HYPOTHESES AT FIXED GEOMETRY
 
-C indica attività costante. Z indica A(tau) = sigma_Z^2 tau/tau_0.
-A parità di dispersione di Y a z=0.934, sigma_C = 0.26726438990242 sigma_Z.
-Il test dichiara a favore di Z quando il rapporto di verosimiglianza supera
-la soglia. P05 e P3s sono potenze in percentuale. 3 sigma è unilaterale,
-con probabilità di falso positivo 0.001349898. L'accuratezza ottimale
-assume due probabilità a priori uguali. Tutte le distanze usano log naturali.
+C denotes constant activity. Z denotes A(tau) = sigma_Z^2 tau/tau_0.
+Matching the scatter of Y at z=0.934 gives sigma_C = 0.26726438990242 sigma_Z.
+The test favours Z when the likelihood ratio exceeds the threshold.
+P05 and P3s give power in percent. The one-sided 3 sigma threshold
+corresponds to a false-positive probability of 0.001349898. Optimal accuracy
+assumes equal prior probabilities. All distances use natural logarithms.
 
 sigma_Z = 0.002                          D_B       Acc.%      P05%     P3s%
-F1   fondo senza segnale, 13 BAO       0.708996     87.93     80.83    64.08
-F2   C contro Z, 13 BAO                0.065083     61.96     19.94     3.07
-F2   C contro Z, 6 radiali             0.030832     58.18     11.43     0.82
-F3   C contro Z, 3 intervalli          0.000992     51.56      6.52     0.26
-F3   solo momento (b_I-b_J)b_K               .         .      5.38     0.16
+F1   no-signal background, 13 BAO      0.708996     87.93     80.83    64.08
+F2   C vs Z, 13 BAO                    0.065083     61.96     19.94     3.07
+F2   C vs Z, 6 radial distances        0.030832     58.18     11.43     0.82
+F3   C vs Z, 3 intervals               0.000992     51.56      6.52     0.26
+F3   moment (b_I-b_J)b_K alone               .         .      5.38     0.16
 
-F4 è trattato a parte per il dominio nucleare. Nel log le probabilità
-sono frazioni, salvo la tabella di riconciliazione marcata con (%).
+F4 is treated separately because of the validity range of the nuclear
+response. The log reports probabilities as fractions except in the
+normalization comparison marked (%).
 
-NORMALIZZAZIONE DELLE DISTANZE
+DISTANCE NORMALIZATION
 
-Questa tabella usa sigma_C = 0.0005345 arrotondato come nel confronto
-iniziale e sigma_Z = 0.002. La tabella precedente usa la parità esatta.
-Per la proiezione si mantiene fisso l'operatore sui residui frazionari.
+This table uses the rounded sigma_C = 0.0005345 of the initial comparison
+and sigma_Z = 0.002. The preceding table uses exact matching.
+The projection operator on fractional residuals is held fixed.
 
-Convenzione                  D_B(6)       D_B(3)       perdita%   P6%     P3%
-v2.1 + Cobaya teorica       0.03082825   0.00099223    96.7814   11.4344  6.5252
-Cobaya osservata            0.03035464   0.00097509    96.7877   11.3081  6.5146
-Tabella IV arrotondata      0.03056633   0.00105547    96.5469   11.3757  6.5824
-Prova H_* = 68.37           0.03082315   0.00099176    96.7824   11.4336  6.5248
+Convention                   D_B(6)       D_B(3)       loss%      P6%     P3%
+v2.1 + theoretical Cobaya   0.03082825   0.00099223    96.7814   11.4344  6.5252
+Observed Cobaya             0.03035464   0.00097509    96.7877   11.3081  6.5146
+Rounded Table IV            0.03056633   0.00105547    96.5469   11.3757  6.5824
+Test at H_* = 68.37         0.03082315   0.00099176    96.7824   11.4336  6.5248
 
-Sul riferimento piatto della release, Omega_m = 0.30, Omega_r = 8.97e-5,
-tau_0 = 4.35e17 s e r_d = 147 Mpc danno H_* = 68.3602972774 km/s/Mpc.
-La prova di sensibilità con H_* = 68.37 dà 0.030823 a sei decimali.
-Per ottenere 0.030566 occorrono anche gli errori arrotondati del CSV
-della release.
+On the flat reference background of the release, Omega_m = 0.30,
+Omega_r = 8.97e-5, tau_0 = 4.35e17 s and r_d = 147 Mpc give
+H_* = 68.3602972774 km/s/Mpc. The sensitivity test at H_* = 68.37
+gives 0.030823 to six decimal places. Recovering 0.030566 also requires
+the rounded errors in the release CSV.
 
-La frazione di D_B dei due modi principali su 13 è 92.6588% sul riferimento
-e 92.7633% con d_obs. Le correlazioni D_M,D_H vanno da -0.494 a -0.347
-per il rumore, da +0.658 a +0.921 per Z e da +0.827 a +0.957 per C.
-Con errori resi artificialmente diagonali la potenza F1 scende da 80.83%
-a 75.34%, quella F2 da 19.94% a 19.76%. Entrambe le leggi sfruttano il
-segno opposto. Eliminando le direzioni locali della media associate a scala
-e materia, D_B di F2 passa da 0.065084 a 0.003448. Questa proiezione serve
-a isolare la degenerazione. Il test composito rifà i fit su ciascun campione.
+The two leading modes out of 13 account for 92.6588% of D_B on the
+reference background and 92.7633% with d_obs. The correlations between
+D_M and D_H range from -0.494 to -0.347 for the noise, from +0.658 to
++0.921 for Z and from +0.827 to +0.957 for C. Artificially diagonalizing
+the error covariance reduces F1 power from 80.83% to 75.34% and F2 power
+from 19.94% to 19.76%. Both laws benefit from the opposite signs of the
+signal and noise correlations. Removing the local scale and matter
+directions of the mean reduces F2 D_B from 0.065084 to 0.003448. This
+projection isolates the degeneracy. The composite test refits each sample.
 
-IPOTESI COMPOSITE
+COMPOSITE HYPOTHESES
 
-Potenze percentuali a sigma_Z = 0.002, con soglia comune ai punti di
-calibrazione di ciascun test. SE in punti percentuali, condizionati alla
-soglia stimata. Per i pareggi si integra la probabilità di rifiuto
-randomizzato. Il SE binomiale è conservativo con questa integrazione.
+Power in percent at sigma_Z = 0.002. Each test uses a common threshold
+across its calibration points. Standard errors (SE) are in percentage
+points, conditional on the estimated threshold. For ties we integrate
+the randomized rejection probability. This integration makes the
+binomial SE conservative.
 
-Protocollo                             P05%       P3s%       SE05       SE3s
+Protocol                               P05%       P3s%       SE05       SE3s
 F1   13 BAO                          8.2664     2.7496     0.1521     0.0903
 F2   13 BAO                          1.4984     0.0610     0.0671     0.0136
-F3    3 intervalli                   4.4986     0.1434     0.1145     0.0209
-F4   13 BAO e BBN ridotta            8.2937     2.8595     0.1523     0.0921
+F3    3 intervals                    4.4986     0.1434     0.1145     0.0209
+F4   13 BAO and reduced BBN          8.2937     2.8595     0.1523     0.0921
 
-In F2 la sola calibrazione su C alla risposta tardiva di riferimento
-dà P05 = 6.26%. Il valore nella tabella usa la soglia più severa fra
-otto configurazioni nulle. A fissarla è il caso C con ampiezza doppia
-rispetto al confronto di riferimento. Per questo la potenza può scendere
-sotto il 5%. La calibrazione è finita, con validazione su campioni separati.
-Il 5% è il livello nominale massimo nel disegno, non un vincolo verificato
-su tutti i possibili valori continui dei parametri. F2 e F3 sono calibrati
-separatamente. La loro differenza di potenza profilata non misura la
-perdita di informazione della compressione.
+For F2, calibration against C alone at the reference late response gives
+P05 = 6.26%. The table uses the most stringent threshold among eight null
+configurations. C at twice the reference amplitude sets this threshold,
+so power can fall below 5%. The calibration uses a finite design and
+separate validation samples. The 5% level is the nominal maximum within
+the design. Its validity across the entire continuous parameter range
+has not been established. F2 and F3 have separate calibrations. Their
+difference in profiled power cannot quantify the information lost through
+compression.
 
-Il minimo di D_B per F2 a sigma_Z = 0.002 è circa 0.064727 con sigma_C
-circa 0.000552. Con il canale BBN ridotto, F4, il minimo si sposta verso
-sigma_C circa 0.00000180 e D_B circa 0.70895. La BBN favorisce un
-concorrente costante molto più debole. Resta allora da distinguere il
-segnale tardivo da una variazione del fondo. La distanza fra leggi fissate
-e la potenza di un test che stima i parametri su ogni catalogo rispondono
-a domande diverse.
+The minimum F2 D_B at sigma_Z = 0.002 is about 0.064727 at sigma_C
+near 0.000552. Adding the reduced BBN channel in F4 moves the minimum
+to sigma_C near 0.00000180 and D_B near 0.70895. BBN favours a much
+weaker constant-activity competitor. The remaining task is then to
+distinguish the late signal from a shift in the background. The distance
+between fixed laws and the power of a test that estimates parameters on
+each catalogue answer different questions.
 
-F4 E DOMINIO DELLA RISPOSTA NUCLEARE
+F4 AND THE VALIDITY RANGE OF THE NUCLEAR RESPONSE
 
-Il 14° canale usa la memoria a un secondo nella convenzione di G.4 e G.5,
-Delta N_perp = (43/7)[Y_B - Cov(Y_B,X_B) X_B / Var(X_B)], con errore
-gaussiano 0.092. Il medesimo stato fornisce la covarianza incrociata con
-le BAO. Il test copre questo canale ridotto, a righello fisso.
+The 14th channel uses the memory at one second in the convention of
+G.4 and G.5, Delta N_perp = (43/7)[Y_B - Cov(Y_B,X_B) X_B / Var(X_B)],
+with a Gaussian error of 0.092. The same state supplies the cross-covariance
+with BAO. This test covers the reduced channel at fixed ruler length.
 
-Il controllo di curvatura confronta (1+Delta N/3)^p con 1+p Delta N/3
-per elio e deuterio ai due estremi di tre dispersioni. Come criterio
-operativo si richiede uno scarto inferiore a un errore osservativo su
-entrambe le abbondanze. Il profilo impone s_perp <= 0.25, dove s_perp è
-la deviazione standard di Delta N_perp. È una scelta di validità numerica.
-Non equivale a un limite osservativo sulla teoria.
+The curvature check compares (1+Delta N/3)^p with 1+p Delta N/3 for
+helium and deuterium at both endpoints of the three-standard-deviation
+interval. We require the discrepancy in each abundance to be smaller than
+one observational standard error. The profile enforces s_perp <= 0.25,
+where s_perp is the standard deviation of Delta N_perp. This numerical
+validity criterion carries no observational bound on the theory.
 
-A sigma_Z = 0.002, con pari risposta tardiva, s_perp vale 4.48115 per C
-e 1.0981e-9 per Z. Sotto C, la probabilità di 3 + Delta N_perp <= 0
-raggiunge il 25.16%. La potenza formale del 99.83% nella riga F4_STRESS
-è quindi inutilizzabile come previsione fisica. Il log riporta tutte le
-estrapolazioni STRESS per rendere visibile il punto in cui il controllo
-fallisce. F4_screened supera il criterio sulla griglia fino a sigma_Z=0.0001.
-F4_capped a 0.002 riduce la risposta di C, rompendo la parità tardiva.
-F4 composito ammette anche C a zero e resta entro il dominio stabilito.
-Si tratta di un controllo delle approssimazioni delle abbondanze. Un fit
-nucleare completo richiederebbe una diversa funzione di verosimiglianza.
+At sigma_Z = 0.002 and matched late response, s_perp is 4.48115 for C
+and 1.0981e-9 for Z. Under C, the probability of 3 + Delta N_perp <= 0
+reaches 25.16%. The formal power of 99.83% in the F4_STRESS row therefore
+has no physical forecasting value. The log retains every STRESS
+extrapolation to show where the check fails. F4_screened passes the
+criterion on the grid up to sigma_Z=0.0001. F4_capped at 0.002 reduces
+the C response, breaking the late-time match. Composite F4 also allows C
+at zero amplitude and stays within the stated domain. This check addresses
+the abundance approximations. A full nuclear fit would require a different
+likelihood.
 
-METODO DI VERIFICA
+VERIFICATION METHODS
 
-* Il lettore verifica lo SHA-256 prima del parsing. Gli indici derivano
-  dalle etichette DV_over_rs, DM_over_rs, DH_over_rs. I due assi della
-  covarianza conservano l'ordine del file, compresa la coppia H,M a 2.330.
-  Si controllano anche due copie intenzionalmente alterate in una directory
-  temporanea. Il CSV della release serve soltanto per la Tabella IV.
+* The reader checks SHA-256 before parsing. Indices follow the labels
+  DV_over_rs, DM_over_rs, DH_over_rs. Both covariance axes retain the
+  file order, including the H,M pair at 2.330. Tests also cover two
+  deliberately altered copies in a temporary directory. The release
+  CSV is used only for Table IV.
 
-* Con Xi = L(0)-L(n) le risposte frazionarie sono -Y/2 per D_H,
-  -Xi/(2 chi) per D_M e la combinazione con pesi 1/3 e 2/3 per D_V.
-  J moltiplica le righe per le distanze teoriche. La covarianza totale
-  è N + sigma^2 J K J^T. Il test differenzia direttamente le distanze
-  perturbate e controlla tutte le righe e la compressione B. Il raccordo
-  Z precede di almeno 30 e-fold l'equivalenza materia-radiazione. C parte
-  50 e-fold prima dell'epoca radiativa a un secondo, come nello Sprint 0.
-  Il riferimento assume un orizzonte sonoro comune con delta ln r_d = 0.
+* With Xi = L(0)-L(n), the fractional responses are -Y/2 for D_H,
+  -Xi/(2 chi) for D_M and their combination with weights 1/3 and 2/3
+  for D_V. J scales the rows by the theoretical distances. The total
+  covariance is N + sigma^2 J K J^T. The test directly differentiates
+  the perturbed distances and checks every row and the compression B.
+  The Z matching epoch precedes matter-radiation equality by at least
+  30 e-folds. C starts 50 e-folds before the one-second radiation epoch,
+  as in Sprint 0. The reference assumes a common sound horizon with
+  delta ln r_d = 0.
 
-* Per ipotesi semplici di pari media, lambda sono gli autovalori di
-  C1 v = lambda C0 v. Due volte il log rapporto di verosimiglianza vale
-  somma(w_i G_i^2) - somma(log lambda_i) con G_i normali standard indipendenti.
-  Sotto H0, w_i = 1 - 1/lambda_i. Sotto H1, w_i = lambda_i - 1.
-  L'inversione di Imhof determina soglie, potenze e accuratezza. Si verificano
-  leggi chi-quadro, forme indefinite, direzioni KL e ordinamento delle potenze.
-  A ogni ampiezza non nulla per i confronti BAO semplici, 131072 estrazioni
-  per legge controllano le probabilità via Cholesky nelle coordinate originali.
-  Il criterio di controllo è sei errori standard più sei conteggi. Le simulazioni
-  Philox usano flussi distinti determinati dal nome del confronto.
+* For simple hypotheses with equal means, lambda denotes the eigenvalues
+  of C1 v = lambda C0 v. Twice the log likelihood ratio is
+  sum(w_i G_i^2) - sum(log lambda_i) with independent standard normal G_i.
+  Under H0, w_i = 1 - 1/lambda_i. Under H1, w_i = lambda_i - 1.
+  Imhof inversion gives thresholds, power and accuracy. Checks cover
+  chi-square distributions, indefinite forms, both KL directions and the
+  ordering of powers. For the simple BAO comparisons at each nonzero
+  amplitude, 131072 draws per law check the probabilities via Cholesky
+  factorization in the original coordinates. The tolerance is six
+  standard errors plus six counts. Philox simulations use distinct
+  streams determined by the name of each comparison.
 
-* Il log riporta 13 valori di sigma_Z da 0 a 0.004. Il profilo calcola
-  min(-2 ln L_null) - min(-2 ln L_Z), incluso log det. Per ciascuna Omega_m
-  si reintegrano coni e trasferimento. La scala q = (H_* r_d)_ref / (H_* r_d)
-  varia in [0.85,1.15] come calibrazione comune delle distanze. Omega_r e
-  la convenzione di età restano fissate. A t = q sigma fissato la media BAO
-  è q m e la covarianza è N + t^2 S. Nel canale BBN l'ampiezza è t/q.
-  Si ottimizza q in continuo e si campionano Omega_m e t sulla griglia
-  dichiarata nel log. Il test confronta le likelihood con una minimizzazione
-  diretta su un sottoinsieme e dimezza il passo su 2048 cataloghi a 0.002.
-  D_shape include lo scarto fra medie e affina t sulla migliore sezione
-  della griglia in Omega_m. I minimi riportati sono stime numeriche.
-  F3 usa la stessa proiezione lineare fissata al riferimento per ogni fit.
+* The log reports 13 values of sigma_Z from 0 to 0.004. The profile
+  computes min(-2 ln L_null) - min(-2 ln L_Z), including log det.
+  We reintegrate the cones and transfer for each Omega_m. The scale
+  q = (H_* r_d)_ref / (H_* r_d) varies in [0.85,1.15] as a common
+  distance calibration. Omega_r and the age convention remain fixed.
+  At fixed t = q sigma, the BAO mean is q m and the covariance is
+  N + t^2 S. The BBN channel amplitude is t/q. We optimize q continuously
+  and sample Omega_m and t on the grid given in the log. The test compares
+  likelihoods with direct minimization on a subset and halves the grid
+  spacing for 2048 catalogues at 0.002. D_shape includes the difference
+  between means and refines t on the best Omega_m slice of the grid.
+  The reported minima are numerical estimates. Every F3 fit uses the
+  same linear projection fixed at the reference.
 
-* Ogni ipotesi nulla simulata e ciascun punto di potenza hanno 32768
-  cataloghi. F1 usa tre configurazioni nulle. F2, F3 e F4 ne usano otto
-  ciascuno. La soglia comune è il massimo dei quantili empirici nell'insieme
-  di calibrazione. Al bordo condiviso di ampiezza nulla molti fit pareggiano.
-  Il log dà il peso attribuito ai pareggi e i falsi positivi su nuovi campioni.
-  Nessuna approssimazione di Wilks. Alla soglia 3 sigma si attendono circa
-  44 superamenti per 32768 prove al livello nominale. L'incertezza delle
-  soglie di coda si aggiunge agli errori standard riportati.
+* Each simulated null and each power evaluation use 32768 catalogues.
+  F1 uses three null configurations. F2, F3 and F4 each use eight.
+  The common threshold is the largest empirical quantile across the
+  calibration set. Many fits tie at the shared zero-amplitude boundary.
+  The log reports the weight assigned to ties and the false-positive
+  rates on fresh samples. The calculation uses no Wilks approximation.
+  At the 3 sigma threshold, about 44 exceedances per 32768 trials are
+  expected at the nominal level. Uncertainty in the tail thresholds
+  adds to the reported standard errors.
 
-* Le griglie esplorative D_L usano 12, 25, 50, 100 redshift equispaziati
-  fra 0.02 e 2.26, errori indipendenti in magnitudini e intercetta eliminata.
-  La risposta passa da zeta a U, poi da Y a Xi. Vale D_L=(1+z) D_M.
-  Per 100 punti la potenza F2 a geometria fissata passa dal 6.67% con
-  dispersione 0.10 mag al 33.36% con 0.005 mag. L'esempio riguarda una
-  survey ideale. Nessun dato di supernova entra nel calcolo.
+* The exploratory D_L grids use 12, 25, 50, 100 equally spaced redshifts
+  between 0.02 and 2.26, independent magnitude errors and a projected-out
+  intercept. The response propagates from zeta to U, then from Y to Xi.
+  We use D_L=(1+z) D_M. For 100 points at fixed geometry, F2 power rises
+  from 6.67% at a scatter of 0.10 mag to 33.36% at 0.005 mag. This is
+  an idealized survey. No supernova observations enter the calculation.
 
-STIMA DELLA VARIANZA E MARGINALIZZAZIONE SULLA GEOMETRIA
+VARIANCE ESTIMATION AND MARGINALIZATION OVER GEOMETRY
 
-F1, ampiezza stimata                    potenza 5%    potenza 3 sigma
-Profilo originale                            8.27%            2.75%
-Integrazione su Omega_m e q                  18.82%            2.62%
-Profilo locale lineare                        8.41%            3.22%
-REML locale su due direzioni                 19.17%            2.96%
-Contrasti con ampiezza Z fissata             19.62%            3.38%
+F1, estimated amplitude                      power at 5%   power at 3 sigma
+Original profile                                    8.27%              2.75%
+Integration over Omega_m and q                     18.82%              2.62%
+Local linear profile                                8.41%              3.22%
+Local REML with two directions                     19.17%              2.96%
+Contrasts at fixed Z amplitude                     19.62%              3.38%
 
-Le prime due righe usano i medesimi cataloghi dello Sprint 1, con 32768
-estrazioni per popolazione e soglia massima su tre punti nulli. Il vantaggio
-è netto al 5%. A 3 sigma le due stime sono vicine e dipendono da poche
-decine di estrazioni nella coda di calibrazione. Lo zero della stima
-sotto l'ipotesi nulla si verifica nel 99.805% dei casi sul riferimento
-originale e nel 66.544% dopo l'integrazione. La quota dipende anche dalla griglia e dal campione.
+The first two rows use the same Sprint 1 catalogues, with 32768 draws
+per population and the highest threshold across three null points. The
+gain is clear at 5%. At 3 sigma the two estimates are close and depend
+on a few dozen draws in the calibration tail. Under the null, the estimate
+is zero in 99.805% of cases at the original reference and in 66.544%
+after integration. The fraction also depends on the grid and the sample.
 
-Si pone q=(H_* r_d)_ref/(H_* r_d) e t=q sigma. A t fissato la covarianza
-BAO è C=N+t^2 S(Omega_m). Si integrano q uniforme in [0.85,1.15] e
-Omega_m uniforme in [0.18,0.42]. L'integrale in q include la massa tra
-i limiti e il fattore (m^T C^-1 m)^(-1/2). Per Omega_m si reintegrano le
-due leggi su 49 fondi e si controlla il dimezzamento del passo. Infine
-si massimizza su t nella griglia originale. Questa scelta riguarda t,
-non equivale a imporre una prior uniforme su sigma fisico. È un test di
-verosimiglianza integrata, senza calcolo di evidenza bayesiana.
+Set q=(H_* r_d)_ref/(H_* r_d) and t=q sigma. At fixed t the BAO covariance
+is C=N+t^2 S(Omega_m). We integrate over uniform q in [0.85,1.15] and
+uniform Omega_m in [0.18,0.42]. The integral over q includes the mass
+between the bounds and the factor (m^T C^-1 m)^(-1/2). For Omega_m, we
+reintegrate both laws on 49 backgrounds and check the effect of halving
+the grid spacing. We then maximize over t on the original grid. This
+choice of t differs from imposing a uniform prior on physical sigma.
+The test uses integrated likelihood without computing Bayesian evidence.
 
-Nel controllo locale M=(d m/d Omega_m, m) ha due colonne. Si congela S
-al riferimento. Con K^T M=0 e K^T K=I, gli undici contrasti K^T d hanno
-covarianza K^T C K. Per la REML il termine corretto, a costante additiva
-fissata, è
+In the local check, M=(d m/d Omega_m, m) has two columns. We hold S fixed
+at the reference. For K^T M=0 and K^T K=I, the eleven contrasts K^T d have
+covariance K^T C K. Up to an additive constant, the REML term is
 
   ln det(K^T C K) = ln det C + ln det(M^T C^-1 M) - ln det(M^T M).
 
-Il rapporto Tr(N^-1 S_Z)/Tr(P_GLS S_Z) vale 24.8687, con
-P_GLS=N^-1-N^-1 M(M^T N^-1 M)^-1 M^T N^-1. Misura il rapporto tra le
-derivate dei due log-determinanti rispetto alla varianza in zero. Al
-benchmark gli incrementi finiti sono 5.88729 e 1.08268, rapporto 5.43773.
-La riduzione della sensibilità è un effetto di campione finito. Non serve
-assumere un paradosso asintotico di Neyman e Scott.
+The ratio Tr(N^-1 S_Z)/Tr(P_GLS S_Z) is 24.8687, where
+P_GLS=N^-1-N^-1 M(M^T N^-1 M)^-1 M^T N^-1. It compares the derivatives
+of the two log determinants with respect to the variance at zero.
+At the benchmark, the finite increments are 5.88729 and 1.08268, with
+ratio 5.43773. The loss of sensitivity is a finite-sample effect. It
+requires no asymptotic Neyman and Scott paradox.
 
-INCERTEZZA DELLA MISURA ESTERNA
+UNCERTAINTY IN THE EXTERNAL MEASUREMENT
 
-Esperimento locale con ampiezze stimate   F1 al 5%    F2 al 5% (*)
-Centro esterno sempre sul valore vero       67.24%          17.42%
-Centro esterno misurato a ogni prova        56.89%          15.85%
+Local experiment with estimated amplitudes    F1 at 5%    F2 at 5% (*)
+External centre always at the true value         67.24%          17.42%
+External centre measured at each trial           56.89%          15.85%
 
-(*) F2 è calibrato sotto C a pari risposta tardiva. Con un'unica soglia
-sotto quattro ampiezze C (0, 0.5, 1, 2 volte il valore di confronto),
-la seconda riga di F2 dà 7.91%. Con la REML locale senza misura esterna
-si ottengono rispettivamente 6.78% e 3.93%. L'1.50% iniziale utilizzava
-il profilo completo e una soglia comune a otto punti della famiglia nulla.
-Confrontare 1.50% e 17.42% senza precisare il cambio di test sovrastima
-il beneficio dell'ancoraggio.
+(*) F2 is calibrated under C at matched late response. With a single
+threshold across four C amplitudes (0, 0.5, 1, 2 times the comparison
+value), the second F2 row gives 7.91%. Local REML without an external
+measurement gives 6.78% and 3.93%, respectively. The original 1.50%
+used the full profile and a common threshold across eight points of the
+null family. Comparing 1.50% and 17.42% without accounting for the
+change in test overstates the benefit of the anchor.
 
-In entrambi gli esperimenti si usa N + M V M^T nel calcolo della
-verosimiglianza. V ha dispersioni 0.007 su Omega_m e 0.005 su q, con
-correlazione zero. Nel primo si simula il rumore N, condizionando il centro
-esterno alla geometria vera. Nel secondo la simulazione propaga anche
-l'errore indipendente M V M^T. La seconda riga descrive una misura esterna
-ripetuta nel modello semplificato.
+Both experiments use N + M V M^T in the likelihood. V has standard
+deviations of 0.007 for Omega_m and 0.005 for q, with zero correlation.
+The first experiment simulates noise N conditional on the external centre
+coinciding with the true geometry. The second also propagates the
+independent error M V M^T in the simulation. The second row describes a
+repeated external measurement in the simplified model.
 
-Le larghezze sono ipotesi di scenario. Una stima del vero guadagno richiede
-che l'ancora condivida la storia WESH. Con ampiezze note, variare la
-correlazione esterna da -0.8 a 0 e +0.8 porta F1 al 55.28%, 57.06% e
-69.22%. Ogni confronto locale con ampiezze libere usa 262144 simulazioni
-per popolazione, flussi indipendenti per calibrazione, controllo e potenza.
-Le soglie 3 sigma sono unilaterali. Gli errori standard del log sono
-condizionati alle soglie stimate.
+These widths are scenario assumptions. Estimating the actual gain requires
+the anchor to share the WESH history. At known amplitudes, varying the
+external correlation from -0.8 to 0 and +0.8 gives F1 powers of 55.28%,
+57.06% and 69.22%. Each local comparison with free amplitudes uses 262144
+simulations per population, with independent streams for calibration,
+validation and power. The 3 sigma thresholds are one-sided. The standard
+errors in the log are conditional on the estimated thresholds.
 
-ORIZZONTI SONORI E ANGOLO ACUSTICO
+SOUND HORIZONS AND THE ACOUSTIC ANGLE
 
-Y è la perturbazione relativa di H^2. Al primo ordine delta ln H = Y/2.
-L'ultima colonna è il rapporto tra le dispersioni C e Z, a segnale tardivo
-esattamente uguale. C usa il limite iniziale di G.5, 50 e-fold prima del
-raccordo a un secondo.
+Y is the fractional perturbation of H^2. To first order, delta ln H = Y/2.
+The last column gives the ratio of the C and Z standard deviations at
+exactly matched late signal. C uses the starting epoch of G.5, 50 e-folds
+before the one-second matching epoch.
 
 Redshift                    rms Y_C           rms Y_Z           C / Z
 0.934                       3.864554%         3.864554%          1.000
@@ -261,101 +269,104 @@ Redshift                    rms Y_C           rms Y_Z           C / Z
 3343.481605                41.941889%         0.019591%       2140.884
 3400                       42.277743%         0.019344%       2185.629
 
-La parità materia-radiazione del fondo è a z=3343.481605. A 1090 e 3400
-con sigma_C arrotondata a 0.0005345 si ritrovano 487.519 e 2185.512.
-Si tratta del confronto con WESH-C conservato. Il Model 1 di Das et al.
-ha una dinamica diversa. Il loro scarto di chi-quadro di circa 157 è
-relativo al loro fit CMB e non misura la penalità di WESH-C.
+Matter-radiation equality in this background occurs at z=3343.481605.
+At 1090 and 3400, rounding sigma_C to 0.0005345 gives 487.519 and
+2185.512. This comparison uses the conserved WESH-C response. Model 1 of
+Das et al. has different dynamics. Their chi-square difference of about
+157 pertains to their CMB fit and does not measure a penalty for WESH-C.
 
-Con z_*=1090, z_d=1060, omega_b=0.0224 e omega_gamma=2.47e-5 si fissano
-le epoche e la velocità del suono c_s/c=[3(1+3 omega_b a/4 omega_gamma)]^-1/2.
-In unità c=H_*=1, F=a^4 E^2 e L'=Y/(a E), con derivata in ln a,
+We fix the epochs and sound speed using z_*=1090, z_d=1060, omega_b=0.0224,
+omega_gamma=2.47e-5 and c_s/c=[3(1+3 omega_b a/4 omega_gamma)]^-1/2.
+In units c=H_*=1, with F=a^4 E^2 and L'=Y/(a E), where prime denotes
+differentiation with respect to ln a, we have
 
   r_e = integral_0^ae c_s da / sqrt(F)
   delta ln r_e = - integral_0^ae c_s Y da / (2 r_e sqrt(F))
                = [-c_s(a_e)L(a_e) + integral_0^ae L dc_s] / (2 r_e).
 
-Le due quadrature concordano. Il massimo errore della covarianza in unità
-delle deviazioni standard è 1.02e-6 per C e 2.49e-9 per Z, con 256 nodi
-nel calcolo diretto. Il modello geometrico restituisce r_s=144.873 Mpc
-e r_d=147.549 Mpc. Si mantiene la scala di 147 Mpc per le medie BAO della
-release e si normalizza la derivata frazionaria sul proprio integrale.
-Variazioni delle epoche di drag e ricombinazione restano fuori da questa
-risposta geometrica.
+The two quadratures agree. The largest covariance error in units of the
+corresponding standard deviations is 1.02e-6 for C and 2.49e-9 for Z,
+with 256 nodes in the direct calculation. The geometric model gives
+r_s=144.873 Mpc and r_d=147.549 Mpc. We retain the 147 Mpc scale for the
+BAO means of the release and normalize each fractional derivative by its
+own integral. The geometric response holds the drag and recombination
+epochs fixed.
 
-Dispersioni lineari                 C (stress)             Z
+Linear rms shifts                   C (stress)             Z
 delta ln r_s(z_*)                   21.07886%         0.008917%
 delta ln r_d                        20.88412%         0.009068%
 delta ln D_M(z_*)                    1.49120%         0.809003%
 delta ln theta_*                    20.72910%         0.809044%
 
-L'angolo comprende entrambe le variazioni. La correlazione tra ln r_s
-e ln D_M è 0.2680 per C e 0.000961 per Z. La precisione osservativa
-Planck dello 0.03% riguarda theta_*. Una dispersione stocastica prevista
-non è uno scarto osservato, quindi dividerla per l'errore di Planck non
-produce una significatività di esclusione. La compatibilità di Z richiede
-un confronto congiunto, inclusa la geometria tardiva.
+The angle includes both variations. The correlation between ln r_s and
+ln D_M is 0.2680 for C and 0.000961 for Z. Planck's measurement precision
+of 0.03% applies to theta_*. A predicted stochastic scatter differs from
+an observed discrepancy. Dividing the former by the Planck error cannot
+give an exclusion significance. Assessing the compatibility of Z requires
+a joint comparison that includes late geometry.
 
-Nel caso C a pari segnale, a z=3400 la coda gaussiana 1+Y<=0 vale 0.90%.
-A z=10000 raggiunge 5.27%. Oltre z=3400 si accumula il 43.12% del peso
-di fondo dell'integrale di r_s. La linearità geometrica è già sotto
-stress indipendentemente dal problema nucleare. Nessuna previsione di
-esclusione usa la colonna C.
+Under C at matched signal and z=3400, the Gaussian tail probability for
+1+Y<=0 is 0.90%. At z=10000 it reaches 5.27%. Redshifts above z=3400
+account for 43.12% of the background weight in the r_s integral.
+Geometric linearity is already under stress independently of the nuclear
+response. No exclusion forecast uses the C column.
 
-COVARIANZA FRA ANGOLO ACUSTICO E BAO
+COVARIANCE OF THE ACOUSTIC ANGLE WITH BAO
 
-Ogni distanza D_i/r_d acquisisce la stessa variazione frazionaria -delta ln r_d.
-Nelle coordinate assolute è la direzione m, eliminata da K^T m=0. Perciò
-nei contrasti che rimuovono la scala sparisce anche tutta la covarianza
-incrociata di questo termine. Errore numerico massimo normalizzato 3.34e-11.
-Con la scala fissata il passaggio a r_d stocastico cambia F1 semplice per Z
-da 80.82686% a 80.82717%.
+Each distance D_i/r_d acquires the same fractional shift -delta ln r_d.
+In absolute coordinates this is the direction m, removed by K^T m=0.
+Scale-free contrasts therefore remove all cross-covariance terms involving
+this shift. The largest normalized numerical error is 3.34e-11. At fixed
+scale, allowing r_d to fluctuate changes simple F1 power for Z from
+80.82686% to 80.82717%.
 
-Una combinazione esplicita distingue il contributo del righello da quello
-delle distanze,
+An explicit combination separates the ruler and distance contributions,
 
   (D_i/r_d) theta_* = [D_i/D_M(z_*)] [r_s(z_*)/r_d].
 
-Per Z la correlazione fra i due log-orizzonti è 0.999586. Nella combinazione
-resta una dispersione di appena 0.000300% su ln(r_s/r_d), circa 30 volte
-inferiore a quella sul solo ln r_d. Questa identità esprime la cancellazione
-della parte comune ai righelli, senza cancellare il segnale di distanza.
+For Z the correlation between the two log sound horizons is 0.999586.
+The residual scatter in ln(r_s/r_d) is just 0.000300%, about 30 times
+smaller than the scatter in ln r_d alone. This identity expresses the
+cancellation of the common ruler contribution while retaining the
+distance signal.
 
-Con la stessa storia per BAO e angolo, sia b la covarianza incrociata
-fra le 13 BAO e delta ln theta_* e V la covarianza totale delle BAO. Per
-un fondo noto e la Z di riferimento, la frazione di varianza dell'angolo
-stocastico prevedibile dalle BAO rumorose è b^T V^-1 b / Var(delta ln theta_*).
+With a shared history for BAO and the angle, let b be the cross-covariance
+between the 13 BAO measurements and delta ln theta_*, and V the total BAO
+covariance. For a known background and the reference Z model, the fraction
+of stochastic angle variance predictable from noisy BAO measurements is
+b^T V^-1 b / Var(delta ln theta_*).
 
-Predittori a geometria fissata            R^2      rms residua angolare
-Tutte le 13 BAO                           88.08%        0.27929%
-Gli 11 contrasti che eliminano M           9.01%        0.77172%
+Predictors at fixed geometry             R^2      Residual angular rms
+All 13 BAO                               88.08%        0.27929%
+The 11 contrasts eliminating M             9.01%        0.77172%
 
-Verifica con 131072 estrazioni congiunte. I due rapporti tra varianza
-residua simulata e analitica sono 0.99733 e 0.99550. R^2 riguarda solamente
-la componente angolare prevista da WESH-Z in questo scenario. Non è potenza
-di rilevazione o frazione della varianza del cielo misurato. La differenza
-localizza gran parte del legame BAO-angolo nelle direzioni di scala e materia.
+A check with 131072 joint draws gives simulated-to-analytic residual
+variance ratios of 0.99733 and 0.99550. R^2 refers only to the angular
+component predicted by WESH-Z in this scenario. It measures neither
+detection power nor the fraction of variance in the observed sky. The
+difference locates much of the BAO-angle correlation in the scale and
+matter directions.
 
-Fonti e tracciabilità
+SOURCES AND PROVENANCE
 
-WESH v2.1, §10.2, G.4 e G.5, DOI 10.5281/zenodo.25281822. In G.5,
-“Radial illustration”, il TeX Zenodo indica 68.36 km/s/Mpc. Il numero
-68.37 rimane una prova di sensibilità nel log DESI.
+WESH v2.1, §10.2, G.4 and G.5, DOI 10.5281/zenodo.25281822. In G.5,
+“Radial illustration”, the Zenodo TeX gives 68.36 km/s/Mpc. The value
+68.37 remains a sensitivity test in the DESI log.
 DESI DR2 II, Table IV, https://arxiv.org/abs/2503.14738
 https://github.com/CobayaSampler/bao_data/tree/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2
-Contrasti REML, https://arxiv.org/abs/1211.0457
+REML contrasts, https://arxiv.org/abs/1211.0457
 Planck 2018 VI, https://arxiv.org/abs/1807.06209
-Definizione di r_s e c_s, https://arxiv.org/abs/2507.18274 eq. 3.4 e 3.5
-Das, Nasiri e Yazdi, https://arxiv.org/abs/2307.13743 §5.2
+Definitions of r_s and c_s, https://arxiv.org/abs/2507.18274 eq. 3.4 and 3.5
+Das, Nasiri and Yazdi, https://arxiv.org/abs/2307.13743 §5.2
 
-RIPRODUZIONE
+REPRODUCTION
 
-Dalla radice del repository, con le dipendenze in cosmology/requirements-sprint2.txt
+From the repository root, with the dependencies in cosmology/requirements-sprint2.txt
 
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python -B -m cosmology.sprint1
 
-Il comando esegue in sequenza i calcoli DESI e i controlli sulla geometria
-e sulla risposta acustica. I risultati registrati si trovano nei due log
-cosmology/tests/test_sprint1_desi.log e cosmology/tests/test_sprint1_extensions.log.
-Un unico manifesto, cosmology/tests/sprint1.sha256, copre l'intero Sprint 1.
+The command runs the DESI calculations followed by the geometry and
+acoustic response checks. The recorded results are in the two logs
+cosmology/tests/test_sprint1_desi.log and cosmology/tests/test_sprint1_extensions.log.
+A single manifest, cosmology/tests/sprint1.sha256, covers all of Sprint 1.

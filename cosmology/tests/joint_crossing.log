@@ -1,0 +1,12 @@
+Columns: D(.7)<0 and D(0)>0 | U(.5)>U(1) and U(.5)>U(0)
+Fixed reference prior [0.22198247 0.16095636]
+Uniform geometry prior [0.22175324 0.16079156]
+Absolute change, 4 vs 8 nodes per axis [5.74262859e-13 8.27587998e-13]
+Archived points, positive weights 62963 62901
+Maximum absolute change, 8 vs 16 integration nodes [1.44328993e-15 1.77635684e-15]
+Posterior weighted absolute change [2.37506703e-16 3.44731547e-16]
+Posterior two signs, two U increments [0.49189057 0.71341505]
+Jackknife standard error across 8 Sobol replicates [0.00040369 0.00102757]
+Maximum absolute error vs 1606-row Cholesky at 12 points [2.31859484e-05 1.13215001e-05]
+Posterior/prior odds ratios [ 3.39749311 12.99258229]
+PASS joint sign probabilities

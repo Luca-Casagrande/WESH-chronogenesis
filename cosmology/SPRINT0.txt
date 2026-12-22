@@ -1,66 +1,65 @@
 WESH | Paper II | Sprint 0
-Verifica matematica su geometrie prescritte
+Mathematical checks on prescribed geometries
 Luca Casagrande
 
-WESH v2.1, §5.5, §10.2, appendici F.1 e G.5
+WESH v2.1, Sections 5.5 and 10.2, Appendices F.1 and G.5
 https://doi.org/10.5281/zenodo.25281822
 
-Tredici gruppi di controlli sulle tre griglie. Il file zeno/desi_dr2_radial.csv
-fornisce i sei redshift. Le distanze osservate e gli errori DESI restano
-fuori dal calcolo. Risultati in cosmology/tests/test_sprint0_math.log.
+Thirteen groups of checks on three grids. The file zeno/desi_dr2_radial.csv
+supplies only the six redshifts. Observed distances and DESI uncertainties
+do not enter these checks. See cosmology/tests/test_sprint0_math.log.
 
-Criteri di lettura
+INTERPRETATION
 
-1. Il modello usa n = ln a e H_* = c = 1. Sul fondo di riferimento
+1. We use n = ln a and H_* = c = 1. The reference background has
    Omega_m = 0.30, Omega_r = 8.97e-5, Omega_Lambda = 1-Omega_m-Omega_r.
-   L'età odierna assunta per le conversioni è 4.35e17 s. C indica attività
-   costante. Z indica la legge lineare A = kappa_Z tau. La funzione
-   exact_block risolve separatamente le quattro ODE microscopiche a u finito.
-   I benchmark cosmologici valutano il limite lineare di WESH v2.1.
+   The age used for unit conversions is 4.35e17 s. C denotes constant
+   activity and Z denotes the linear law A = kappa_Z tau. The function
+   exact_block separately solves the four microscopic ODEs at finite u.
+   The cosmological benchmarks evaluate the linear limit of WESH v2.1.
 
-2. Il calcolo è deterministico. N = 16, 32, 64 indica il numero di passi
-   DOP853 per unità di ln a, con nodi aggiuntivi alle epoche richieste.
-   I valori di confronto compaiono solo nei test. I casi a legge di potenza
-   pura partono dalla soluzione autosimile e sono controllati anche per
-   quadratura. L'energia del gruppo 13 è algebrica e indipendente da N.
-   Il confronto usa h, e e t_P fissati e la formula senza arrotondamenti.
+2. The calculation is deterministic. N = 16, 32, 64 gives the number of
+   DOP853 steps per unit of ln a, with extra nodes at the requested epochs.
+   Reference values enter only the tests. Pure power-law cases start from
+   the self-similar solution and are also checked by quadrature. The energy
+   in group 13 follows algebraically and is independent of N. The comparison
+   uses fixed h, e and t_P and the unrounded expression.
 
-3. Le otto ODE descrivono i momenti I_0,...,I_3 e J_0,...,J_3.
-   La nona variabile geometrica è l'età adimensionale tau H. I coni
-   includono la coda fino all'origine. Per Z il raccordo a n = -40 usa
-   la covarianza stazionaria delle variabili riscalate, compreso a E L.
-   In radiazione Var(Y) tende a zero come tau, Var(U) cresce come tau^-3.
-   Per C la risposta parte 50 e-fold prima del raccordo radiativo a 1 s,
-   con X già presente e Y = L = 0. Questa scelta è necessaria per
-   riprodurre la memoria finita del confronto della versione 2.1.
+3. Eight ODEs describe the moments I_0,...,I_3 and J_0,...,J_3.
+   The ninth geometric variable is the dimensionless age tau H. The cones
+   include the tail to the origin. For Z the matching at n = -40 uses the
+   stationary covariance of the rescaled variables, including a E L.
+   In radiation domination Var(Y) tends to zero as tau while Var(U) grows
+   as tau^-3. For C the response starts 50 e-folds before the radiation
+   reference at 1 s, with X already present and Y = L = 0. This choice
+   reproduces the finite memory used for the comparison in version 2.1.
 
-4. Il gruppo 05 confronta V e W con una quadratura annidata indipendente
-   delle età di emissione e dei raggi conformi. Campiona 161, 321 e 641
-   punti equispaziati in ln a tra z = 10000 e z = 0, estremi inclusi.
-   Gli errori assoluti e relativi sono massimi separati sui punti esaminati.
+4. Group 05 checks V and W by independent nested quadrature of emission
+   ages and conformal radii. It samples 161, 321 and 641 points equally
+   spaced in ln a from z = 10000 to z = 0, including both endpoints.
+   Absolute and relative errors are separate maxima over the sampled points.
 
-5. La covarianza a tempi diversi è propagata con la transizione in avanti
-   di (X,Y,L). Xi(n) = L(0)-L(n) è verificata confrontando la sua covarianza
-   con Y all'emissione con la quadratura diretta della covarianza di Y.
-   Il gruppo 09 deriva il rapporto dal filtro conservato sulle tre coppie
-   di redshift. Nel gruppo 10 si usano dieci epoche equispaziate fra
-   n = -1.6 e 0, nove tagli e cinque intervalli disgiunti. I ranghi usano
-   la soglia SVD standard di NumPy dopo normalizzazione diagonale.
-   I massimi dei minori 2x2 usano tutte le cinque quaterne ordinate, sia
-   sui segnali (sigma_C = 5.345e-4, sigma_Z = 0.002) sia sulle correlazioni.
-   La struttura di rango è comune a C e Z. Il rapporto distingue le due
-   leggi a geometria fissata. Sono covarianze teoriche del segnale.
+5. The forward transition of (X,Y,L) propagates the unequal-time covariance.
+   To test Xi(n) = L(0)-L(n) we compare its covariance with Y at emission
+   against direct quadrature of the covariance of Y. Group 09 derives the
+   ratio from the conserved response for the three redshift pairs. Group 10
+   uses ten equally spaced epochs between n = -1.6 and 0, nine cuts and
+   five disjoint intervals. Ranks use the standard NumPy SVD threshold after
+   diagonal normalization. The maximum absolute 2x2 minors cover all five
+   ordered quadruples for both signals (sigma_C = 5.345e-4, sigma_Z = 0.002)
+   and correlations. C and Z share the same rank structure. The ratio
+   distinguishes them at fixed geometry. These are theoretical signal
+   covariances.
 
-6. I gruppi 11 e 12 calcolano probabilità gaussiane di segni, senza
-   selezione delle storie. Il primo confronta D = U-zeta a z = 0.7 e 0.
-   Il secondo usa gli incrementi di U = 3 E^2 Y tra z = 1, 0.5 e 0.
-   L'interpretazione tramite w_DE presuppone densità oscura positiva.
-   Si controllano gli scarti dai valori di riferimento e le
-   variazioni fra griglie successive. Differenze nelle ultime cifre sono
-   possibili con librerie numeriche diverse.
+6. Groups 11 and 12 compute Gaussian sign probabilities without selecting
+   histories. The former compares D = U-zeta at z = 0.7 and 0. The latter
+   uses the increments of U = 3 E^2 Y between z = 1, 0.5 and 0.
+   Interpretation in terms of w_DE assumes a positive dark energy density.
+   We check deviations from reference values and changes between successive
+   grids. Numerical libraries may differ in the last digits.
 
-RIPRODUZIONE
+REPRODUCTION
 
-Dalla radice del repository, con le dipendenze in cosmology/requirements-sprint2.txt
+Run from the repository root with the dependencies in cosmology/requirements-sprint2.txt
 
 python -B -m cosmology.tests.test_sprint0_math
