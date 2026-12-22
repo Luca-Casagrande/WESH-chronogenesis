@@ -1,0 +1,65 @@
+WESH | Paper II | Sprint 0
+Mathematical checks on prescribed geometries
+Luca Casagrande
+
+WESH v2.1, Sections 5.5 and 10.2, Appendices F.1 and G.5
+https://doi.org/10.5281/zenodo.25281822
+
+Thirteen groups of checks on three grids. The file zeno/desi_dr2_radial.csv
+supplies only the six redshifts. Observed distances and DESI uncertainties
+do not enter these checks. See cosmology/tests/test_sprint0_math.log.
+
+INTERPRETATION
+
+1. We use n = ln a and H_* = c = 1. The reference background has
+   Omega_m = 0.30, Omega_r = 8.97e-5, Omega_Lambda = 1-Omega_m-Omega_r.
+   The age used for unit conversions is 4.35e17 s. C denotes constant
+   activity and Z denotes the linear law A = kappa_Z tau. The function
+   exact_block separately solves the four microscopic ODEs at finite u.
+   The cosmological benchmarks evaluate the linear limit of WESH v2.1.
+
+2. The calculation is deterministic. N = 16, 32, 64 gives the number of
+   DOP853 steps per unit of ln a, with extra nodes at the requested epochs.
+   Reference values enter only the tests. Pure power-law cases start from
+   the self-similar solution and are also checked by quadrature. The energy
+   in group 13 follows algebraically and is independent of N. The comparison
+   uses fixed h, e and t_P and the unrounded expression.
+
+3. Eight ODEs describe the moments I_0,...,I_3 and J_0,...,J_3.
+   The ninth geometric variable is the dimensionless age tau H. The cones
+   include the tail to the origin. For Z the matching at n = -40 uses the
+   stationary covariance of the rescaled variables, including a E L.
+   In radiation domination Var(Y) tends to zero as tau while Var(U) grows
+   as tau^-3. For C the response starts 50 e-folds before the radiation
+   reference at 1 s, with X already present and Y = L = 0. This choice
+   reproduces the finite memory used for the comparison in version 2.1.
+
+4. Group 05 checks V and W by independent nested quadrature of emission
+   ages and conformal radii. It samples 161, 321 and 641 points equally
+   spaced in ln a from z = 10000 to z = 0, including both endpoints.
+   Absolute and relative errors are separate maxima over the sampled points.
+
+5. The forward transition of (X,Y,L) propagates the unequal-time covariance.
+   To test Xi(n) = L(0)-L(n) we compare its covariance with Y at emission
+   against direct quadrature of the covariance of Y. Group 09 derives the
+   ratio from the conserved response for the three redshift pairs. Group 10
+   uses ten equally spaced epochs between n = -1.6 and 0, nine cuts and
+   five disjoint intervals. Ranks use the standard NumPy SVD threshold after
+   diagonal normalization. The maximum absolute 2x2 minors cover all five
+   ordered quadruples for both signals (sigma_C = 5.345e-4, sigma_Z = 0.002)
+   and correlations. C and Z share the same rank structure. The ratio
+   distinguishes them at fixed geometry. These are theoretical signal
+   covariances.
+
+6. Groups 11 and 12 compute Gaussian sign probabilities without selecting
+   histories. The former compares D = U-zeta at z = 0.7 and 0. The latter
+   uses the increments of U = 3 E^2 Y between z = 1, 0.5 and 0.
+   Interpretation in terms of w_DE assumes a positive dark energy density.
+   We check deviations from reference values and changes between successive
+   grids. Numerical libraries may differ in the last digits.
+
+REPRODUCTION
+
+Run from the repository root with the dependencies in cosmology/requirements-sprint2.txt
+
+python -B -m cosmology.tests.test_sprint0_math

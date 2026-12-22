@@ -1,0 +1,144 @@
+WESH Paper II | Sprint 0 | prescribed flat backgrounds
+Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0
+N = fixed DOP853 steps per e-fold plus exact observation knots.
+C = constant; Z = linear in proper age. Absolute and relative errors are unsigned.
+05: maximum pointwise errors, V and W vs nested quadrature on [0,10000].
+10: global ranks, max off-block ranks (limits 1/2/3), raw and normalized
+    |det| < 1e-13 (relative error undefined at zero), Xi relative error.
+Integrating N=16
+Integrating N=32
+Integrating N=64
+
+[01]
+gamma target=0.014959965017094 rel < 1e-10
+N=16 0.014959965017094 abs=3.4694e-18 rel=2.3192e-16
+N=32 0.014959965017094 abs=3.4694e-18 rel=2.3192e-16
+N=64 0.014959965017094 abs=3.4694e-18 rel=2.3192e-16
+successive |delta| 0.0000e+00 0.0000e+00
+PASS
+
+[02]
+rad age target=0.33333333333333 abs < 1e-10
+N=16 0.33333333333333 abs=5.5511e-17 rel=1.6653e-16
+N=32 0.33333333333333 abs=5.5511e-17 rel=1.6653e-16
+N=64 0.33333333333333 abs=5.5511e-17 rel=1.6653e-16
+successive |delta| 0.0000e+00 0.0000e+00
+PASS
+
+[03]
+dust age target=0.36263736263736 abs < 1e-08
+N=16 0.36263736263736 abs=1.1102e-16 rel=3.0615e-16
+N=32 0.36263736263736 abs=5.5511e-17 rel=1.5308e-16
+N=64 0.36263736263736 abs=1.6653e-16 rel=4.5923e-16
+successive |delta| 5.5511e-17 1.1102e-16
+PASS
+
+[04]
+R/P target=2.6666666666667 rel < 1e-08
+N=16 2.6666666666667 abs=4.4409e-16 rel=1.6653e-16
+N=32 2.6666666666667 abs=0.0000e+00 rel=0.0000e+00
+N=64 2.6666666666667 abs=0.0000e+00 rel=0.0000e+00
+successive |delta| 4.4409e-16 0.0000e+00
+Rperp/P target=2.2222222222222 rel < 1e-08
+N=16 2.2222222222222 abs=0.0000e+00 rel=0.0000e+00
+N=32 2.2222222222222 abs=0.0000e+00 rel=0.0000e+00
+N=64 2.2222222222222 abs=0.0000e+00 rel=0.0000e+00
+successive |delta| 0.0000e+00 0.0000e+00
+PASS
+
+[05]
+N=16 161 nodes C V abs=4.9960e-16 rel=5.4905e-15 < 1e-9
+N=16 161 nodes C W abs=4.9960e-16 rel=5.4905e-15 < 1e-9
+N=16 161 nodes Z V abs=4.9960e-16 rel=5.4905e-15 < 1e-9
+N=16 161 nodes Z W abs=2.8449e-16 rel=2.2226e-14 < 1e-9
+N=32 321 nodes C V abs=2.2204e-16 rel=4.5182e-15 < 1e-9
+N=32 321 nodes C W abs=2.2204e-16 rel=4.5182e-15 < 1e-9
+N=32 321 nodes Z V abs=2.2204e-16 rel=4.5182e-15 < 1e-9
+N=32 321 nodes Z W abs=6.9389e-17 rel=5.1817e-15 < 1e-9
+N=64 641 nodes C V abs=4.7184e-16 rel=5.7793e-15 < 1e-9
+N=64 641 nodes C W abs=4.7184e-16 rel=5.7793e-15 < 1e-9
+N=64 641 nodes Z V abs=4.7184e-16 rel=5.7793e-15 < 1e-9
+N=64 641 nodes Z W abs=1.7347e-16 rel=6.4643e-15 < 1e-9
+PASS
+
+[06]
+gain C target=72.2983 rel < 0.0005
+N=16 72.298337905185 abs=3.7905e-05 rel=5.2429e-07
+N=32 72.298337905185 abs=3.7905e-05 rel=5.2429e-07
+N=64 72.298337905185 abs=3.7905e-05 rel=5.2429e-07
+successive |delta| 3.9790e-13 1.4211e-14
+PASS
+
+[07]
+gain Z target=19.3228 rel < 0.0005
+N=16 19.322771171184 abs=2.8829e-05 rel=1.4920e-06
+N=32 19.322771171184 abs=2.8829e-05 rel=1.4920e-06
+N=64 19.322771171184 abs=2.8829e-05 rel=1.4920e-06
+successive |delta| 4.6896e-13 3.5527e-15
+PASS
+
+[08]
+rms dust target=0.707087 rel < 0.0001
+N=16 0.70708690737737 abs=9.2623e-08 rel=1.3099e-07
+N=32 0.70708690737737 abs=9.2623e-08 rel=1.3099e-07
+N=64 0.70708690737737 abs=9.2623e-08 rel=1.3099e-07
+successive |delta| 1.1102e-16 0.0000e+00
+rms ref target=0.31947 rel < 0.0001
+N=16 0.31946891433223 abs=1.0857e-06 rel=3.3983e-06
+N=32 0.31946891433213 abs=1.0857e-06 rel=3.3983e-06
+N=64 0.31946891433213 abs=1.0857e-06 rel=3.3983e-06
+successive |delta| 1.0325e-13 1.1102e-16
+PASS
+
+[09]
+ratio C target=1 abs < 1e-05
+N=16 0.99999999999997 abs=3.4195e-14 rel=3.4195e-14
+N=32 1 abs=2.2204e-15 rel=2.2204e-15
+N=64 1 abs=3.5527e-15 rel=3.5527e-15
+successive |delta| 3.6415e-14 5.7732e-15
+ratio Z target=0.66523 abs < 1e-05
+N=16 0.66523276338924 abs=2.7634e-06 rel=4.1540e-06
+N=32 0.66523276338923 abs=2.7634e-06 rel=4.1540e-06
+N=64 0.66523276338923 abs=2.7634e-06 rel=4.1540e-06
+successive |delta| 3.5527e-15 8.8818e-16
+PASS
+
+[10]
+N=16 C zeta=10/10 off=1 Y=10/10 off=2 S=30/30 off=3 det=1.417e-19 normalized=4.362e-16 Xi=1.998e-15
+N=16 Z zeta=10/10 off=1 Y=10/10 off=2 S=30/30 off=3 det=4.717e-20 normalized=1.391e-16 Xi=2.665e-15
+N=32 C zeta=10/10 off=1 Y=10/10 off=2 S=30/30 off=3 det=1.626e-19 normalized=4.933e-16 Xi=2.109e-15
+N=32 Z zeta=10/10 off=1 Y=10/10 off=2 S=30/30 off=3 det=3.114e-20 normalized=1.417e-16 Xi=4.441e-16
+N=64 C zeta=10/10 off=1 Y=10/10 off=2 S=30/30 off=3 det=6.280e-20 normalized=2.548e-16 Xi=1.998e-15
+N=64 Z zeta=10/10 off=1 Y=10/10 off=2 S=30/30 off=3 det=2.381e-20 normalized=9.711e-17 Xi=4.441e-16
+PASS
+
+[11]
+D signs target=0.22198 abs < 1e-05
+N=16 0.22198246627316 abs=2.4663e-06 rel=1.1110e-05
+N=32 0.22198246627313 abs=2.4663e-06 rel=1.1110e-05
+N=64 0.22198246627313 abs=2.4663e-06 rel=1.1110e-05
+successive |delta| 3.1142e-14 2.7756e-17
+PASS
+
+[12]
+U windows target=0.16096 abs < 1e-05
+N=16 0.1609563556892 abs=3.6443e-06 rel=2.2641e-05
+N=32 0.16095635568919 abs=3.6443e-06 rel=2.2641e-05
+N=64 0.16095635568919 abs=3.6443e-06 rel=2.2641e-05
+successive |delta| 9.9365e-15 4.1633e-16
+PASS
+
+[13]
+meV .002 target=0.013130912653595 rel < 1e-06
+N=16 0.013130912653595 abs=1.7347e-18 rel=1.3211e-16
+N=32 0.013130912653595 abs=1.7347e-18 rel=1.3211e-16
+N=64 0.013130912653595 abs=1.7347e-18 rel=1.3211e-16
+successive |delta| 0.0000e+00 0.0000e+00
+meV .020 target=0.13130912653595 rel < 1e-06
+N=16 0.13130912653595 abs=2.7756e-17 rel=2.1138e-16
+N=32 0.13130912653595 abs=2.7756e-17 rel=2.1138e-16
+N=64 0.13130912653595 abs=2.7756e-17 rel=2.1138e-16
+successive |delta| 0.0000e+00 0.0000e+00
+PASS
+
+Internal numerical checks: 13/13 passed

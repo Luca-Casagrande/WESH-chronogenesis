@@ -1,0 +1,261 @@
+WESH | Paper II | Sprint 2
+Joint inference at positive mean density
+Luca Casagrande
+
+Reference      https://doi.org/10.5281/zenodo.25281822
+Repository     https://github.com/Luca-Casagrande/WESH-chronogenesis
+
+RESULT
+
+How much do primordial abundances contribute to the comparison between
+age-proportional and constant activity? With the same prior on the late
+response of the two conserved models, DESI DR2, Pantheon+ and the acoustic
+CMB constraints give nearly equal evidences. Adding helium and deuterium
+raises the evidence ratio from 1.05 to 2.45 in favour of WESH-Z.
+Conditional on the other probes, the abundances therefore contribute a
+predictive factor of 2.34. The penalty falls chiefly on WESH-C.
+
+                                        ln B relative to LCDM
+Common response prior                 WESH-Z      WESH-C      EPL-M1     B(Z/C)
+Without abundances                    +0.173      +0.125      +0.581      1.05
+With abundances                       +0.180      -0.717      +0.487      2.45
+With abundances, ceiling halved        +0.049      -0.252      +0.187      1.35
+With abundances, uniform in variance   +0.260      -1.227      +0.640      4.43
+
+We compare the predicted scatter of H²/H_ref² at z=0.934 on the common
+background h*=0.676, omega_cb=0.1415. The prior is uniform in rms from
+zero to 0.00876263, the largest value common to the ranges given below.
+This corresponds to sigma_Z <= 0.00045083, sigma_C <= 0.00012 and
+sigma_EPL <= 0.00022603. The amplitudes give identical scatter at the
+pivot on the reference background. The matching is approximate when the
+geometry varies. This test isolates the shape on the overlapping domain.
+The WESH v2.1 benchmark, sigma_Z=0.002, lies outside that domain. We
+repeated the integrations on common support with and without the two
+abundances. In the latter case the physical constraint N_nu>0 still
+applies to the full distribution.
+
+The advantage of Z over C is sensitive to the prior. The ranking relative
+to the instantaneous prescription even reverses between the two choices
+of support. The data do not yet identify the Zeno law uniquely.
+
+FIVE MODELS | MODEL-SPECIFIC RANGES
+
+Model     k   log Lmax   delta chi²eff   delta AIC     ln Z     ln B/LCDM  max Rhat
+LCDM      3   866.7164       0.000        0.000      856.1232     0.000     1.00051
+w0waCDM   5   870.5739      -7.715       -3.715      855.2709    -0.852     1.00080
+EPL-M1    4   866.7164       0.000       +2.000      856.0396    -0.084     1.00111
+WESH-C    4   866.7164       0.000       +2.000      855.4118    -0.711     1.00182
+WESH-Z    4   866.7164       0.000       +2.000      857.4493    +1.326     1.00089
+
+Differences are relative to LCDM. The count k includes the coordinates
+varied in the compressed fit. Three common primordial parameters absent
+from this likelihood have no effect on the differences. We integrate M_B
+with the same normalized Gaussian prior throughout. The AIC is descriptive,
+particularly for amplitudes at the boundary. The evidence integrals include
+the geometry. The units of the observables set the zero point of ln Z.
+
+The highest maximum likelihood belongs to w0waCDM. For the three stochastic
+models the maximum is numerically consistent with sigma=0. A wider range
+of geometries compatible with the observations contributes to the WESH-Z
+integral. The evidence ratio relative to LCDM is 3.77 on the extended
+support and 1.20 on the common support. On the extended support the median
+sigma_Z is 0.002068, with percentiles 16 and 84 at 0.001113 and 0.003167.
+The posterior probability above 0.002 is 52.5%. The 95th percentile is
+0.003699, close to the adopted ceiling of 0.004. The v2.1 benchmark is
+consistent with the observations. Its proximity to the median depends on
+the range. The median of kappa_Z=sigma_Z²/tau_0 is 9.81e-24 s^-1 under
+the same prior.
+
+SHAPE TEST
+
+The separate calibration test uses 16,384 simulations per null hypothesis
+and geometry choice. It retains all 1,606 Gaussian coordinates and projects
+out the tangent directions of the mean after whitening. M_B has already
+been integrated out. We reserve the nonlinear nuclear response for the
+full fit and omit the two abundances from this test. We fix the transfer
+functions at the common background, integrate over amplitudes and compute
+one-sided upper-tail probabilities.
+
+Directions removed        p(Z/LCDM)       p(Z/C)
+h*, omega_b, omega_cb     0.0178(10)      0.2950(36)
+also w0 and wa            0.2146(32)      0.2779(35)
+
+The first probability column uses the extended prior for Z and an LCDM
+null. The second uses a common response prior with the C null averaged
+over the uniform prior. Parentheses give Monte Carlo errors in the last
+digits. The first contrast is sensitive to freedom in the mean expansion
+history. The second shows how difficult it remains to distinguish the two
+shapes using geometric data alone. These local tail probabilities do not
+calibrate the Bayes factor of the joint fit. We make no conversion from
+ln B to sigma.
+
+RECONSTRUCTION AND LOW MULTIPOLES
+
+With Y=U/(3 H_ref²), X=zeta/(3 H_ref²) and f_L=Lambda_bar/(3 H_ref²),
+conservation gives w_DE=-1+(4/3)(Y-X)/(f_L+Y). In WESH-Z the curve
+evaluated at the mean X, Y and geometry crosses -1 between z=0.60 and 0.65.
+
+z          mean Y       sd Y       w at mean        median w       16%-84% interval
+0          0.01037     0.03624       -0.9724         -0.9770       -1.0092   -0.9333
+0.5        0.02865     0.02803       -0.9575         -0.9650       -1.0204   -0.8912
+1          0.00606     0.01835       -1.1317         -1.1147       -1.2814   -0.9974
+2         -0.01284     0.01493       -1.2285         -1.2081       -1.7294   -0.8522
+
+The Wiener means and variances account for the parameter distribution
+and the update of the BBN variable. Pointwise quantiles of w use 16,384
+joint draws of X and Y at each epoch. Evaluating the ratio at the mean
+differs from averaging the ratio. Pointwise bands do not give a crossing
+probability. At z=4 the dark energy density is positive in only 59.8% of
+the draws. The ratio is unstable near zero density.
+
+We ran CAMB 2.0.5 on the mean Z history from z=0 to 4. At fixed H(z)
+we compared a fluid with c_s²=1 and a PPF continuation through the crossing
+against a synchronous-gauge control with the direct dark sector perturbation
+sources set to zero. In DarkEnergyPPF.f90 lines 87 and 114 and
+DarkEnergyFluid.f90 line 105, the no_perturbations flag sets the direct
+density and momentum contributions and the associated PPF term to zero.
+The optical source from the other species remains active. This
+phenomenological prescription is more restrictive than setting the direct
+optical contribution alone to zero. The de Sitter theorem of WESH v2.1
+has yet to be extended to general FRW backgrounds.
+
+Over ell=2 to 30 on the chosen mean history the largest relative changes
+are 4.52% in the unlensed scalar TT spectrum and 13.46% in the late ISW
+auto-spectrum alone. The ISW contrast differs by 0.000164 between nested
+grids. The continuation beyond z=4 and the small denominator at the
+boundary limit the interpretation. We exclude these exploratory spectra
+from the fit.
+
+DATA AND ASSUMPTIONS
+
+DESI DR2. Thirteen BAO distances in their original order with their
+original covariance. In the Ly-alpha bin the radial distance precedes the
+transverse distance. We identify rows by label. See datasets.py for the
+commit and checksums.
+https://arxiv.org/abs/2503.14738
+
+Pantheon+. All 1,590 light curves with zHD>0.01 and STAT+SYS covariance.
+We retain all repeated observations. D_L=(1+zHEL)D_M(zHD).
+We integrate a Gaussian prior on M_B with mean -19.3 and standard
+deviation 0.50 mag as a rank-one update. No local SH0ES constraint.
+https://arxiv.org/abs/2202.04077
+https://github.com/PantheonPlusSH0ES/DataRelease/tree/82af1443540fa9e046c317545c9b93cbbad573f8
+
+CMB. CamSpec compression from Appendix A, Eqs. 35 and 36 of DESI DR2,
+with the covariance of (100 theta_*, omega_b, omega_cb). Standard thermal
+history and one neutrino of mass 0.06 eV. We update r_s, r_d and the
+corresponding epochs for each background. Linear perturbations of the two
+horizons keep their respective background emission epochs fixed. The
+response includes -delta ln r_d in BAO and delta ln r_s - delta ln D_M
+in the acoustic angle. Applying this compression to WESH remains a
+background approximation. We add no second CMB measurement and make no
+identification of the radiative mode with a free-streaming species.
+https://arxiv.org/html/2503.14738v3#A1
+https://arxiv.org/abs/1703.06265
+https://arxiv.org/abs/0808.3125
+https://arxiv.org/abs/2307.13743
+
+BBN. Y_p=0.2458 +/- 0.0013 and 10^5 D/H=2.513 +/- 0.028. Power laws
+from Yeh et al., Eqs. 5, 8 and 9. We approximate the residual theoretical
+errors by two independent variances at fixed omega_b, subtracting the
+baryon scatter in quadrature from the published widths. No second baryon
+prior. We use 64-node quadrature in log N_nu on the positive branch,
+normalized by the physical prior mass. This calculation integrates the
+published curves with controlled numerical accuracy. It involves no new
+nuclear reaction network.
+https://arxiv.org/abs/2601.22239
+
+WESH-C and WESH-Z use the same conserved closure. Delta N_perp =
+(43/7)[Y_B-Cov(Y_B,X_B) X_B/Var(X_B)] at one second. For constant activity
+the response starts 50 e-folds earlier. The Zeno model uses the analytic
+radiation tail. EPL-M1 is the linear instantaneous control at positive
+mean density, with X replacing Y and (43/7)X_B as the one-second proxy.
+This comparison isolates the response prescription. It does not evaluate
+the original Model 1 with fully coupled geometry.
+
+All priors are uniform and normalized. The prescribed background has
+h*=H_*/100 in [0.56, 0.80]. The realized H_0 may differ. The other
+ranges are omega_b in [0.020, 0.0245], omega_cb in [0.126, 0.158],
+w0 in [-1.6, -0.3], wa in [-2.5, 1.3], with w0+wa < -0.5 to limit early
+dark energy and the area renormalized accordingly. Amplitudes start at
+zero, with ceilings of 0.004 for Z, 0.00012 for C and 0.002 for the
+instantaneous prescription. We chose these ranges to explore the linear
+regime independently of observational bounds. Matching the response
+reduces sensitivity to the different ceilings.
+
+NUMERICAL CHECKS
+
+A dense matrix combines 1,590 SN, 13 BAO and 3 acoustic coordinates.
+Row 1,607 contains the latent BBN mode. The two abundances enter after
+conditioning. The algorithm retains the cross terms and the log
+determinant. At each node the Cholesky factorization of the SN block
+and the Schur complement are algebraically equivalent to the joint
+factorization. We retain all eigenmodes.
+
+The chains use an interpolation grid with 8 x 4 x 23 x 3 nodes in h*,
+omega_cb, the asinh of the scaled amplitude and omega_b. We recompute
+the background at sigma=0. Direct evaluations without interpolation
+remain available. At 48 posterior points per law, the largest absolute
+differences in log L are 0.000596 for Z, 0.000090 for C and 0.000805 for
+EPL-M1. Comparing the two direct factorizations on three benchmarks with
+1,607 rows gives a maximum difference of 3.7e-8. At sigma=0 the log L
+agrees with LCDM to within 6e-12. These checks measure local numerical
+errors.
+
+We ran four independent Metropolis chains per model, discarding the
+first 1,024 iterations and retaining 4,096 per chain. Diagnostics include
+rank-normalized and folded split Rhat, also for log L. The minimum bulk
+ESS is 2,655. Chain and weighted-sample means agree to within 0.024
+standard deviations. For ln Z we use eight scrambled Sobol replicates of
+8,192 proposals each, with the proposal distribution fixed after the pilot.
+Estimated integration errors in ln Z range from 0.00014 to 0.00221.
+Replicates measure numerical precision only. Uncertainty about priors
+and physical approximations lies outside this calculation. Independent
+quadrature at fixed sigma confirms the geometry dependence.
+
+Checks against standard DESI comparisons, delta chi²_MAP table
+DESI + compressed CMB     -8.077 versus -8.0 published
+DESI + Pantheon+          -4.877 versus -4.9 published
+Pantheon+ alone           best-fit Omega_m 0.3316, curvature error 0.0182
+                          versus 0.334 +/- 0.018 published
+
+The two comparisons give close numerical agreement. The priors differ,
+and in the DESI + Pantheon+ check omega_b reaches its upper limit in both
+models. The published comparison with full CMB and lensing uses a different
+data set. The maxima serve as diagnostics. All evidence ratios come from
+integration.
+
+REPRODUCTION
+
+Linux, Python 3.12.16. Run from the repository root.
+The initial verification restores the original Pantheon+ matrix.
+The replay command checks hashes, recomputes chain diagnostics and
+reopens the three matrices. The temporary grid is regenerated locally.
+
+python -B -m cosmology.verify_snapshot
+python -m pip install -r cosmology/requirements-sprint2.txt
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B -m cosmology.tests.replay_sprint2
+
+To repeat the analysis without overwriting the supplied results
+
+python -B -m cosmology.pantheon
+python -B -m cosmology.cmb_prior
+python -B -m cosmology.sampling
+python -B -m cosmology.sprint2_grid work/grid
+python -B -m cosmology.mcmc_fit work/grid work/fit
+python -B -m cosmology.tests.test_sprint2_lik work/grid work/fit
+python -B -m cosmology.sensitivity work/grid work/fit
+python -B -m cosmology.calibration
+python -B -m cosmology.cmb_exploratory
+python -B -m cosmology.reconstruction work/grid work/fit
+
+The files in cosmology/results/sprint2/ contain the coordinates, log
+likelihoods and weights of in-domain proposals, the chains and their log
+likelihoods. The JSON files specify ordering, quantiles, priors and
+diagnostics. In *_covariance.npz the vector upper stores the upper triangle
+including the diagonal in numpy.triu_indices(1607) order. The order is SN,
+BAO, 100 theta_*, omega_b, omega_cb, Delta N. The residuals have 1,606
+components. The parameter vector p contains h*, omega_b, omega_cb, sigma.
+Hashes certify the distributed bytes. Differences between BLAS libraries
+or systems can change the last decimal places in a rerun.

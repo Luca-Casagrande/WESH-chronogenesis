@@ -2,32 +2,59 @@
 
 **Luca Casagrande** · Independent researcher, Portogruaro, Italy · [ORCID 0009-0007-6645-2316](https://orcid.org/0009-0007-6645-2316)
 
-The Weak Entanglement Symmetry Hypothesis (WESH) relates the emergence of
-physical time to discrete quantum events. This repository follows the
-bilocal event rate from the two-site dynamics to its cosmological tests.
+The Weak Entanglement Symmetry Hypothesis (WESH) relates physical time
+to discrete quantum events in a closed Wheeler–DeWitt system. For an
+initially aligned pair in the quantum Zeno regime, local clocks retain
+their rate while the bilocal event rate grows approximately linearly
+with proper age. The two papers trace the consequences of this difference
+from the two-site dynamics to cosmological observations.
 
-| Work | Read | Reproduce |
+| Paper | Theory and results | Reproduction |
 |---|---|---|
-| **WESH v2.1** · Chronogenesis and the conserved cosmological response | [Paper on Zenodo](https://doi.org/10.5281/zenodo.25281822) · [Equations and code](MANUSCRIPT_MAP.md) | [Software v2.1.0][v21] · [23 verification programs](VERIFICATION_REPORT.md) |
-| **Paper II** · Cosmological tests | [Analysis guide][guide] · [Results by sprint](#paper-ii) | [Numerical snapshot][snapshot] · [Working branch][branch] |
+| **I · WESH v2.1** | [Manuscript on Zenodo](https://doi.org/10.5281/zenodo.25281822) · [Equation map](MANUSCRIPT_MAP.md) | [Software v2.1.0][v21] · [23 checks](VERIFICATION_REPORT.md) |
+| **II · Chronogenesis confronts cosmology** | [Numerical results](#paper-ii) · [Four figures](cosmology/README.md#figures) | [Analysis guide](cosmology/README.md) · [Numerical revision][snapshot] |
 
 ## Paper II
 
-The numerical results are available while the manuscript is in preparation.
-Sprint 1 uses simulated observations. Sprints 2 and 3 use DESI DR2 baryon acoustic
-oscillations, Pantheon+ supernovae, compressed CMB acoustic constraints and
-primordial abundances.
+*Chronogenesis confronts cosmology: quantum-Zeno activity, causal covariance, and multi-probe tests of an age-weighted Everpresent Λ*
 
-| Sprint | Analysis · technical notes in Italian | Results |
+The joint analysis combines DESI DR2 distances, 1,590 Pantheon+ light
+curves, compressed Planck acoustic constraints and primordial helium
+and deuterium abundances. The joint likelihood averages over stochastic
+histories shared by all four probes.
+
+[![Figure 3. The geometry-integrated log likelihood peaks at +1.732 for age-weighted activity and decreases over the sampled constant-activity range.](cosmology/figures/fig3.png)](cosmology/tests/test_sprint2_sensitivity.log)
+
+**Figure 3.** The [geometry-integrated likelihood](cosmology/tests/test_sprint2_sensitivity.log)
+for WESH-Z peaks on the sampled grid at `σ_Z = 0.0020`, reaching
+**5.65 times** the ΛCDM value.
+Integrating over amplitude with the paper's main prior gives a
+[Bayes factor of **3.77**](cosmology/tests/prior_quadrature.log).
+The panels use different amplitude scales. Shading marks the range of
+late-time rms response common to both models.
+
+| Sprint | Technical notes | Numerical results |
 |:---:|---|---|
-| 0 | [Light-cone volumes, causal covariance and transfer][s0] | [13 mathematical checks][log0] |
-| 1 | [DESI DR2 forecasts, geometry and acoustic response][s1] | [BAO forecasts][bao] · [Acoustic response][acoustic] |
-| 2 | [Joint inference with a positive mean cosmological term][s2] | [Five-model comparison][fit] · [Prior sensitivity][prior] · [Wiener reconstruction][path] |
-| 3 | [Coupled evolution with a zero mean cosmological term][s3] | [Survival and acceleration][survival] · [Marginal likelihood by rate][rate] · [Numerical checks][checks] |
+| 0 | [Causal volumes and stochastic transfer](cosmology/SPRINT0.txt) | [13 mathematical checks](cosmology/tests/test_sprint0_math.log) |
+| 1 | [DESI DR2 forecasts](cosmology/SPRINT1.txt) | [BAO power](cosmology/tests/test_sprint1_desi.log) · [Geometry and acoustic response](cosmology/tests/test_sprint1_extensions.log) · [Zero-noise limits](cosmology/tests/limits.log) |
+| 2 | [Joint inference with a positive mean Λ](cosmology/SPRINT2.txt) | [Five models](cosmology/tests/test_sprint2_fit.log) · [Probe omissions](cosmology/tests/probe_omission.log) · [Joint history probabilities](cosmology/tests/joint_crossing.log) |
+| 3 | [Coupled dynamics with zero mean Λ](cosmology/SPRINT3.txt) | [Survival and acceleration](cosmology/results/sprint3/prior.csv) · [Likelihood by rate](cosmology/results/sprint3/rate.csv) · [Evidence](cosmology/tests/zero_summary.log) |
 
-The table points to [commit `76eee12`][snapshot]. The [reproduction guide][guide]
-covers offline data preparation, the [integrated Sprint 1 forecast][forecast] and the
-stored results for Sprints 2 and 3.
+### Verify the data
+
+Run from the repository root in a fresh checkout. Python 3.12 and its
+standard library suffice for the offline integrity check and restoration
+of the Pantheon+ covariance.
+
+```sh
+python -B -m cosmology.verify_snapshot
+```
+
+The [analysis guide](cosmology/README.md) lists the dependencies and
+commands for reproducing the figures, forecasts, fits and diagnostics.
+Reference 23 of [Paper II](https://doi.org/10.5281/zenodo.25544255) cites `c528960e14bd`.
+[Revision `d04d38313a80`][snapshot] has the identical Git tree.
+The four plots on `main` were generated from these files.
 
 ## WESH v2.1
 
@@ -97,28 +124,12 @@ python -B section09/verify_wesh_section9_refinement.py --published-pdf PATH_TO_P
 
 ## Versions and citation
 
-For WESH v2.1, cite the [Zenodo paper](https://doi.org/10.5281/zenodo.25281822)
-and the [software release][v21]. For the Paper II calculations, include the
-[exact commit][snapshot] used for reproduction.
+For Paper I, cite [WESH v2.1 on Zenodo](https://doi.org/10.5281/zenodo.25281822)
+and [software v2.1.0][v21]. For Paper II, cite the numerical revision
+[`d04d38313a80`][snapshot] alongside the manuscript.
 
-[Citation metadata](CITATION.cff) · [Release history](RELEASE_NOTES.md) · [Version 2.0.0 archive][v20] · [File checksums](SHA256SUMS.txt)
+[Paper I citation metadata](CITATION.cff) · [Paper I release history](RELEASE_NOTES.md) · [Version 2.0.0 archive][v20] · [File checksums](SHA256SUMS.txt)
 
 [v21]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/v2.1.0
 [v20]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/v2.0.0
-[branch]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/paper-ii/cosmology
-[snapshot]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/76eee124c8321d54c016d0148a288bcbc6be57a6
-[guide]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/README.md
-[forecast]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/sprint1.py
-[s0]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/SPRINT0.txt
-[s1]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/SPRINT1.txt
-[s2]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/SPRINT2.txt
-[s3]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/SPRINT3.txt
-[log0]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint0_math.log
-[bao]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint1_desi.log
-[acoustic]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint1_extensions.log
-[fit]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint2_fit.log
-[prior]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/test_sprint2_sensitivity.log
-[path]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/results/sprint2/WESH-Z_path.csv
-[survival]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/results/sprint3/prior.csv
-[rate]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/results/sprint3/rate.csv
-[checks]: https://github.com/Luca-Casagrande/WESH-chronogenesis/blob/76eee124c8321d54c016d0148a288bcbc6be57a6/cosmology/tests/zero_summary.log
+[snapshot]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/d04d38313a80fc3a18a71356bca05a63f86c33b8/cosmology

@@ -1,0 +1,321 @@
+WESH | Paper II | Sprint 3
+The coupled branch with Λ̄ = 0
+Luca Casagrande
+
+Repository     https://github.com/Luca-Casagrande/WESH-chronogenesis
+WESH v2.1      https://doi.org/10.5281/zenodo.25281822
+
+RESULT
+
+Coupled WESH dynamics can produce acceleration today with
+Λ̄ exactly zero. A history generated at κ_Z = 6 × 10⁻²² s⁻¹ reaches
+H₀ = 67.44 km/s/Mpc, age 13.744 Gyr and q₀ = −0.301. For that same
+history the 13 DESI DR2 distances give χ² = 4.91 and the acoustic
+angle is 100 θ* = 1.041008. We selected this history after the run.
+These values establish that such a history exists. What matters for
+the model is how often it produces histories consistent with the data.
+
+After integrating over histories, WESH-Z0 has substantially lower
+evidence than LCDM and positive-mean WESH-Z over the ranges tested.
+The largest density-integrated likelihood among the 13 values of κ_Z
+gives ln L = 848.345. Even this discrete maximum lies 7.78 below ln Z
+for LCDM. Any average with normalized positive weights on these 13
+nodes is bounded above by the largest of the corresponding L values.
+This bound applies to the grid explored.
+
+Fluctuations alone can generate an accelerating history that fits the
+distances. The distribution of histories in this coupled branch assigns
+too little total weight to those that reproduce the observations.
+The main comparison in Paper II favours the positive-mean branch.
+The microscopic origin of the mean remains open.
+
+COMPARISON ON THE SAME OBSERVATIONS
+
+DESI DR2, 13 BAO measurements. Pantheon+, 1,590 light curves with
+STAT+SYS covariance. Compressed acoustic CMB data, 100 θ*, ω_b and ω_cb.
+BBN, Y_p and 10⁵ D/H. We use the normalization and units of Sprint 2
+and analytically integrate the common Gaussian magnitude prior
+M_B = −19.3 ± 0.50 mag.
+
+Model and measure for κ_Z           ln Z     ln B/LCDM    ln B/WESH-Z
+WESH-Z0, uniform in log κ         846.854      −9.270        −10.596
+WESH-Z0, uniform in κ             847.306      −8.817        −10.143
+WESH-Z0, uniform in √κ            847.280      −8.844        −10.170
+LCDM, Sprint 2                    856.123
+WESH-Z, Sprint 2                  857.449
+
+We integrate over κ_Z from 10⁻²³ to 3 × 10⁻²¹ s⁻¹. The lower limit lies
+near the conditional median from Sprint 2. The upper limit includes a
+large population of accelerating histories and extends beyond the peak
+of the integrated likelihood. The two outer checks at 10⁻²⁰ and
+3 × 10⁻²⁰ s⁻¹ are separate. WESH-Z and WESH-Z0 have different prior
+supports and different dynamics. Sprint 2 uses linear response on
+prescribed cones. The comparison therefore varies more than Λ̄ alone.
+
+The evidence ratios favour LCDM by about 6,750 to 10,610 to one,
+depending on the measure over κ_Z. All three measures cover the same
+interval. The result applies to this effective closure and these data.
+The analysis does not establish a continuous off-grid extension or
+include a full-spectrum CMB likelihood.
+
+CONNECTION WITH SPRINT 2
+
+Positive-mean WESH-Z has the highest evidence among the five Sprint 2
+models under the main priors. Its evidence ratios are 3.77 against
+LCDM, 4.09 against EPL-M1, 7.67 against WESH-C and 8.83 against
+w0waCDM. The last of these has the best point fit.
+
+The interior maximum of the fixed-σ_Z curve gives the most direct
+information on the Zeno scale. After integrating over geometry,
+the gain in ln L over LCDM rises from 1.697 at σ_Z = 0.0015 to
+1.732 at σ_Z = 0.0020 and falls to 1.591 at σ_Z = 0.0025.
+These values use the archived Sobol estimate of the LCDM evidence as
+their reference. With the same quadrature for both models, the value
+at 0.0015 rounds to 1.696, as in Paper II. The curve uses geometry
+priors and requires no prior on σ_Z.
+On the reconstructed mean history, w_DE changes from −1.010 at
+z = 0.65 to −0.989 at z = 0.60. This crossing belongs to the
+reconstructed curve. For two joint sign events, see
+tests/joint_crossing.log.
+
+The Z/C ratio depends on the support. With a common ceiling of 0.876%
+on the fractional scatter in H² at the pivot z = 0.934, the ratio
+is 2.45. This ceiling excludes the interior maximum above. Extending
+both models to 7.8% would require validating WESH-C beyond its tested
+range. The fit and sensitivity logs and WESH-Z_path.csv document
+this comparison. The archived source files and results are unchanged.
+
+DYNAMICS AND FREQUENCIES
+
+The physical densities determine the matter and radiation contributions.
+The three coordinates varied in the compressed likelihood are ω_b, ω_cb
+and κ_Z. The last replaces h* of the standard background. The three
+common parameters of the six-parameter description absent from the
+compression are excluded from the inference. Each history yields H₀
+and τ₀ at a = 1.
+
+At the central densities (0.02223, 0.14208) and κ_Z = 6 × 10⁻²² s⁻¹,
+the 16,384 independent histories started before observational selection
+give the following counts.
+
+  16,380   99.976%   reach a = 1
+   5,019   30.634%   reach a = 1 and accelerate today
+   1,510    9.216%   also show a net increase in ȧ since z = 0.510
+     176    1.074%   additionally satisfy 60 < H₀ < 80 km/s/Mpc
+
+Among the 16,380 histories that reach the present, the median H₀ is
+38.51 km/s/Mpc and the median age is 17.32 Gyr. These medians show
+how far the accelerating history above lies from a typical history.
+
+The final window is illustrative and does not enter the likelihood.
+The net increase criterion is equivalent to H₀ > H(0.510)/1.510 and
+allows intermittent acceleration. At the same κ_Z the data-weighted
+frequency of acceleration, integrated over densities, is 81.69%.
+This conditional frequency answers a different question from the
+generative frequency of 30.63%.
+
+On the expanding branch with the regular clock, we use 12,288 draws
+per κ_Z on the fine grid. All fractions use the number started.
+
+κ_Z (s⁻¹)      survives     accelerates today   also shows net increase
+1 × 10⁻²¹       99.67%            37.39%                 14.85%
+3 × 10⁻²¹       94.18%            44.84%                 24.92%
+1 × 10⁻²⁰       75.81%            40.54%                 27.40%
+1 × 10⁻¹⁹       36.89%            24.27%                 20.52%
+
+The logs include Wilson intervals. The second clock addresses a
+discretization problem near H=0. At 10⁻¹⁹ s⁻¹ the baseline ln a grid
+gives 34.16% survival compared with 36.89% on the fine regular-clock
+grid. At 10⁻²⁰ s⁻¹ the net increase criterion differs by 1.70 percentage
+points between the two regular-clock grids. These differences indicate
+the precision of the frequencies at large amplitudes.
+
+TWO REPRODUCIBLE HISTORIES
+
+The highest conditional log likelihood among the 168,960 proposals
+on the main grid is 875.577. At κ_Z = 1.30 × 10⁻²¹ s⁻¹ that history has
+H₀ = 67.13, age 13.782 Gyr and q₀ = +0.116. It decelerates today.
+The accelerating history in the opening paragraph gives ln L = 875.466.
+It is the best sample at the central density node for the κ_Z that
+maximizes the marginalized curve. Neither maximum is a model evidence.
+
+illustrative.json and central_example.json contain the innovations
+needed to reproduce the histories. overall_history.csv and
+central_history.csv record n, H, age, X, Y and q at every node.
+The chi2_terms vectors follow the order CMB, BAO, BBN, SN. Independent
+Hermite interpolation of the SN distances changes the two log
+likelihoods by 0.0133 and 0.0077, respectively.
+
+DYNAMICAL SYSTEM
+
+H100 = 100 km/s/Mpc. All formulas below use dimensionless time
+t = H100 τ, n = ln a and K = κ_Z/H100. The symbol G denotes a
+deterministic computational scale. The zero-mean simulation uses
+
+  G² = [rad(a) + ω_cb a]/a⁴
+  H/H100 = G √(1+Y)                   s = (1+Y)^(-1/2)
+  X = ζ/(3 H100² G²)                 Y = U/(3 H100² G²)
+  T = G t                            ℓ = d ln G / dn
+  dt/dn = s/G                        A = K T/G
+
+The positive-mean check increases G² by the constant Λ̄/(3 H100²).
+In these units the rescaled physical moments are
+i_k = a^(k−3) G^(k+1) I_k and j_k = a^(k−3) G^(k+2) J_k/K,
+with a continuous limit at K=0. The evolution equations are
+
+  T'   = s + ℓ T
+  i_k' = [k−3 + (k+1)ℓ] i_k + s b_k    b_0=1, b_k=k i_(k−1)
+  j_k' = [k−3 + (k+2)ℓ] j_k + s c_k    c_0=T, c_k=k j_(k−1)
+  P = i_3 X = 2 G² Z
+  dP = 2ℓ P dn + √(16π K s j_2/G) dB_n
+  Y' = 4P/i_3 − (4+2ℓ)Y
+  q = −(1+ℓ+2X−Y)/(1+Y)
+
+These follow directly from dZ = √(4π J_2/a) dB_t and ζ = 6Z/I_3.
+The source evolves with the cone and the scale-factor history.
+Setting the prescribed mean term to zero leaves the ensemble mean
+of the random ratio Z/I_3 undetermined.
+
+The initial condition at n=−30 follows the radiation solution, with
+T=1/2 and the rescaled stationary covariance of (X,Y,L) for linear
+activity. As τ→0, Var(Y) is proportional to τ and Var(U) to τ⁻³.
+The regular quantity is the fractional density. At the one-second
+radiation matching epoch, Y_perp = Y − (2/3)X determines
+ΔN_perp = (43/7)Y_perp. The background pivot is the same as in Sprint 2.
+
+Between nodes we alternate deterministic RK4 evolution with two
+independent Gaussian increments at the Gauss abscissae, evaluating
+the coefficient on the incoming state. Expansion stops at the first
+numerical loss of 1+Y>0. The independent check uses dv=G dt,
+r=H/(H100 G), dn/dv=r, dr/dv=2X−(2+ℓ)(r²−1). This equation remains
+regular at r=0.
+
+We rescale both sound horizons by the ratios of perturbed to reference
+integrals, using CAMB 2.0.5 calibration and background emission epochs.
+All distances follow the same history. Two primordial coordinates
+enter via the nonlinear laws of Yeh et al. with the same approximate
+theoretical variances as in Sprint 2. The background acoustic calibration
+and Gaussian shell matching are assumptions of this calculation.
+The prescription leaves the FRW perturbations unsolved.
+
+VALIDATION AND INFERENCE
+
+We compared the positive-mean perturbative limit with the validated
+state-space calculation at six epochs and for 171 covariance entries.
+For κ_Z = 10⁻²⁶ and 10⁻²⁸ s⁻¹, using 12,288 histories per rate, the
+rms discrepancies in Monte Carlo standard errors are 0.958 and 0.824.
+The maxima are 2.607 and 2.113 against a simultaneous threshold of
+4.676. For the deterministic first-variation transfer, the maximum
+normalized error falls from 4.44e−4 to 3.20e−5 and 2.02e−6.
+The calculation passes this check.
+
+At each θ the arithmetic mean of L(z) φ(z)/q(z) over N innovations z
+drawn from the proposal q estimates L_marg on the lattice. Here φ is
+the original Gaussian density. A terminated history has L=0 and remains
+in the original N. Targeted sampling makes termination extremely rare
+among the fit proposals. The density ratio already accounts for survival.
+Multiplication by f_viable would count survival twice.
+
+The proposal separates the acoustic-angle direction from the others
+using A=I+J_rest^T J_rest and a basis orthonormal in the A metric.
+The corrections along the informative directions depend only on the
+remaining coordinates. The final coordinate is conditionally Gaussian,
+with its centre located by a secant search. The transport determinant
+equals det(A)^(-1/2) times the width of the final Gaussian. Linearization
+constructs the proposal. Each weight uses the full coupled history and
+likelihood. An independent inversion of 144 proposals recovers log φ/q
+to within 1.27e−10. The analytic check uses 65,536 draws with and
+without a barrier.
+
+The sample sizes are fixed before the final draws. Unbiasedness holds
+for L_marg on the lattice. For its logarithm we report the raw value,
+the jackknife correction over 16 groups, the second-order estimate
+and the standard error. ESS = (Σ w)²/Σ w². Across 117 points the
+minimum ESS is 270.91. The largest jackknife correction is 0.00154
+in log L. Four checks at twice the resolution give log L differences
+from −0.010 to +0.036, with combined standard errors from 0.007 to
+0.025. See zero_summary.log for details.
+
+As in Sprint 2 the priors are uniform on [0.020, 0.0245] for ω_b and
+[0.126, 0.158] for ω_cb. The LCDM prior on h is uniform from 0.56 to
+0.80. WESH-Z0 imposes no such cut on the emergent value of h.
+We use Gauss-Hermite integration over both densities, taking their
+marginal acoustic likelihood as the weight and dividing it out of the
+integrand once. At κ_Z = 6 × 10⁻²² s⁻¹, increasing the node count from
+3×3 to 5×5 gives 848.34474 and 848.34567. For LCDM, orders 3, 5 and 9
+give 856.106, 856.137 and 856.127, respectively, compared with 856.123
+in Sprint 2. Integration over κ_Z uses the trapezoidal rule in the prior
+coordinate. PCHIP interpolation changes ln Z by at most 0.013.
+The Monte Carlo error of about 0.0024 in ln Z is one component of the
+uncertainty. The jackknife, ESS and grid tests provide no mathematical
+bound on total error.
+
+TWO CHECKS BEYOND THE GRID
+
+At the central densities with 24,576 draws per point, direct importance
+sampling gave ESS values of 32.99 and 1.33. Both are insufficient.
+The file stress.csv retains these values for diagnostics. Neither
+enters the evidence.
+
+At the same points we ran sequential Monte Carlo with eight independent
+replicates of 768 particles per point. For the map from the Gaussian
+variable x to z, define V(x) = ln[L(z) φ(z)/q(z)]. The intermediate
+densities are proportional to φ(x) exp[β V(x)]. We fix the two sequences
+of 10 and 15 values of β. The product uses the mean incremental weights
+before each stratified resampling. The pCN Metropolis step preserves
+the intermediate distribution. We average the eight estimates of L
+before taking the logarithm.
+
+κ_Z (s⁻¹)       ln L      jackknife correction    std. error   min. step ESS
+1 × 10⁻²⁰      844.369           +0.00051             0.032         697.2
+3 × 10⁻²⁰      837.043           +0.00175             0.059         668.5
+
+At the same central densities and at the peak rate of the main curve,
+ln L = 853.419. Both outer checks give lower values. Incremental ESS
+measures the concentration of weights within a single step.
+The mean numbers of distinct surviving lineages per replicate are
+263.5 and 156.6. The reported errors come from independent replicates.
+These two checks leave the continuous tail in κ_Z unverified.
+
+REPRODUCTION
+
+Run from the repository root. The reference environment is Python
+3.12.16 on Linux with the Sprint 2 dependencies. Initial verification
+restores the Pantheon+ matrix from the data in the repository.
+
+python -B -m cosmology.verify_snapshot
+python -m pip install -r cosmology/requirements-sprint2.txt
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B -m cosmology.pantheon
+sha256sum -c cosmology/tests/sprint3.sha256
+
+The quick checks cover all 117 rows, density and prior integrals,
+two histories, a rerun of node 0.600_11, an SMC test with an analytic
+barrier and recomputation of the statistics of the 16 archived replicates.
+
+python -B -W error -m cosmology.tests.replay_sprint3
+python -B -W error -m cosmology.zero_temper cosmology/results/sprint3 --report
+
+Full regeneration in a new work directory
+
+set -e
+python -B -W error -m cosmology.tests.test_sprint3_coupled
+python -B -W error -m cosmology.zero_observations
+python -B -W error -m cosmology.tests.bridge_inverse_sprint3
+python -B -W error -m cosmology.tests.viability_sprint3
+python -B -W error -m cosmology.tests.regular_clock_sprint3
+python -B -W error -m cosmology.zero_prior work/outputs
+for d in main order mesh stress
+do
+    python -B -W error -m cosmology.zero_scan "$d" work/nodes --jobs 4
+done
+python -B -W error -m cosmology.zero_summary work/nodes work/outputs
+python -B -W error -m cosmology.zero_temper work/nodes
+
+Tables are in cosmology/results/sprint3 and logs in cosmology/tests.
+The file prior.csv summarizes 425,984 draws by node. In main.csv,
+N counts all proposals and finite counts those with positive weight.
+The 16 logL_batch columns allow recomputation of the jackknife.
+Seeds are deterministic by design and node, without outcome selection.
+BLAS implementations can change the SVD bases and individual samples.
+In that case compare the statistical errors.

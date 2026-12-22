@@ -1,0 +1,18 @@
+kappa=0, vac,H0,q0,relative age error 0.0 37.78373016122131 0.5001267601246735 1.9358958880388855e-11
+kappa=0, vac,H0,q0,relative age error 0.3142149735104016 67.60000000000001 -0.5313547404241932 1.4455934227441958e-09
+tangent refine, dimension, max |delta Cij|/(sd_i sd_j), relative Frobenius 1 667 0.0004444666587450827 4.620977664229766e-06
+tangent refine, dimension, max |delta Cij|/(sd_i sd_j), relative Frobenius 2 1309 3.1978873121723614e-05 2.9131476632017735e-07
+tangent refine, dimension, max |delta Cij|/(sd_i sd_j), relative Frobenius 4 2593 2.0230117357115486e-06 1.8240189353485805e-08
+radiation t(s), Var X/A, Cov(X,Y)/Var X, Var Y/Var X, Var perp/Var X 0.009999999999999978 1563.8120377392474 0.6666694384243701 2.666670246168436 2.2222221060393714
+radiation t(s), Var X/A, Cov(X,Y)/Var X, Var Y/Var X, Var perp/Var X 1.0 1563.8109013771618 0.6666697445570583 2.6666700058292285 2.222221457521455
+positive vac, h*, age(s), log(a) nodes 0.3142149735104016 0.676 4.3497683248459366e+17 [-24.61186976 -22.30928466  -6.99491461  -1.2029723   -0.6595904
+   0.        ]
+draws per kappa, entries per rate, max |z| threshold 12288 171 4.676089060146511
+kappa, sigma, relative Frobenius, RMS z, max |z| 1e-26 6.595277344316869e-05 0.010510928915777606 0.95827501139528 2.606703970445402
+kappa, sigma, relative Frobenius, RMS z, max |z| 1e-28 6.595277344316868e-06 0.008130215590208698 0.8235802474594842 2.11285055555792
+PASS deterministic, radiation, mesh and joint covariance controls
+SN count 1590 BAO count 13
+intervals 64 max |logL-accepted| 5.886402334454033e-07 max |QR-dense| 6.821210263296962e-13
+intervals 128 max |logL-accepted| 7.852548833398032e-09 max |QR-dense| 4.547473508864641e-13
+intervals 256 max |logL-accepted| 1.2995826637052232e-10 max |QR-dense| 3.410605131648481e-13
+PASS conditional likelihood checks

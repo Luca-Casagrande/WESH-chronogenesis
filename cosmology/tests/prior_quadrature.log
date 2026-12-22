@@ -1,0 +1,12 @@
+LCDM logZ, geometry orders 10 and 16: 856.12335946 856.12335946
+B(WESH-Z/LCDM) using the common geometry priors and all four probes
+Columns: uniform(0,cap) for cap = 0.001 0.002 0.003 0.004 then log-uniform 0.0001 0.004
+Legendre 10, Hermite 10: 1.97226244 3.58469483 4.01275925 3.76893749 2.75325622
+Legendre 10, Hermite 16: 1.97226243 3.58469483 4.01275926 3.76893625 2.75325586
+Legendre 18, Hermite 10: 1.97226277 3.58469497 4.01275937 3.76893757 2.75325633
+Legendre 18, Hermite 16: 1.97226275 3.58469497 4.01275937 3.76893640 2.75325599
+Change under amplitude refinement: 0.00000032 0.00000014 0.00000011 0.00000015 0.00000013
+Change under geometry refinement: -0.00000002 -0.00000000 0.00000001 -0.00000118 -0.00000034
+Archived importance sample (reweighted): 1.94498573 3.57839350 4.00418941 3.76625999 2.68059236
+Archived standard error for the original uniform cap 0.004: 0.00659300
+PASS zero-amplitude equivalence, normalized priors, double refinement and full-prior evidence

@@ -1,0 +1,6 @@
+Correlated Gaussian on boundary logZ -16.103067735082533 SE 0.0009754573794600673 exact -16.104392996003394 ESS 25780.817237645155 Rhat max 1.000623330795561
+Separated mixture logZ -3.5288387611322816 SE 0.0008553548702581477 exact -3.526831226795066 ESS 17236.49079904338 Rhat max 1.003102577212691
+PASS normalized priors, bounded evidences, rank and folded diagnostics
+1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8 Pantheon+SH0ES.dat
+abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc Pantheon+SH0ES_STAT+SYS.cov
+Pantheon+ zHD > 0.01 1590 light curves (1590, 1590)
