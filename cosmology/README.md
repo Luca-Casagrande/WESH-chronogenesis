@@ -2,7 +2,7 @@
 
 *Quantum-Zeno activity, causal covariance, and multi-probe tests of an age-weighted Everpresent Λ*
 
-**Luca Casagrande** · [Repository map](../README.md) · [WESH v2.1](https://doi.org/10.5281/zenodo.25281822) · [Numerical revision `d04d38313a80`](https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/d04d38313a80fc3a18a71356bca05a63f86c33b8/cosmology)
+**Luca Casagrande** · [Repository map](../README.md) · [Paper I](https://doi.org/10.5281/zenodo.25281822) · [Paper II](https://doi.org/10.5281/zenodo.25544255) · [Ref. 23 · `d04d38313a80`](https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/d04d38313a80fc3a18a71356bca05a63f86c33b8/cosmology)
 
 [Verify the files](#verify-the-snapshot-offline) · [Reproduce the checks](#reproduce-the-checks) · [Diagnostics by section](#paper-ii-diagnostics) · [Figures](#figures) · [Data sources](#inputs)
 
@@ -146,7 +146,3 @@ python -B -m cosmology.make_figures --out work/figures
 * [Acoustic compression and CAMB tables](cmb_prior.py) and
   [primordial abundances](bbn.py) specify the observables and assumptions.
 * Sprint 0 reads the six redshifts in the [v2.1 radial table](../zeno/desi_dr2_radial.csv).
-
-The files cited as `c528960e14bd` in [Paper II](https://doi.org/10.5281/zenodo.25544255), Ref. 23,
-are identical to those in [revision `d04d38313a80`](https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/d04d38313a80fc3a18a71356bca05a63f86c33b8/cosmology).
-The code, inputs, logs and chains on `main` match that revision.
