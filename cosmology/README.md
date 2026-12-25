@@ -2,7 +2,7 @@
 
 *Quantum-Zeno activity, causal covariance, and multi-probe tests of an age-weighted Everpresent Λ*
 
-**Luca Casagrande** · [Repository map](../README.md) · [Paper I](https://doi.org/10.5281/zenodo.25281822) · [Paper II](https://doi.org/10.5281/zenodo.25544255) · [Ref. 23 · `d04d38313a80`](https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/d04d38313a80fc3a18a71356bca05a63f86c33b8/cosmology)
+**Luca Casagrande** · [Repository map](../README.md) · [Paper I](https://doi.org/10.5281/zenodo.25281822) · [Paper II](https://doi.org/10.5281/zenodo.25544255) · [Ref. 23 · `paper2-v1.0`](https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/paper2-v1.0/cosmology)
 
 [Verify the files](#verify-the-snapshot-offline) · [Reproduce the checks](#reproduce-the-checks) · [Diagnostics by section](#paper-ii-diagnostics) · [Figures](#figures) · [Data sources](#inputs)
 

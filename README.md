@@ -312,11 +312,11 @@ and [zero mean Λ](cosmology/SPRINT3.txt).
 
 **Paper I** · L. Casagrande, *A dissipative time-field completion of Wheeler–DeWitt dynamics: chronogenesis and a conserved cosmological response*, Zenodo, v2.1 (2026). [DOI 10.5281/zenodo.25281822][paper1] · [Software v2.1.0][v21].
 
-**Paper II** · L. Casagrande, *Chronogenesis confronts cosmology: quantum-Zeno activity, causal covariance, and multi-probe tests of an age-weighted Everpresent Λ*, Zenodo, v1.0 (2026). [DOI 10.5281/zenodo.25544255][paper2] · [Numerical revision d04d38313a80][snapshot].
+**Paper II** · L. Casagrande, *Chronogenesis confronts cosmology: quantum-Zeno activity, causal covariance, and multi-probe tests of an age-weighted Everpresent Λ*, Zenodo, v1.0 (2026). [DOI 10.5281/zenodo.25544255][paper2] · [Numerical revision paper2-v1.0][snapshot].
 
 [Release notes](RELEASE_NOTES.md) · [Verification report](VERIFICATION_REPORT.md) · [Checksums](SHA256SUMS.txt)
 
 [paper1]: https://doi.org/10.5281/zenodo.25281822
 [paper2]: https://doi.org/10.5281/zenodo.25544255
 [v21]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/v2.1.0
-[snapshot]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/d04d38313a80fc3a18a71356bca05a63f86c33b8/cosmology
+[snapshot]: https://github.com/Luca-Casagrande/WESH-chronogenesis/tree/paper2-v1.0/cosmology
